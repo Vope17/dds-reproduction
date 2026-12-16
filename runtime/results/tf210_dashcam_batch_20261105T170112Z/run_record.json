@@ -1,0 +1,74 @@
+{
+  "started_utc": "2026-11-05T17:01:12.372765+00:00",
+  "status": "failed",
+  "catalog_sha256": "f86ed3ff213dbf1856f14893d5bab0033661a7760330800c84f4218d2a3fdfcc",
+  "replacement_data": true,
+  "target_label": "vehicle",
+  "catalog": "derived_dashcam_manifest.json",
+  "expected_count": 9,
+  "include_profiles": true,
+  "steps": [
+    {
+      "trial": "tf210_dashcam_7HaJArMDKgI_600",
+      "profile": false,
+      "source_manifest_sha256": "bc9ad30bd4aeb618bc75f2400e1d65cba83fd5f60a387c2f8afd7d0c836f713d",
+      "status": "reused_verified",
+      "run_record_sha256": "dabe3ae5713fc94f3fb8ec9dc1485ba1b460f3c7c6bcff7316e31175d92a122a"
+    },
+    {
+      "trial": "tf210_dashcam_kOMWAnxKq58_600",
+      "profile": false,
+      "source_manifest_sha256": "8ba92639e644f79e048d4dbd48e2ac1bec8438faaaa77194255e9baf8b2cafc0",
+      "status": "validated",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+        "--trial",
+        "tf210_dashcam_kOMWAnxKq58_600",
+        "--frames",
+        "600",
+        "--source-video",
+        "author_dashcam_kOMWAnxKq58_1fps",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+        "--target-label",
+        "vehicle",
+        "--timeout-seconds",
+        "14400",
+        "--guard-empty-metrics"
+      ],
+      "started_utc": "2026-11-05T17:01:12.386338+00:00",
+      "returncode": 0,
+      "ended_utc": "2026-11-05T17:22:06.367170+00:00",
+      "run_record_sha256": "4ad245792b632d5b7f531eef980d642ace5223c86204646ce1843e9875ce6ba3"
+    },
+    {
+      "trial": "tf210_dashcam_Cw0d-nqSNE8_600",
+      "profile": false,
+      "source_manifest_sha256": "8b8612de65a002e64c2fe7cc96fb00ded7fc78de002ae464745a4b31f12e3309",
+      "status": "running",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+        "--trial",
+        "tf210_dashcam_Cw0d-nqSNE8_600",
+        "--frames",
+        "600",
+        "--source-video",
+        "author_dashcam_Cw0d-nqSNE8_1fps",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+        "--target-label",
+        "vehicle",
+        "--timeout-seconds",
+        "14400",
+        "--guard-empty-metrics"
+      ],
+      "started_utc": "2026-11-05T17:22:06.367809+00:00",
+      "returncode": 2,
+      "ended_utc": "2026-11-05T17:22:06.412105+00:00"
+    }
+  ],
+  "error": "RuntimeError('Drone trial failed: tf210_dashcam_Cw0d-nqSNE8_600')",
+  "ended_utc": "2026-11-05T17:22:06.412123+00:00"
+}

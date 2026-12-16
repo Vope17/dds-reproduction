@@ -1,0 +1,188 @@
+{
+  "started_utc": "2026-11-06T08:22:50.759319+00:00",
+  "status": "validated",
+  "trial": "tf210_dashcam_LF22Ybb_pyQ_600",
+  "frames": 600,
+  "source_video": "author_dashcam_LF22Ybb_pyQ_1fps",
+  "argv": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+    "--trial",
+    "tf210_dashcam_LF22Ybb_pyQ_600",
+    "--frames",
+    "600",
+    "--source-video",
+    "author_dashcam_LF22Ybb_pyQ_1fps",
+    "--data-root",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+    "--target-label",
+    "vehicle",
+    "--timeout-seconds",
+    "14400",
+    "--guard-empty-metrics"
+  ],
+  "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "target_label": "vehicle",
+  "guard_empty_metrics": true,
+  "target_coco_ids": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "python_executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-glibc2.44",
+  "tensorflow": "2.10.1",
+  "runtime_library_manifest": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "packages": [
+      {
+        "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "verified_published_digest": {
+          "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+        },
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+        "bytes": 661187277
+      },
+      {
+        "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "verified_published_digest": {
+          "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+        },
+        "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+        "bytes": 665609758
+      }
+    ]
+  },
+  "precision_environment": {
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "requirements_lock_sha256": "92c26c32b2b1a74bb04e3928316a66e26a185ae5dee86d001993327ace52892e",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "upstream_tracked_diff": "",
+  "steps": [
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/prepare_cpu_trial.py",
+        "--trial",
+        "tf210_dashcam_LF22Ybb_pyQ_600",
+        "--frames",
+        "600",
+        "--source-video",
+        "author_dashcam_LF22Ybb_pyQ_1fps",
+        "--target-label",
+        "vehicle",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+        "--guard-empty-metrics"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime",
+      "log": "prepare.log",
+      "started_utc": "2026-11-06T08:22:50.984518+00:00",
+      "ended_utc": "2026-11-06T08:22:51.658572+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "timeout",
+        "14400s",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "entrance.py"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_dashcam_LF22Ybb_pyQ_600/workspace",
+      "log": "protocol.log",
+      "started_utc": "2026-11-06T08:22:51.688284+00:00",
+      "ended_utc": "2026-11-06T08:28:34.715748+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "examine.py",
+        "author_dashcam_LF22Ybb_pyQ_1fps_first600",
+        "results",
+        "stats"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_dashcam_LF22Ybb_pyQ_600/workspace",
+      "log": "evaluation.txt",
+      "started_utc": "2026-11-06T08:28:34.716025+00:00",
+      "ended_utc": "2026-11-06T08:28:35.075873+00:00",
+      "returncode": 0
+    }
+  ],
+  "scope": "Derived source dataset; original/replacement provenance is recorded in trial_manifest.json; not canonical author PNGs or the full Figure 9",
+  "recorder_sha256": "6edf208db252521ff6f4797489b4589dbbffd501de0532eca90c76f0582b53ab",
+  "preparation_script_sha256": "aaa2783ac186046302f16a0efe282039950b644535190621760a3997eedd90ac",
+  "identifier_validator_sha256": "e702be00bfd8b44fec27f974e752929e80f42ff10696a699a3beb3ca970f97af",
+  "derived_data_root": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+  "source_provenance_sha256": "0d2e836fcbfd819a431bc3de3383f6116da71564b2745f9bf3eab387387c3d87",
+  "task_adapter_sha256": "174522ca4e73f136e5c72a1ecc27d58b0966cf4bcd17451737474cdc7a4808eb",
+  "configuration_sha256": "ea4ce3ae81f47ddfdd00b9a72c5be39dbeb5e26d659969db278a4d39bc184773",
+  "data_manifest_sha256": "15d10ab8e5bb3d59326e1155adf1696cc4a4b2cdfd8f1c2efbf08477e63abbcc",
+  "ffmpeg_adapter_sha256": "06369a1ebbed1e549c658908b28b2461f6d6d1ba3388397802084b3e730890c8",
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu_devices_created": 4,
+  "dds_second_phase_used": true,
+  "dds_requested_regions_in_new_log": 16750,
+  "measurements": [
+    {
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_gt",
+      "total_bytes": 29343984,
+      "base_bytes": 29343984,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "47a5ff1d3e54bd4dc05a578150b0836ff5f0ea3116b0e856c9220f5f2a173d08",
+      "result_rows": 28794
+    },
+    {
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.8_36",
+      "total_bytes": 6903202,
+      "base_bytes": 6903202,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "e0c70116bcd29f91f37f0eee0f64e6bc66cb6e10cf9a711f5a26ddff183a010b",
+      "result_rows": 27754,
+      "F1_from_author_examine": 0.789
+    },
+    {
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.8_26",
+      "total_bytes": 18992507,
+      "base_bytes": 18992507,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "500025a2888ed2ef5dd1308049b696fbd7212dea8681464c7b3184a4b474e8e2",
+      "result_rows": 30109,
+      "F1_from_author_examine": 0.864
+    },
+    {
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 8406362,
+      "base_bytes": 6903202,
+      "second_phase_bytes": 1503160,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "587452909e38a61a4b24eddc339f0c9d80f8be4049dfefaa21943c129480abde",
+      "result_rows": 3422,
+      "F1_from_author_examine": 0.827
+    }
+  ],
+  "evaluation": "author examine.py: vehicle, IoU .3, GT conf .3, prediction conf .5, max area .04",
+  "protocol_log_sha256": "f23f0ef095d8d610f0a400f759e5a196ee719d943d34aa7ca7fcf6484319af10",
+  "evaluation_sha256": "5913e9d787128c96cabb5ee71ea6e658bb6e2f4fc8de41019c79c99489c35ec1",
+  "ended_utc": "2026-11-06T08:28:35.205322+00:00"
+}

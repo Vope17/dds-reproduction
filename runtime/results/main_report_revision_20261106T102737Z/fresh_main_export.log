@@ -1,0 +1,142 @@
+{
+  "status": "validated_complete_main_comparison",
+  "measured_clips": 29,
+  "curve_points": 696,
+  "summary": {
+    "Traffic": {
+      "expected_N": 7,
+      "measured_N": 7,
+      "matched_N": 7,
+      "unattained_N": 0,
+      "undefined_target_N": 0,
+      "zero_target_N": 1,
+      "DDS_all_F1": {
+        "N": 7,
+        "mean": 0.6412546809067619,
+        "population_std_1sigma": 0.28351919843448603
+      },
+      "DDS_all_normalized_bytes": {
+        "N": 7,
+        "mean": 0.2756484682193795,
+        "population_std_1sigma": 0.09403629529839701
+      },
+      "paired_DDS_F1": {
+        "N": 7,
+        "mean": 0.6412546809067619,
+        "population_std_1sigma": 0.28351919843448603
+      },
+      "paired_static_F1": {
+        "N": 7,
+        "mean": 0.6589396881229684,
+        "population_std_1sigma": 0.28946214906398055
+      },
+      "paired_DDS_normalized_bytes": {
+        "N": 7,
+        "mean": 0.2756484682193795,
+        "population_std_1sigma": 0.09403629529839701
+      },
+      "paired_static_normalized_bytes": {
+        "N": 7,
+        "mean": 0.2354256220400993,
+        "population_std_1sigma": 0.13638221544216314
+      },
+      "per_clip_byte_saving_at_target": {
+        "N": 7,
+        "mean": -0.5094265043276333,
+        "population_std_1sigma": 0.6453029727818658
+      },
+      "positive_saving_N": 1,
+      "negative_saving_N": 6
+    },
+    "Dashcam": {
+      "expected_N": 9,
+      "measured_N": 9,
+      "matched_N": 1,
+      "unattained_N": 8,
+      "undefined_target_N": 0,
+      "zero_target_N": 0,
+      "DDS_all_F1": {
+        "N": 9,
+        "mean": 0.8600261910841029,
+        "population_std_1sigma": 0.029601819154295345
+      },
+      "DDS_all_normalized_bytes": {
+        "N": 9,
+        "mean": 0.2874502248293719,
+        "population_std_1sigma": 0.02133470311561052
+      },
+      "paired_DDS_F1": {
+        "N": 1,
+        "mean": 0.8274173806609547,
+        "population_std_1sigma": 0.0
+      },
+      "paired_static_F1": {
+        "N": 1,
+        "mean": 0.8344453711426189,
+        "population_std_1sigma": 0.0
+      },
+      "paired_DDS_normalized_bytes": {
+        "N": 1,
+        "mean": 0.2864765057123804,
+        "population_std_1sigma": 0.0
+      },
+      "paired_static_normalized_bytes": {
+        "N": 1,
+        "mean": 0.3582217738395713,
+        "population_std_1sigma": 0.0
+      },
+      "per_clip_byte_saving_at_target": {
+        "N": 1,
+        "mean": 0.20028170638036602,
+        "population_std_1sigma": 0.0
+      },
+      "positive_saving_N": 1,
+      "negative_saving_N": 0
+    },
+    "Drone": {
+      "expected_N": 13,
+      "measured_N": 13,
+      "matched_N": 13,
+      "unattained_N": 0,
+      "undefined_target_N": 0,
+      "zero_target_N": 0,
+      "DDS_all_F1": {
+        "N": 13,
+        "mean": 0.5401481673246457,
+        "population_std_1sigma": 0.22857129894432315
+      },
+      "DDS_all_normalized_bytes": {
+        "N": 13,
+        "mean": 0.29192136146015174,
+        "population_std_1sigma": 0.049141313285038284
+      },
+      "paired_DDS_F1": {
+        "N": 13,
+        "mean": 0.5401481673246457,
+        "population_std_1sigma": 0.22857129894432315
+      },
+      "paired_static_F1": {
+        "N": 13,
+        "mean": 0.5622958072943198,
+        "population_std_1sigma": 0.21830438481402226
+      },
+      "paired_DDS_normalized_bytes": {
+        "N": 13,
+        "mean": 0.29192136146015174,
+        "population_std_1sigma": 0.049141313285038284
+      },
+      "paired_static_normalized_bytes": {
+        "N": 13,
+        "mean": 0.24031727832492214,
+        "population_std_1sigma": 0.12966575873823832
+      },
+      "per_clip_byte_saving_at_target": {
+        "N": 13,
+        "mean": -0.5654554758920292,
+        "population_std_1sigma": 0.6874427668979324
+      },
+      "positive_saving_N": 3,
+      "negative_saving_N": 10
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "models/faster_rcnn_resnet101_coco_2018_01_28/frozen_inference_graph.pb",
+  "sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "tensorflow": "1.14.0",
+  "required_tensors": {
+    "image_tensor:0": true,
+    "num_detections:0": true,
+    "detection_boxes:0": true,
+    "detection_scores:0": true,
+    "detection_classes:0": true,
+    "BatchMultiClassNonMaxSuppression/map/while/MultiClassNonMaxSuppression/Gather/Gather:0": true,
+    "BatchMultiClassNonMaxSuppression/map/while/MultiClassNonMaxSuppression/Gather/Gather_2:0": true,
+    "Preprocessor/map/while/ResizeToRange/stack_1:0": true
+  },
+  "ok": true
+}

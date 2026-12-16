@@ -1,0 +1,26 @@
+{
+  "python": "3.10.21",
+  "tensorflow": "2.10.1",
+  "cuda": "11.2.2",
+  "cudnn": "8.1.0.77",
+  "packages": [
+    {
+      "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+      "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+      "verified_published_digest": {
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+      },
+      "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+      "bytes": 661187277
+    },
+    {
+      "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+      "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+      "verified_published_digest": {
+        "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+      },
+      "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+      "bytes": 665609758
+    }
+  ]
+}

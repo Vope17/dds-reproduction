@@ -1,0 +1,28 @@
+{
+ "sequence": "tunnelExit_0_35fps",
+ "genre": "Traffic",
+ "video": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210",
+ "trial": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/improve_lowqp_tunnelExit_0_35fps",
+ "code_from": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_cdnet_tunnelExit_0_35fps",
+ "configuration_sha256": "1cfe88cc8a1bb73fc7149cd060304582af691d524e0ae17a7f2b360e9c9e82cc",
+ "low_qps": [
+  38,
+  40
+ ],
+ "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+ "started_utc": "2026-12-01T16:29:55.328807+00:00",
+ "exit_code": 0,
+ "ended_utc": "2026-12-01T16:30:57.510145+00:00",
+ "log_sha256": "1687ca68605d615837d423665e35cf2562132ce48e4ff8ee8dcca307fdcddac5",
+ "outputs": {
+  "38": {
+   "name": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "a3636683602778dabc50414d1a3b7f0fc9b50a0078ce79e0a5375f91e4b70231"
+  },
+  "40": {
+   "name": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "d658d8b68235978d2f2f7d82c8ec05071772e70428c76e27a918e3d6600e3832"
+  }
+ },
+ "status": "ok"
+}

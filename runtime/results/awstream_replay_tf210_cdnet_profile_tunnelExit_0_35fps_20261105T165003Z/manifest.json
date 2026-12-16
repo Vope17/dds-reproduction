@@ -1,0 +1,1705 @@
+{
+  "status": "validated",
+  "profile_trial": "tf210_cdnet_profile_tunnelExit_0_35fps",
+  "frames": 210,
+  "profile_run_record_sha256": "06453ae1981a612974f91a1a22f70a9b74d5df393432d70db30ebf9409e2a9da",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "13f85030efe2499486de4b988e9b340af080b4a20459500c4c3beff2e176b0d6",
+  "batch_size": 15,
+  "segment_intervals": [
+    [
+      0,
+      15
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      30,
+      45
+    ],
+    [
+      45,
+      60
+    ],
+    [
+      60,
+      75
+    ],
+    [
+      75,
+      90
+    ],
+    [
+      90,
+      105
+    ],
+    [
+      105,
+      120
+    ],
+    [
+      120,
+      135
+    ],
+    [
+      135,
+      150
+    ],
+    [
+      150,
+      165
+    ],
+    [
+      165,
+      180
+    ],
+    [
+      180,
+      195
+    ],
+    [
+      195,
+      210
+    ]
+  ],
+  "segment_count": 14,
+  "target_label": "vehicle",
+  "native_tick_ms": 33,
+  "replay_protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "evaluator_sha256": "54616f16fd2c5fc42f56eec908e3f55aa3fbac987e305d3c64a757f7d1f6dfd6",
+  "log_sources": {
+    "results/tf210_cdnet_profile_tunnelExit_0_35fps/protocol.log": "d113332fe79d4d252fc49b2e2e18540edb941710a1df4bd0c2e55a00949f086a",
+    "results/tf210_cdnet_tunnelExit_0_35fps/protocol.log": "15d0ef4c554ae2773eb815f395e9f0d26191a7ea0bc85da25ac0d80887255f38"
+  },
+  "frontier": [
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_40",
+      "total_bytes": 74120,
+      "base_bytes": 74120,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "1ff8b5cadddc281ba5228c543037d08c61aae43d23f482db6c13a5647db82e52",
+      "result_rows": 3687,
+      "F1_from_author_examine": 0.19,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 350,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.18983050847457628,
+      "profile_accuracy": 0.18983050847457628,
+      "segment_bytes": [
+        5007,
+        5059,
+        5684,
+        5974,
+        4978,
+        5593,
+        5302,
+        5331,
+        5422,
+        5420,
+        5651,
+        4804,
+        5080,
+        4815
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          34
+        ],
+        [
+          0,
+          0,
+          35
+        ],
+        [
+          1,
+          0,
+          37
+        ],
+        [
+          4,
+          0,
+          41
+        ],
+        [
+          0,
+          0,
+          37
+        ],
+        [
+          4,
+          0,
+          36
+        ],
+        [
+          0,
+          0,
+          38
+        ],
+        [
+          14,
+          0,
+          23
+        ],
+        [
+          5,
+          0,
+          32
+        ],
+        [
+          9,
+          0,
+          38
+        ],
+        [
+          3,
+          0,
+          37
+        ],
+        [
+          0,
+          0,
+          41
+        ],
+        [
+          0,
+          0,
+          35
+        ],
+        [
+          16,
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_38",
+      "total_bytes": 89277,
+      "base_bytes": 89277,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "590e3461ffbf51ab8647767aad16aca2ec94630ec65fbe559b4b0dfa32c65de3",
+      "result_rows": 3594,
+      "F1_from_author_examine": 0.233,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 350,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.23316912972085385,
+      "profile_accuracy": 0.23316912972085385,
+      "segment_bytes": [
+        5930,
+        6001,
+        6981,
+        7245,
+        5935,
+        6935,
+        6353,
+        6446,
+        6553,
+        6560,
+        6808,
+        5731,
+        6166,
+        5633
+      ],
+      "segment_counts": [
+        [
+          0,
+          1,
+          34
+        ],
+        [
+          6,
+          0,
+          29
+        ],
+        [
+          2,
+          1,
+          36
+        ],
+        [
+          19,
+          0,
+          26
+        ],
+        [
+          1,
+          0,
+          36
+        ],
+        [
+          2,
+          0,
+          38
+        ],
+        [
+          1,
+          0,
+          37
+        ],
+        [
+          7,
+          0,
+          30
+        ],
+        [
+          17,
+          0,
+          20
+        ],
+        [
+          2,
+          0,
+          45
+        ],
+        [
+          14,
+          1,
+          26
+        ],
+        [
+          0,
+          0,
+          41
+        ],
+        [
+          0,
+          1,
+          35
+        ],
+        [
+          0,
+          0,
+          30
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_40",
+      "total_bytes": 108403,
+      "base_bytes": 108403,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "50133405e802505866f9ef0507385a63b20a933b90386a26cba2193e3127f388",
+      "result_rows": 4554,
+      "F1_from_author_examine": 0.399,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.39940387481371087,
+      "profile_accuracy": 0.39940387481371087,
+      "segment_bytes": [
+        7181,
+        7221,
+        8478,
+        8802,
+        7397,
+        8348,
+        7877,
+        7938,
+        7783,
+        8128,
+        8397,
+        6922,
+        7343,
+        6588
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          34
+        ],
+        [
+          15,
+          1,
+          20
+        ],
+        [
+          18,
+          1,
+          20
+        ],
+        [
+          3,
+          0,
+          42
+        ],
+        [
+          1,
+          0,
+          36
+        ],
+        [
+          15,
+          0,
+          25
+        ],
+        [
+          7,
+          0,
+          31
+        ],
+        [
+          16,
+          0,
+          21
+        ],
+        [
+          18,
+          0,
+          19
+        ],
+        [
+          7,
+          1,
+          40
+        ],
+        [
+          17,
+          0,
+          23
+        ],
+        [
+          0,
+          0,
+          41
+        ],
+        [
+          16,
+          0,
+          19
+        ],
+        [
+          1,
+          0,
+          29
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_38",
+      "total_bytes": 131979,
+      "base_bytes": 131979,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "6f2fba8277ed608574b9bdf8a52cb02ba03aa6d5e5499a687c2f03bf80eb1820",
+      "result_rows": 5089,
+      "F1_from_author_examine": 0.5,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.5,
+      "profile_accuracy": 0.5,
+      "segment_bytes": [
+        8444,
+        8865,
+        10451,
+        10754,
+        8875,
+        10456,
+        9526,
+        9782,
+        9572,
+        9782,
+        10211,
+        8368,
+        8945,
+        7948
+      ],
+      "segment_counts": [
+        [
+          0,
+          1,
+          34
+        ],
+        [
+          16,
+          0,
+          19
+        ],
+        [
+          19,
+          1,
+          19
+        ],
+        [
+          14,
+          0,
+          31
+        ],
+        [
+          15,
+          0,
+          22
+        ],
+        [
+          15,
+          0,
+          25
+        ],
+        [
+          0,
+          0,
+          38
+        ],
+        [
+          2,
+          0,
+          35
+        ],
+        [
+          18,
+          1,
+          19
+        ],
+        [
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          0,
+          22
+        ],
+        [
+          15,
+          0,
+          26
+        ],
+        [
+          13,
+          0,
+          22
+        ],
+        [
+          16,
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_36",
+      "total_bytes": 170448,
+      "base_bytes": 170448,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "5dbfc77bb84d40f2c028db35ee684c54215bf81937088fa77a230d86a2f2a474",
+      "result_rows": 4940,
+      "F1_from_author_examine": 0.589,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 36
+      },
+      "exact_F1": 0.5893089960886571,
+      "profile_accuracy": 0.5893089960886571,
+      "segment_bytes": [
+        10835,
+        11501,
+        13586,
+        14071,
+        11492,
+        13747,
+        12363,
+        12525,
+        12476,
+        12534,
+        13432,
+        10471,
+        11353,
+        10062
+      ],
+      "segment_counts": [
+        [
+          11,
+          0,
+          23
+        ],
+        [
+          17,
+          1,
+          18
+        ],
+        [
+          18,
+          1,
+          20
+        ],
+        [
+          19,
+          0,
+          26
+        ],
+        [
+          15,
+          0,
+          22
+        ],
+        [
+          13,
+          2,
+          27
+        ],
+        [
+          16,
+          0,
+          22
+        ],
+        [
+          18,
+          0,
+          19
+        ],
+        [
+          17,
+          1,
+          20
+        ],
+        [
+          18,
+          1,
+          29
+        ],
+        [
+          18,
+          0,
+          22
+        ],
+        [
+          14,
+          0,
+          27
+        ],
+        [
+          16,
+          1,
+          19
+        ],
+        [
+          16,
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_32",
+      "total_bytes": 176982,
+      "base_bytes": 176982,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "7241723c9bcb3f7caf318eaeb56728cb29ad158089acbcc995d1aa743b497b3f",
+      "result_rows": 4169,
+      "F1_from_author_examine": 0.608,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 350,
+        "skip": 0,
+        "quant": 32
+      },
+      "exact_F1": 0.6076923076923076,
+      "profile_accuracy": 0.6076923076923076,
+      "segment_bytes": [
+        11106,
+        11851,
+        14178,
+        14578,
+        11755,
+        14317,
+        12981,
+        13100,
+        12913,
+        13018,
+        13927,
+        10903,
+        11859,
+        10496
+      ],
+      "segment_counts": [
+        [
+          16,
+          1,
+          18
+        ],
+        [
+          14,
+          1,
+          21
+        ],
+        [
+          17,
+          1,
+          21
+        ],
+        [
+          23,
+          1,
+          22
+        ],
+        [
+          14,
+          0,
+          23
+        ],
+        [
+          20,
+          2,
+          20
+        ],
+        [
+          15,
+          0,
+          23
+        ],
+        [
+          14,
+          0,
+          23
+        ],
+        [
+          20,
+          0,
+          17
+        ],
+        [
+          19,
+          0,
+          28
+        ],
+        [
+          19,
+          3,
+          21
+        ],
+        [
+          15,
+          0,
+          26
+        ],
+        [
+          16,
+          0,
+          19
+        ],
+        [
+          15,
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_30",
+      "total_bytes": 241544,
+      "base_bytes": 241544,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "0a60400c13e54dd3f086573d5c82b81facb452c8e04bf1ccf7985741da30278e",
+      "result_rows": 5419,
+      "F1_from_author_examine": 0.611,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 350,
+        "skip": 0,
+        "quant": 30
+      },
+      "exact_F1": 0.6106870229007634,
+      "profile_accuracy": 0.6106870229007634,
+      "segment_bytes": [
+        14884,
+        16109,
+        19387,
+        19760,
+        16259,
+        19736,
+        17961,
+        18196,
+        17534,
+        17880,
+        18824,
+        14752,
+        16142,
+        14120
+      ],
+      "segment_counts": [
+        [
+          15,
+          1,
+          19
+        ],
+        [
+          15,
+          2,
+          20
+        ],
+        [
+          19,
+          4,
+          19
+        ],
+        [
+          23,
+          0,
+          22
+        ],
+        [
+          14,
+          0,
+          23
+        ],
+        [
+          19,
+          2,
+          21
+        ],
+        [
+          16,
+          1,
+          22
+        ],
+        [
+          17,
+          0,
+          20
+        ],
+        [
+          17,
+          1,
+          20
+        ],
+        [
+          18,
+          0,
+          29
+        ],
+        [
+          20,
+          1,
+          20
+        ],
+        [
+          15,
+          0,
+          26
+        ],
+        [
+          15,
+          0,
+          20
+        ],
+        [
+          17,
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_34",
+      "total_bytes": 260463,
+      "base_bytes": 260463,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "e68e074552013e3e1c7473619eddf8ff3f234a6c79e5669f5df742f5b7d2a50d",
+      "result_rows": 5388,
+      "F1_from_author_examine": 0.622,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 560,
+        "skip": 0,
+        "quant": 34
+      },
+      "exact_F1": 0.6218274111675127,
+      "profile_accuracy": 0.6218274111675127,
+      "segment_bytes": [
+        16049,
+        17543,
+        20703,
+        21286,
+        17531,
+        21111,
+        19535,
+        19485,
+        18804,
+        19452,
+        20810,
+        15673,
+        17315,
+        15166
+      ],
+      "segment_counts": [
+        [
+          15,
+          2,
+          19
+        ],
+        [
+          17,
+          0,
+          18
+        ],
+        [
+          19,
+          0,
+          19
+        ],
+        [
+          21,
+          1,
+          24
+        ],
+        [
+          17,
+          0,
+          20
+        ],
+        [
+          20,
+          2,
+          20
+        ],
+        [
+          14,
+          0,
+          24
+        ],
+        [
+          17,
+          0,
+          20
+        ],
+        [
+          14,
+          1,
+          23
+        ],
+        [
+          20,
+          1,
+          27
+        ],
+        [
+          22,
+          0,
+          18
+        ],
+        [
+          15,
+          2,
+          26
+        ],
+        [
+          16,
+          0,
+          19
+        ],
+        [
+          18,
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_32",
+      "total_bytes": 283655,
+      "base_bytes": 283655,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "a5bc21265844e2c433defe437302e87477da7e18443b65251de4b7bbede924e8",
+      "result_rows": 5718,
+      "F1_from_author_examine": 0.628,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 32
+      },
+      "exact_F1": 0.6275946275946276,
+      "profile_accuracy": 0.6275946275946276,
+      "segment_bytes": [
+        17308,
+        19210,
+        22999,
+        23190,
+        19399,
+        23152,
+        20894,
+        21606,
+        20369,
+        20967,
+        22263,
+        17253,
+        18685,
+        16360
+      ],
+      "segment_counts": [
+        [
+          17,
+          1,
+          17
+        ],
+        [
+          18,
+          6,
+          17
+        ],
+        [
+          21,
+          1,
+          17
+        ],
+        [
+          24,
+          1,
+          21
+        ],
+        [
+          17,
+          0,
+          20
+        ],
+        [
+          21,
+          1,
+          19
+        ],
+        [
+          18,
+          1,
+          20
+        ],
+        [
+          18,
+          1,
+          19
+        ],
+        [
+          23,
+          6,
+          14
+        ],
+        [
+          19,
+          1,
+          28
+        ],
+        [
+          20,
+          4,
+          20
+        ],
+        [
+          10,
+          0,
+          31
+        ],
+        [
+          12,
+          4,
+          23
+        ],
+        [
+          19,
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_26",
+      "total_bytes": 436454,
+      "base_bytes": 436454,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "c44597d36105a2353640e93878f51a1eb4bb96754bb1a1a8f46854a6733e842e",
+      "result_rows": 5142,
+      "F1_from_author_examine": 0.636,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 350,
+        "skip": 0,
+        "quant": 26
+      },
+      "exact_F1": 0.6358381502890174,
+      "profile_accuracy": 0.6358381502890174,
+      "segment_bytes": [
+        26005,
+        29191,
+        35144,
+        36017,
+        30017,
+        35853,
+        32825,
+        33693,
+        31250,
+        32415,
+        34975,
+        25670,
+        28337,
+        25062
+      ],
+      "segment_counts": [
+        [
+          14,
+          5,
+          20
+        ],
+        [
+          21,
+          8,
+          13
+        ],
+        [
+          20,
+          6,
+          18
+        ],
+        [
+          26,
+          1,
+          19
+        ],
+        [
+          19,
+          5,
+          18
+        ],
+        [
+          23,
+          4,
+          17
+        ],
+        [
+          21,
+          6,
+          16
+        ],
+        [
+          13,
+          2,
+          24
+        ],
+        [
+          24,
+          7,
+          13
+        ],
+        [
+          22,
+          4,
+          25
+        ],
+        [
+          24,
+          4,
+          16
+        ],
+        [
+          22,
+          2,
+          19
+        ],
+        [
+          12,
+          1,
+          23
+        ],
+        [
+          14,
+          3,
+          16
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_30",
+      "total_bytes": 454921,
+      "base_bytes": 454921,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "46062c7e851c09b6a865a71db5f31c92fbb3a63c7e2da2ce478156119120ae45",
+      "result_rows": 6218,
+      "F1_from_author_examine": 0.667,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 560,
+        "skip": 0,
+        "quant": 30
+      },
+      "exact_F1": 0.6674528301886793,
+      "profile_accuracy": 0.6674528301886793,
+      "segment_bytes": [
+        27355,
+        30538,
+        36474,
+        37011,
+        31307,
+        37605,
+        34117,
+        34712,
+        32364,
+        33668,
+        36038,
+        27203,
+        30088,
+        26441
+      ],
+      "segment_counts": [
+        [
+          17,
+          1,
+          17
+        ],
+        [
+          17,
+          0,
+          18
+        ],
+        [
+          25,
+          5,
+          13
+        ],
+        [
+          23,
+          3,
+          22
+        ],
+        [
+          19,
+          1,
+          18
+        ],
+        [
+          22,
+          10,
+          18
+        ],
+        [
+          17,
+          1,
+          21
+        ],
+        [
+          23,
+          2,
+          14
+        ],
+        [
+          18,
+          1,
+          19
+        ],
+        [
+          25,
+          4,
+          22
+        ],
+        [
+          25,
+          2,
+          15
+        ],
+        [
+          16,
+          1,
+          25
+        ],
+        [
+          18,
+          0,
+          17
+        ],
+        [
+          18,
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "total_bytes": 501920,
+      "base_bytes": 501920,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "991b26f34e2a8d3c6a2a420e7f100f60eb94b2275ceca10a074499d617972175",
+      "result_rows": 5364,
+      "F1_from_author_examine": 0.67,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "exact_F1": 0.6696730552423901,
+      "profile_accuracy": 0.6696730552423901,
+      "segment_bytes": [
+        30094,
+        33790,
+        40470,
+        41086,
+        34750,
+        41317,
+        37695,
+        38344,
+        35341,
+        37507,
+        39949,
+        29710,
+        32794,
+        29073
+      ],
+      "segment_counts": [
+        [
+          13,
+          2,
+          21
+        ],
+        [
+          24,
+          7,
+          11
+        ],
+        [
+          26,
+          1,
+          12
+        ],
+        [
+          27,
+          2,
+          18
+        ],
+        [
+          21,
+          4,
+          16
+        ],
+        [
+          19,
+          2,
+          21
+        ],
+        [
+          21,
+          10,
+          17
+        ],
+        [
+          25,
+          5,
+          12
+        ],
+        [
+          22,
+          7,
+          15
+        ],
+        [
+          23,
+          0,
+          24
+        ],
+        [
+          29,
+          7,
+          11
+        ],
+        [
+          13,
+          0,
+          28
+        ],
+        [
+          19,
+          8,
+          16
+        ],
+        [
+          15,
+          1,
+          15
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_28",
+      "total_bytes": 620063,
+      "base_bytes": 620063,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "19738847b89591f4727540601dba3b5537ea9ec00f22800cd4c105ff92e9d65d",
+      "result_rows": 6073,
+      "F1_from_author_examine": 0.686,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 560,
+        "skip": 0,
+        "quant": 28
+      },
+      "exact_F1": 0.6861642294713161,
+      "profile_accuracy": 0.6861642294713161,
+      "segment_bytes": [
+        36736,
+        42035,
+        49382,
+        50318,
+        43267,
+        51277,
+        46850,
+        46831,
+        43981,
+        45991,
+        49272,
+        37028,
+        40733,
+        36362
+      ],
+      "segment_counts": [
+        [
+          16,
+          2,
+          18
+        ],
+        [
+          19,
+          2,
+          16
+        ],
+        [
+          28,
+          7,
+          10
+        ],
+        [
+          23,
+          6,
+          22
+        ],
+        [
+          23,
+          5,
+          13
+        ],
+        [
+          23,
+          1,
+          17
+        ],
+        [
+          23,
+          2,
+          15
+        ],
+        [
+          22,
+          5,
+          15
+        ],
+        [
+          26,
+          7,
+          11
+        ],
+        [
+          30,
+          3,
+          17
+        ],
+        [
+          22,
+          3,
+          18
+        ],
+        [
+          20,
+          3,
+          21
+        ],
+        [
+          17,
+          3,
+          18
+        ],
+        [
+          13,
+          2,
+          17
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_26",
+      "total_bytes": 702418,
+      "base_bytes": 702418,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "cc9441f3bdeb9911bdfa13a32e186f03415295b0020b67bef839b663b50f6e9f",
+      "result_rows": 5932,
+      "F1_from_author_examine": 0.705,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 26
+      },
+      "exact_F1": 0.7051282051282052,
+      "profile_accuracy": 0.7051282051282052,
+      "segment_bytes": [
+        41426,
+        47727,
+        56128,
+        57324,
+        48975,
+        57758,
+        53665,
+        53488,
+        49341,
+        52556,
+        56123,
+        41428,
+        45544,
+        40935
+      ],
+      "segment_counts": [
+        [
+          16,
+          1,
+          18
+        ],
+        [
+          21,
+          7,
+          14
+        ],
+        [
+          27,
+          8,
+          11
+        ],
+        [
+          23,
+          6,
+          22
+        ],
+        [
+          25,
+          3,
+          12
+        ],
+        [
+          29,
+          9,
+          11
+        ],
+        [
+          25,
+          8,
+          13
+        ],
+        [
+          30,
+          7,
+          7
+        ],
+        [
+          27,
+          7,
+          10
+        ],
+        [
+          29,
+          2,
+          18
+        ],
+        [
+          26,
+          4,
+          14
+        ],
+        [
+          25,
+          0,
+          16
+        ],
+        [
+          17,
+          7,
+          18
+        ],
+        [
+          10,
+          3,
+          20
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_26",
+      "total_bytes": 890528,
+      "base_bytes": 890528,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "4318df6bf0cac2963d6cc6108aed5163cb213dba3348c33f0760db0d3c21782b",
+      "result_rows": 6151,
+      "F1_from_author_examine": 0.733,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 560,
+        "skip": 0,
+        "quant": 26
+      },
+      "exact_F1": 0.7334058759521219,
+      "profile_accuracy": 0.7334058759521219,
+      "segment_bytes": [
+        52294,
+        60825,
+        70538,
+        71270,
+        63365,
+        73120,
+        67873,
+        67368,
+        62776,
+        66196,
+        71027,
+        53243,
+        58306,
+        52327
+      ],
+      "segment_counts": [
+        [
+          16,
+          1,
+          18
+        ],
+        [
+          20,
+          3,
+          15
+        ],
+        [
+          30,
+          5,
+          8
+        ],
+        [
+          35,
+          8,
+          10
+        ],
+        [
+          24,
+          5,
+          13
+        ],
+        [
+          26,
+          4,
+          14
+        ],
+        [
+          27,
+          7,
+          11
+        ],
+        [
+          21,
+          2,
+          16
+        ],
+        [
+          21,
+          3,
+          16
+        ],
+        [
+          29,
+          2,
+          18
+        ],
+        [
+          27,
+          4,
+          13
+        ],
+        [
+          21,
+          0,
+          20
+        ],
+        [
+          18,
+          1,
+          17
+        ],
+        [
+          22,
+          3,
+          8
+        ]
+      ]
+    }
+  ],
+  "all_configuration_count": 24,
+  "csv_sha256": {
+    "profile.csv": "6ba6f7ca682e0c75404d5b6a3da32e995ca3054fb032eafb488881c53f66a2df",
+    "source.csv": "0de97edb73831d558a342fc92e536b9bb13a3e2367b91f1567811609bf580b1d",
+    "stat.csv": "7f5ac89e7fe1ebb96c4941a1b5600c66b068f434e60aebf95dfa51af55e06bab"
+  },
+  "empty_accuracy_policy": "Undefined accuracy is retained as null; native unused profile accuracy field uses 0 only for control ordering, not a reported perfect F1."
+}

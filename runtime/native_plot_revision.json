@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-06T17:40:28.932575+00:00",
+  "status": "numerically_unchanged_and_visual_reviewed",
+  "original_generator_sha256": "c2ffd5be44906d32ffb1eea1db22480377af07222574fb41ddd0353a48d32152",
+  "archived_generator": "results/runtime_helper_versions/c2ffd5be44906d32ffb1eea1db22480377af07222574fb41ddd0353a48d32152/finalize_comparison.py",
+  "archive": "results/native_plot_before_layout_20261106T174028Z",
+  "original_artifact_sha256": {
+    "changed_data_comparison.json": "5a5fc5cdd476aaf583ea886e408063348980fd0c08a458b5c98bf81b96404af4",
+    "changed_data_comparison.csv": "6d405b045e2097b8bccd1bc950893b394eaea07707f3e3a7d507458db710a32e",
+    "changed_data_comparison.png": "9d52556f5d118ffbd1ef921aa1abbc7f27a62bf200617666997a543a52234cde",
+    "changed_data_comparison.pdf": "b12402cc6d2c89bd8982f8bf6947b305e34caf1d50fa85859a478e7d7e11d076",
+    "changed_data_comparison.svg": "d8ab0bfd58ef0c41587f7fdbb173ab47a79629bee7d818b6e5ef763f3300cbee",
+    "comparison_progress.json": "fc8b821a91460e8425202c14013e05b8f3c30a6d48384b0d9a4fefdf2b8c71ac"
+  },
+  "reason": "Zero-F1 markers are clipped and legends cover data points; move legends below axes and add plot margins.",
+  "scope": "Presentation only; raw results and metric semantics unchanged.",
+  "completed_utc": "2026-11-06T17:41:20.112119+00:00",
+  "new_generator_sha256": "42f56fe9ad28227732c8bbc989412650ab86ee68b4f1458b973b8b461a440338",
+  "export_log_sha256": "6f25293b55cea90a2bbda7e90fac6bb05e5dd0023c050b7774dc53ba9af0df4c",
+  "numerical_csv_unchanged": true,
+  "paired_rows_and_summary_unchanged": true,
+  "new_artifact_sha256": {
+    "changed_data_comparison.json": "52d1be2224de91590da204cc38b607a970357c949b41301c3c937f9944187c67",
+    "changed_data_comparison.csv": "6d405b045e2097b8bccd1bc950893b394eaea07707f3e3a7d507458db710a32e",
+    "changed_data_comparison.png": "034a1e7ce989fee6caf05ee0ba839bf22e7e9ac4c0290c964cc3a8595282e843",
+    "changed_data_comparison.pdf": "4534058d994f5092cda9ade1e6055af348bc5bc5010f91febfa029d4d1f2ec95",
+    "changed_data_comparison.svg": "a82155b43001c3078bf6ab9eed422b32cfb6842290e9945c059fbd7df1e37f39",
+    "comparison_progress.json": "3e0668381d1e3285b8572fa3b1ab16ba45f3e2fef1fb793f0fee4544323beab0"
+  },
+  "visual_review_sha256": "2810b77625ef5a7893c7ae49040908b1b4c2a64f7cf23fd9ced0244992fdeea3"
+}

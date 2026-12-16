@@ -1,0 +1,79 @@
+{
+ "pred_conf": 0.5,
+ "summary": {
+  "dedup=True/Traffic": {
+   "n": 4,
+   "equal_budget_mean_F1_dds_minus_aws": -0.09721330439565457,
+   "equal_budget_dds_more_accurate": 1,
+   "equal_budget_mean_aws_over_dds_bytes": 1.436085958869646,
+   "matched": 3,
+   "not_matched_up_to_4x": 1,
+   "mean_saving_at_match": 0.39011476189374955,
+   "median_saving_at_match": 0.36110956326684984,
+   "min_saving": 0.23764201556421682,
+   "max_saving": 0.5715927068501819
+  },
+  "dedup=True/Dashcam": {
+   "n": 9,
+   "equal_budget_mean_F1_dds_minus_aws": 0.031865047484544134,
+   "equal_budget_dds_more_accurate": 9,
+   "equal_budget_mean_aws_over_dds_bytes": 0.7398545406514899,
+   "matched": 2,
+   "not_matched_up_to_4x": 7,
+   "mean_saving_at_match": 0.32390365436317925,
+   "median_saving_at_match": 0.32390365436317925,
+   "min_saving": 0.315080032215429,
+   "max_saving": 0.3327272765109295
+  },
+  "dedup=True/ALL": {
+   "n": 13,
+   "equal_budget_mean_F1_dds_minus_aws": -0.00785136847859393,
+   "equal_budget_dds_more_accurate": 10,
+   "equal_budget_mean_aws_over_dds_bytes": 0.9540795924109226,
+   "matched": 5,
+   "not_matched_up_to_4x": 8,
+   "mean_saving_at_match": 0.3636303188815214,
+   "median_saving_at_match": 0.3327272765109295,
+   "min_saving": 0.23764201556421682,
+   "max_saving": 0.5715927068501819
+  },
+  "dedup=False/Traffic": {
+   "n": 4,
+   "equal_budget_mean_F1_dds_minus_aws": -0.05317306565838792,
+   "equal_budget_dds_more_accurate": 1,
+   "equal_budget_mean_aws_over_dds_bytes": 0.8417740161730565,
+   "matched": 3,
+   "not_matched_up_to_4x": 1,
+   "mean_saving_at_match": -0.5247451194859946,
+   "median_saving_at_match": -0.5053151003268852,
+   "min_saving": -0.9166327523666282,
+   "max_saving": -0.15228750576447037
+  },
+  "dedup=False/Dashcam": {
+   "n": 9,
+   "equal_budget_mean_F1_dds_minus_aws": 0.024378265540949646,
+   "equal_budget_dds_more_accurate": 9,
+   "equal_budget_mean_aws_over_dds_bytes": 0.7966353738829353,
+   "matched": 2,
+   "not_matched_up_to_4x": 7,
+   "mean_saving_at_match": 0.2677436832594246,
+   "median_saving_at_match": 0.2677436832594246,
+   "min_saving": 0.24824732482396794,
+   "max_saving": 0.28724004169488127
+  },
+  "dedup=False/ALL": {
+   "n": 13,
+   "equal_budget_mean_F1_dds_minus_aws": 0.0005163174796150113,
+   "equal_budget_dds_more_accurate": 10,
+   "equal_budget_mean_aws_over_dds_bytes": 0.8105241868952803,
+   "matched": 5,
+   "not_matched_up_to_4x": 8,
+   "mean_saving_at_match": -0.20774959838782692,
+   "median_saving_at_match": -0.15228750576447037,
+   "min_saving": -0.9166327523666282,
+   "max_saving": 0.28724004169488127
+  }
+ },
+ "script_sha256": "31dc3616b7919ad105ae63bc44d4af182fd41a3b2ef3df941665f398a33e6d4b",
+ "protocol_sha256": "6051da0a5e00ee65a50c89aaf023ae9edb9eecffc78e00aa64b3b788ed97a4ce"
+}

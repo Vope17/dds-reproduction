@@ -1,0 +1,465 @@
+warning: Cargo.toml: `package.edition` is unspecified, defaulting to `2015` while the latest is `2024`
+warning: `awstream` (manifest) generated 1 warning
+    Updating crates.io index
+     Locking 150 packages to highest compatible versions
+      Adding bincode v0.8.0 (available: v3.0.0)
+      Adding bytes v0.4.12 (available: v1.12.1)
+      Adding env_logger v0.3.5 (available: v0.11.11)
+      Adding error-chain v0.11.0 (available: v0.12.4)
+      Adding futures v0.1.31 (available: v0.3.34)
+      Adding log v0.3.9 (available: v0.4.35)
+      Adding tokio-timer v0.1.2 (available: v0.2.13)
+      Adding toml v0.4.10 (available: v1.2.0+spec-1.1.0)
+ Downloading crates ...
+  Downloaded atty v0.2.14
+  Downloaded fnv v1.0.7
+  Downloaded cfg-if v1.0.5
+  Downloaded utf8-ranges v0.1.3
+  Downloaded tokio-udp v0.1.6
+  Downloaded winapi-build v0.1.1
+  Downloaded adler2 v2.0.1
+  Downloaded iovec v0.1.4
+  Downloaded cfg-if v0.1.10
+  Downloaded deque v0.3.2
+  Downloaded env_logger v0.3.5
+  Downloaded lazy_static v1.5.1
+  Downloaded num-traits v0.1.43
+  Downloaded num_cpus v1.17.0
+  Downloaded rand v0.3.23
+  Downloaded semver-parser v0.7.0
+  Downloaded mio-uds v0.6.8
+  Downloaded rustc_version v0.2.3
+  Downloaded tokio-service v0.1.0
+  Downloaded strsim v0.8.0
+  Downloaded tokio-codec v0.1.2
+  Downloaded tokio-tcp v0.1.4
+  Downloaded take v0.1.0
+  Downloaded thread_local v0.2.7
+  Downloaded memoffset v0.5.6
+  Downloaded scoped-tls v0.1.2
+  Downloaded futures-cpupool v0.1.8
+  Downloaded maybe-uninit v2.0.0
+  Downloaded unicode-xid v0.0.4
+  Downloaded vec_map v0.8.2
+  Downloaded tokio-executor v0.1.10
+  Downloaded unicode-ident v1.0.27
+  Downloaded memchr v0.1.11
+  Downloaded structopt v0.1.7
+  Downloaded smallvec v0.2.1
+  Downloaded slab v0.3.0
+  Downloaded structopt-derive v0.1.6
+  Downloaded itoa v1.0.18
+  Downloaded lock_api v0.3.4
+  Downloaded kernel32-sys v0.2.2
+  Downloaded csv-core v0.1.13
+  Downloaded either v1.19.0
+  Downloaded ansi_term v0.12.1
+  Downloaded bitflags v1.3.2
+  Downloaded crossbeam-queue v0.2.3
+  Downloaded error-chain v0.11.0
+  Downloaded log v0.3.9
+  Downloaded byteorder v1.5.0
+  Downloaded tokio-uds v0.2.7
+  Downloaded thread-id v2.0.0
+  Downloaded scopeguard v1.2.0
+  Downloaded autocfg v1.5.1
+  Downloaded toml v0.4.10
+  Downloaded parking_lot_core v0.6.3
+  Downloaded tokio-reactor v0.1.12
+  Downloaded quote v0.3.15
+  Downloaded semver v0.9.0
+  Downloaded synom v0.11.3
+  Downloaded tokio-fs v0.1.7
+  Downloaded tokio-current-thread v0.1.7
+  Downloaded smallvec v0.6.14
+  Downloaded rustc-demangle v0.1.28
+  Downloaded textwrap v0.11.0
+  Downloaded tokio-timer v0.1.2
+  Downloaded quote v1.0.47
+  Downloaded slab v0.4.12
+  Downloaded bytes v0.4.12
+  Downloaded addr2line v0.27.1
+  Downloaded iana-time-zone v0.1.65
+  Downloaded crossbeam-deque v0.7.4
+  Downloaded crossbeam-utils v0.7.2
+  Downloaded unicode-width v0.1.14
+  Downloaded crossbeam-epoch v0.8.2
+  Downloaded parking_lot v0.9.0
+  Downloaded tokio-timer v0.2.13
+  Downloaded tokio-io v0.1.13
+  Downloaded net2 v0.2.39
+  Downloaded itertools v0.5.10
+  Downloaded log v0.4.35
+  Downloaded ryu v1.0.23
+  Downloaded winapi v0.2.8
+  Downloaded num-traits v0.2.19
+  Downloaded proc-macro2 v1.0.107
+  Downloaded tokio-threadpool v0.1.18
+  Downloaded syn v0.11.11
+  Downloaded serde_derive v1.0.229
+  Downloaded tokio-proto v0.1.1
+  Downloaded tokio-sync v0.1.8
+  Downloaded miniz_oxide v0.9.1
+  Downloaded bincode v0.8.0
+  Downloaded tokio-core v0.1.18
+  Downloaded serde_core v1.0.229
+  Downloaded backtrace v0.3.77
+  Downloaded rand v0.4.6
+  Downloaded tokio v0.1.22
+  Downloaded serde v1.0.229
+  Downloaded rayon v0.6.0
+  Downloaded memchr v2.8.3
+  Downloaded mio v0.6.23
+  Downloaded regex-syntax v0.3.9
+  Downloaded regex v0.1.80
+  Downloaded futures v0.1.31
+  Downloaded chrono v0.4.45
+  Downloaded clap v2.34.0
+  Downloaded aho-corasick v0.5.3
+  Downloaded syn v3.0.9
+  Downloaded gimli v0.34.0
+  Downloaded object v0.40.0
+  Downloaded libc v0.2.191
+  Downloaded csv v1.4.0
+   Compiling libc v0.2.191
+   Compiling autocfg v1.5.1
+   Compiling cfg-if v0.1.10
+   Compiling futures v0.1.31
+   Compiling crossbeam-utils v0.7.2
+   Compiling maybe-uninit v2.0.0
+   Compiling log v0.4.35
+   Compiling lazy_static v1.5.1
+   Compiling semver-parser v0.7.0
+   Compiling semver v0.9.0
+   Compiling iovec v0.1.4
+   Compiling rustc_version v0.2.3
+   Compiling scopeguard v1.2.0
+   Compiling num_cpus v1.17.0
+   Compiling slab v0.4.12
+   Compiling byteorder v1.5.0
+   Compiling tokio-executor v0.1.10
+   Compiling bytes v0.4.12
+   Compiling parking_lot_core v0.6.3
+   Compiling tokio-io v0.1.13
+   Compiling parking_lot v0.9.0
+   Compiling smallvec v0.6.14
+   Compiling net2 v0.2.39
+   Compiling memoffset v0.5.6
+   Compiling mio v0.6.23
+   Compiling lock_api v0.3.4
+   Compiling crossbeam-epoch v0.8.2
+   Compiling serde_core v1.0.229
+   Compiling fnv v1.0.7
+   Compiling tokio-sync v0.1.8
+   Compiling winapi-build v0.1.1
+   Compiling kernel32-sys v0.2.2
+   Compiling tokio-reactor v0.1.12
+   Compiling memchr v2.8.3
+   Compiling serde v1.0.229
+   Compiling proc-macro2 v1.0.107
+   Compiling crossbeam-deque v0.7.4
+   Compiling tokio-codec v0.1.2
+   Compiling crossbeam-queue v0.2.3
+   Compiling num-traits v0.2.19
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling winapi v0.2.8
+   Compiling tokio-threadpool v0.1.18
+   Compiling mio-uds v0.6.8
+   Compiling rand v0.4.6
+   Compiling unicode-xid v0.0.4
+   Compiling unicode-width v0.1.14
+   Compiling synom v0.11.3
+   Compiling textwrap v0.11.0
+   Compiling rand v0.3.23
+   Compiling tokio-fs v0.1.7
+   Compiling tokio-uds v0.2.7
+   Compiling thread-id v2.0.0
+   Compiling tokio-udp v0.1.6
+   Compiling tokio-tcp v0.1.4
+   Compiling tokio-current-thread v0.1.7
+   Compiling tokio-timer v0.2.13
+   Compiling memchr v0.1.11
+   Compiling atty v0.2.14
+   Compiling strsim v0.8.0
+   Compiling adler2 v2.0.1
+   Compiling quote v0.3.15
+   Compiling ansi_term v0.12.1
+   Compiling bitflags v1.3.2
+   Compiling gimli v0.34.0
+   Compiling vec_map v0.8.2
+   Compiling clap v2.34.0
+   Compiling addr2line v0.27.1
+   Compiling syn v0.11.11
+   Compiling miniz_oxide v0.9.1
+   Compiling tokio v0.1.22
+   Compiling aho-corasick v0.5.3
+   Compiling thread_local v0.2.7
+   Compiling syn v3.0.9
+   Compiling csv-core v0.1.13
+   Compiling object v0.40.0
+   Compiling log v0.3.9
+   Compiling utf8-ranges v0.1.3
+   Compiling deque v0.3.2
+   Compiling ryu v1.0.23
+   Compiling scoped-tls v0.1.2
+   Compiling itoa v1.0.18
+   Compiling rustc-demangle v0.1.28
+   Compiling either v1.19.0
+   Compiling slab v0.3.0
+   Compiling cfg-if v1.0.5
+   Compiling regex-syntax v0.3.9
+   Compiling backtrace v0.3.77
+   Compiling regex v0.1.80
+   Compiling itertools v0.5.10
+   Compiling csv v1.4.0
+   Compiling tokio-core v0.1.18
+   Compiling rayon v0.6.0
+   Compiling serde_derive v1.0.229
+   Compiling structopt-derive v0.1.6
+   Compiling structopt v0.1.7
+   Compiling num-traits v0.1.43
+   Compiling tokio-service v0.1.0
+   Compiling take v0.1.0
+   Compiling smallvec v0.2.1
+   Compiling iana-time-zone v0.1.65
+   Compiling chrono v0.4.45
+   Compiling evaluation v0.1.0 (/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation)
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/acc.rs:294:33
+    |
+294 |                 (i, ::std::f64::NAN)
+    |                                 ^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated function `rand::sample`: renamed to seq::sample_iter
+ --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:6:12
+  |
+6 | use rand::{sample, thread_rng};
+  |            ^^^^^^
+
+warning: use of deprecated function `rand::sample`: renamed to seq::sample_iter
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:255:22
+    |
+255 |         let subset = sample(&mut rng, self.set.iter(), n)
+    |                      ^^^^^^
+
+warning: using `.clone()` on a double reference, which returns `&profile::Configuration<T>` instead of cloning the inner type
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:257:24
+    |
+257 |             .map(|i| *i.clone())
+    |                        ^^^^^^^^
+    |
+    = note: `#[warn(suspicious_double_ref_op)]` on by default
+
+   Compiling tokio-proto v0.1.1
+   Compiling bincode v0.8.0
+   Compiling env_logger v0.3.5
+   Compiling error-chain v0.11.0
+   Compiling tokio-timer v0.1.2
+warning: `evaluation` (lib) generated 4 warnings
+   Compiling toml v0.4.10
+   Compiling futures-cpupool v0.1.8
+   Compiling awstream v0.1.0 (/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/runtime)
+warning: unused doc comment
+ --> src/errors.rs:3:1
+  |
+3 | /// Creates the Error, ErrorKind, ResultExt, and Result types
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+  |
+  = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+  = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary trailing semicolon
+   --> src/profile.rs:296:48
+    |
+296 |         assert_eq!(profile.init_config().v, 0);;
+    |                                                ^ help: remove this semicolon
+    |
+    = note: `#[warn(redundant_semicolons)]` (part of `#[warn(unused)]`) on by default
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+  --> src/socket.rs:72:9
+   |
+72 |         try!(self.encoder.encode(item, &mut self.buffer));
+   |         ^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+  --> src/socket.rs:65:13
+   |
+65 |             try!(self.poll_complete());
+   |             ^^^
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+   --> src/socket.rs:152:33
+    |
+152 |                     let frame = try!(self.decoder.decode_eof(&mut self.buffer));
+    |                                 ^^^
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+   --> src/socket.rs:158:38
+    |
+158 |                 if let Some(frame) = try!(self.decoder.decode(&mut self.buffer)) {
+    |                                      ^^^
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:77:49
+   |
+77 |         throughput.update(1000).expect(&errmsg);;
+   |                                                 ^ help: remove this semicolon
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:78:46
+   |
+78 |         latency_mon.update().expect(&errmsg);;
+   |                                              ^ help: remove this semicolon
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:96:59
+   |
+96 |             reporter.throughput.add(size).expect(&errmsg);;
+   |                                                           ^ help: remove this semicolon
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:211:14
+    |
+211 |             0...100 => 10.0 * ideal,
+    |              ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+    = note: `#[warn(ellipsis_inclusive_range_patterns)]` (part of `#[warn(rust_2021_compatibility)]`) on by default
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:212:16
+    |
+212 |             100...200 => 7.0 * ideal,
+    |                ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:213:16
+    |
+213 |             200...300 => 4.0 * ideal,
+    |                ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+
+warning: use of deprecated method `std::error::Error::description`: use the Display impl or to_string()
+  --> src/errors.rs:4:1
+   |
+ 4 | / error_chain!{
+ 5 | |     errors {
+ 6 | |         SourceData {
+ 7 | |             description("error in generating source data")
+...  |
+36 | | }
+   | |_^
+   |
+   = note: this warning originates in the macro `impl_error_chain_processed` which comes from the expansion of the macro `error_chain` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+  --> src/utils.rs:33:37
+   |
+33 |         assert!(init != ::std::f64::NAN);
+   |                                     ^^^
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+  --> src/utils.rs:43:39
+   |
+43 |         assert!(sample != ::std::f64::NAN);
+   |                                       ^^^
+
+warning: use of deprecated constant `std::f64::INFINITY`: replaced by the `INFINITY` associated constant on `f64`
+   --> src/server.rs:146:57
+    |
+146 |             net_latency: StreamingStat::new(::std::f64::INFINITY, 10),
+    |                                                         ^^^^^^^^
+
+warning: use of deprecated constant `std::f64::INFINITY`: replaced by the `INFINITY` associated constant on `f64`
+   --> src/server.rs:147:57
+    |
+147 |             app_latency: StreamingStat::new(::std::f64::INFINITY, 10),
+    |                                                         ^^^^^^^^
+
+warning: use of deprecated method `std::error::Error::cause`: replaced by Error::source, which can support downcasting
+  --> src/errors.rs:4:1
+   |
+ 4 | / error_chain!{
+ 5 | |     errors {
+ 6 | |         SourceData {
+ 7 | |             description("error in generating source data")
+...  |
+36 | | }
+   | |_^
+   |
+   = note: this warning originates in the macro `impl_error_chain_processed` which comes from the expansion of the macro `error_chain` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: use of deprecated method `std::error::Error::description`: use the Display impl or to_string()
+  --> src/errors.rs:42:56
+   |
+42 |         Self::from_kind(ErrorKind::SyncPoisonError(err.description().to_string()))
+   |                                                        ^^^^^^^^^^^
+
+warning: a method with this name may be added to the standard library in the future
+   --> src/socket.rs:172:43
+    |
+172 |             if 0 == try_ready!(self.inner.read_buf(&mut self.buffer)) {
+    |                                           ^^^^^^^^
+    |
+    = help: call with fully qualified syntax `tokio_io::AsyncRead::read_buf(...)` to keep using the current method
+    = warning: once this associated item is added to the standard library, the ambiguity may cause an error or change in behavior!
+    = note: for more information, see issue #48919 <https://github.com/rust-lang/rust/issues/48919>
+    = note: `#[warn(unstable_name_collisions)]` (part of `#[warn(future_incompatible)]`) on by default
+
+warning: use of deprecated method `tokio_io::AsyncRead::framed`: Use tokio_codec::Decoder::framed instead
+  --> src/server.rs:55:28
+   |
+55 |     let transport = socket.framed(AsCodec::default());
+   |                            ^^^^^^
+
+warning: use of deprecated method `bytes::BufMut::put_u64`: use put_u64_be or put_u64_le
+   --> src/lib.rs:353:13
+    |
+353 |         buf.put_u64::<BigEndian>(payload_size);
+    |             ^^^^^^^
+
+warning: multiple patterns overlap on their endpoints
+   --> src/server.rs:212:13
+    |
+211 |             0...100 => 10.0 * ideal,
+    |             ------- this range overlaps on `100_u64`...
+212 |             100...200 => 7.0 * ideal,
+    |             ^^^^^^^^^ ... with this range
+    |
+    = note: you likely meant to write mutually exclusive ranges
+    = note: `#[warn(overlapping_range_endpoints)]` on by default
+
+warning: multiple patterns overlap on their endpoints
+   --> src/server.rs:213:13
+    |
+212 |             100...200 => 7.0 * ideal,
+    |             --------- this range overlaps on `200_u64`...
+213 |             200...300 => 4.0 * ideal,
+    |             ^^^^^^^^^ ... with this range
+    |
+    = note: you likely meant to write mutually exclusive ranges
+
+warning: `awstream` (lib test) generated 24 warnings (run `cargo fix --lib -p awstream --tests` to apply 3 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 23.54s
+     Running unittests src/lib.rs (/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/target/debug/deps/awstream-9a13165bf20772dd)
+
+running 4 tests
+test profile::tests::test_profile_with_one_record ... ok
+test profile::tests::test_profile_stickiness ... ok
+test profile::tests::test_profile_simple_get ... ok
+test tests::encode_decode_works ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

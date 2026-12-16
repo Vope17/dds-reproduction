@@ -1,0 +1,49 @@
+{
+  "status": "fixed_before_model_inference",
+  "replacement_authorization": "2026-11-05 user allows alternative videos, explicitly labeled changed-data reproduction",
+  "official_index": "https://changedetection.vitalab.usherbrooke.ca/dataset2014/",
+  "index_sha256": "c1fc36c84b27a846db991995fda8364f0d68276c4bab38ba807d2cfdedab6b84",
+  "reason": "Vehicle road-surveillance sequences from the official CDnet index; preserve two canonical Traffic samples and add these five to reach seven. No model-result filtering.",
+  "datasets": [
+    {
+      "category": "baseline",
+      "sequence": "highway",
+      "index_stride": 24,
+      "frame_limit": null,
+      "timebase": "not verified; fixed frame-index stride24",
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/baseline/highway.zip"
+    },
+    {
+      "category": "cameraJitter",
+      "sequence": "traffic",
+      "index_stride": 24,
+      "frame_limit": null,
+      "timebase": "not verified; fixed frame-index stride24",
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/cameraJitter/traffic.zip"
+    },
+    {
+      "category": "lowFramerate",
+      "sequence": "tramCrossroad_1fps",
+      "index_stride": 1,
+      "frame_limit": 600,
+      "publisher_nominal_fps": 1,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/lowFramerate/tramCrossroad_1fps.zip"
+    },
+    {
+      "category": "lowFramerate",
+      "sequence": "tunnelExit_0_35fps",
+      "index_stride": 1,
+      "frame_limit": 210,
+      "publisher_nominal_fps": 0.35,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/lowFramerate/tunnelExit_0_35fps.zip"
+    },
+    {
+      "category": "lowFramerate",
+      "sequence": "turnpike_0_5fps",
+      "index_stride": 1,
+      "frame_limit": 300,
+      "publisher_nominal_fps": 0.5,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/lowFramerate/turnpike_0_5fps.zip"
+    }
+  ]
+}

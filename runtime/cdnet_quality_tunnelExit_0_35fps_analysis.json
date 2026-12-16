@@ -1,0 +1,828 @@
+{
+  "scope": "Single author replacement_traffic_cdnet_tunnelExit_0_35fps sample, 210 frames; static quality profile, not full AWStream",
+  "run_record_sha256": "06453ae1981a612974f91a1a22f70a9b74d5df393432d70db30ebf9409e2a9da",
+  "author_eval_sha256": "54616f16fd2c5fc42f56eec908e3f55aa3fbac987e305d3c64a757f7d1f6dfd6",
+  "evaluator": "Four task-specific author functions loaded from trial workspace/examine.py; label/zero-division patches are documented in task_adapter.json",
+  "shared_evaluation": {
+    "class": "vehicle",
+    "iou": 0.3,
+    "gt_confidence": 0.3,
+    "max_area": 0.04
+  },
+  "reference_diagnostics": {
+    "eligible_GT_boxes": 534,
+    "frames_with_eligible_GT": 210,
+    "GT_boxes_before_area_filter": 718,
+    "area_filter_removed_fraction": 0.2562674094707521,
+    "definition": "Per-frame GT detections of the task class at confidence >=.3; eligible counts apply the unchanged max-area .04. No clip exclusion or metric change."
+  },
+  "undefined_metric_policy": "F1 is null for zero denominator; rows remain in CSV. No undefined point is ranked or plotted as perfect accuracy.",
+  "main_prediction_confidence": 0.5,
+  "sensitivity_prediction_confidence": 0.3,
+  "normalization_bytes": 2323725,
+  "measurements": [
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_36",
+      "total_bytes": 201775,
+      "base_bytes": 201775,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "05094233e205be68def7c43fd4dac855d4e8308906b902ad127cde3ee5190c13",
+      "result_rows": 5924,
+      "F1_from_author_examine": 0.549,
+      "normalized_bytes": 0.08683256409428826,
+      "evaluation_pred_0.5": {
+        "tp": 206,
+        "fp": 10,
+        "fn": 328,
+        "F1_exact": 0.5493333333333333,
+        "F1_author_rounded": 0.549
+      },
+      "evaluation_pred_0.3": {
+        "tp": 270,
+        "fp": 28,
+        "fn": 264,
+        "F1_exact": 0.6490384615384616,
+        "F1_author_rounded": 0.649
+      },
+      "resolution": 0.8,
+      "qp": 36
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_26",
+      "total_bytes": 890528,
+      "base_bytes": 890528,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "4318df6bf0cac2963d6cc6108aed5163cb213dba3348c33f0760db0d3c21782b",
+      "result_rows": 6151,
+      "F1_from_author_examine": 0.733,
+      "normalized_bytes": 0.38323295570689303,
+      "evaluation_pred_0.5": {
+        "tp": 337,
+        "fp": 48,
+        "fn": 197,
+        "F1_exact": 0.7334058759521219,
+        "F1_author_rounded": 0.733
+      },
+      "evaluation_pred_0.3": {
+        "tp": 399,
+        "fp": 95,
+        "fn": 135,
+        "F1_exact": 0.7762645914396887,
+        "F1_author_rounded": 0.776
+      },
+      "resolution": 0.8,
+      "qp": 26
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 336858,
+      "base_bytes": 201775,
+      "second_phase_bytes": 135083,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "b075b618b67624a9d3b3a5ab0715161e446d798449c84c7c9314b1baa512c564",
+      "result_rows": 520,
+      "F1_from_author_examine": 0.586,
+      "normalized_bytes": 0.14496465803827904,
+      "evaluation_pred_0.5": {
+        "tp": 227,
+        "fp": 14,
+        "fn": 307,
+        "F1_exact": 0.5858064516129032,
+        "F1_author_rounded": 0.586
+      },
+      "evaluation_pred_0.3": {
+        "tp": 283,
+        "fp": 34,
+        "fn": 251,
+        "F1_exact": 0.6650998824911868,
+        "F1_author_rounded": 0.665
+      }
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_26",
+      "total_bytes": 702418,
+      "base_bytes": 702418,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "cc9441f3bdeb9911bdfa13a32e186f03415295b0020b67bef839b663b50f6e9f",
+      "result_rows": 5932,
+      "F1_from_author_examine": 0.705,
+      "normalized_bytes": 0.3022810358368568,
+      "evaluation_pred_0.5": {
+        "tp": 330,
+        "fp": 72,
+        "fn": 204,
+        "F1_exact": 0.7051282051282052,
+        "F1_author_rounded": 0.705
+      },
+      "evaluation_pred_0.3": {
+        "tp": 412,
+        "fp": 107,
+        "fn": 122,
+        "F1_exact": 0.7825261158594492,
+        "F1_author_rounded": 0.783
+      },
+      "resolution": 0.7,
+      "qp": 26
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_26",
+      "total_bytes": 436454,
+      "base_bytes": 436454,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "c44597d36105a2353640e93878f51a1eb4bb96754bb1a1a8f46854a6733e842e",
+      "result_rows": 5142,
+      "F1_from_author_examine": 0.636,
+      "normalized_bytes": 0.1878251514271267,
+      "evaluation_pred_0.5": {
+        "tp": 275,
+        "fp": 58,
+        "fn": 257,
+        "F1_exact": 0.6358381502890174,
+        "F1_author_rounded": 0.636
+      },
+      "evaluation_pred_0.3": {
+        "tp": 341,
+        "fp": 87,
+        "fn": 191,
+        "F1_exact": 0.7104166666666667,
+        "F1_author_rounded": 0.71
+      },
+      "resolution": 0.5,
+      "qp": 26
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_28",
+      "total_bytes": 620063,
+      "base_bytes": 620063,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "19738847b89591f4727540601dba3b5537ea9ec00f22800cd4c105ff92e9d65d",
+      "result_rows": 6073,
+      "F1_from_author_examine": 0.686,
+      "normalized_bytes": 0.2668400951059183,
+      "evaluation_pred_0.5": {
+        "tp": 305,
+        "fp": 51,
+        "fn": 228,
+        "F1_exact": 0.6861642294713161,
+        "F1_author_rounded": 0.686
+      },
+      "evaluation_pred_0.3": {
+        "tp": 380,
+        "fp": 102,
+        "fn": 153,
+        "F1_exact": 0.7487684729064039,
+        "F1_author_rounded": 0.749
+      },
+      "resolution": 0.8,
+      "qp": 28
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "total_bytes": 501920,
+      "base_bytes": 501920,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "991b26f34e2a8d3c6a2a420e7f100f60eb94b2275ceca10a074499d617972175",
+      "result_rows": 5364,
+      "F1_from_author_examine": 0.67,
+      "normalized_bytes": 0.2159980204198001,
+      "evaluation_pred_0.5": {
+        "tp": 297,
+        "fp": 56,
+        "fn": 237,
+        "F1_exact": 0.6696730552423901,
+        "F1_author_rounded": 0.67
+      },
+      "evaluation_pred_0.3": {
+        "tp": 373,
+        "fp": 99,
+        "fn": 161,
+        "F1_exact": 0.7415506958250497,
+        "F1_author_rounded": 0.742
+      },
+      "resolution": 0.7,
+      "qp": 28
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_28",
+      "total_bytes": 321086,
+      "base_bytes": 321086,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "5b4ca427a4f2d53bcb53eb146261a9863138e457fce3c8e770736a6ecedbdb9f",
+      "result_rows": 5351,
+      "F1_from_author_examine": 0.574,
+      "normalized_bytes": 0.138177280013771,
+      "evaluation_pred_0.5": {
+        "tp": 233,
+        "fp": 45,
+        "fn": 301,
+        "F1_exact": 0.5738916256157636,
+        "F1_author_rounded": 0.574
+      },
+      "evaluation_pred_0.3": {
+        "tp": 313,
+        "fp": 73,
+        "fn": 221,
+        "F1_exact": 0.6804347826086956,
+        "F1_author_rounded": 0.68
+      },
+      "resolution": 0.5,
+      "qp": 28
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_30",
+      "total_bytes": 454921,
+      "base_bytes": 454921,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "46062c7e851c09b6a865a71db5f31c92fbb3a63c7e2da2ce478156119120ae45",
+      "result_rows": 6218,
+      "F1_from_author_examine": 0.667,
+      "normalized_bytes": 0.19577230524265996,
+      "evaluation_pred_0.5": {
+        "tp": 283,
+        "fp": 31,
+        "fn": 251,
+        "F1_exact": 0.6674528301886793,
+        "F1_author_rounded": 0.667
+      },
+      "evaluation_pred_0.3": {
+        "tp": 318,
+        "fp": 49,
+        "fn": 216,
+        "F1_exact": 0.7058823529411765,
+        "F1_author_rounded": 0.706
+      },
+      "resolution": 0.8,
+      "qp": 30
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_30",
+      "total_bytes": 374311,
+      "base_bytes": 374311,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "8cbf6ea403f4e72dd556eb878a4bad11ce6b7f769a31fae79134f3e087f77543",
+      "result_rows": 6101,
+      "F1_from_author_examine": 0.607,
+      "normalized_bytes": 0.16108231395711628,
+      "evaluation_pred_0.5": {
+        "tp": 263,
+        "fp": 70,
+        "fn": 270,
+        "F1_exact": 0.6073903002309469,
+        "F1_author_rounded": 0.607
+      },
+      "evaluation_pred_0.3": {
+        "tp": 354,
+        "fp": 91,
+        "fn": 179,
+        "F1_exact": 0.7239263803680982,
+        "F1_author_rounded": 0.724
+      },
+      "resolution": 0.7,
+      "qp": 30
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_30",
+      "total_bytes": 241544,
+      "base_bytes": 241544,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "0a60400c13e54dd3f086573d5c82b81facb452c8e04bf1ccf7985741da30278e",
+      "result_rows": 5419,
+      "F1_from_author_examine": 0.611,
+      "normalized_bytes": 0.10394689560942022,
+      "evaluation_pred_0.5": {
+        "tp": 240,
+        "fp": 12,
+        "fn": 294,
+        "F1_exact": 0.6106870229007634,
+        "F1_author_rounded": 0.611
+      },
+      "evaluation_pred_0.3": {
+        "tp": 266,
+        "fp": 24,
+        "fn": 268,
+        "F1_exact": 0.6456310679611651,
+        "F1_author_rounded": 0.646
+      },
+      "resolution": 0.5,
+      "qp": 30
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_32",
+      "total_bytes": 341064,
+      "base_bytes": 341064,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "be28442458b8211dab2fefcefe7389667ad2a1546825284d0ce7986c25da7fc2",
+      "result_rows": 5759,
+      "F1_from_author_examine": 0.625,
+      "normalized_bytes": 0.14677468289061743,
+      "evaluation_pred_0.5": {
+        "tp": 255,
+        "fp": 27,
+        "fn": 279,
+        "F1_exact": 0.625,
+        "F1_author_rounded": 0.625
+      },
+      "evaluation_pred_0.3": {
+        "tp": 294,
+        "fp": 53,
+        "fn": 240,
+        "F1_exact": 0.6674233825198638,
+        "F1_author_rounded": 0.667
+      },
+      "resolution": 0.8,
+      "qp": 32
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_32",
+      "total_bytes": 283655,
+      "base_bytes": 283655,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "a5bc21265844e2c433defe437302e87477da7e18443b65251de4b7bbede924e8",
+      "result_rows": 5718,
+      "F1_from_author_examine": 0.628,
+      "normalized_bytes": 0.12206909165241153,
+      "evaluation_pred_0.5": {
+        "tp": 257,
+        "fp": 28,
+        "fn": 277,
+        "F1_exact": 0.6275946275946276,
+        "F1_author_rounded": 0.628
+      },
+      "evaluation_pred_0.3": {
+        "tp": 315,
+        "fp": 54,
+        "fn": 219,
+        "F1_exact": 0.6976744186046512,
+        "F1_author_rounded": 0.698
+      },
+      "resolution": 0.7,
+      "qp": 32
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_32",
+      "total_bytes": 176982,
+      "base_bytes": 176982,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "7241723c9bcb3f7caf318eaeb56728cb29ad158089acbcc995d1aa743b497b3f",
+      "result_rows": 4169,
+      "F1_from_author_examine": 0.608,
+      "normalized_bytes": 0.07616305716037827,
+      "evaluation_pred_0.5": {
+        "tp": 237,
+        "fp": 9,
+        "fn": 297,
+        "F1_exact": 0.6076923076923076,
+        "F1_author_rounded": 0.608
+      },
+      "evaluation_pred_0.3": {
+        "tp": 257,
+        "fp": 16,
+        "fn": 277,
+        "F1_exact": 0.6369268897149938,
+        "F1_author_rounded": 0.637
+      },
+      "resolution": 0.5,
+      "qp": 32
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_34",
+      "total_bytes": 260463,
+      "base_bytes": 260463,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "e68e074552013e3e1c7473619eddf8ff3f234a6c79e5669f5df742f5b7d2a50d",
+      "result_rows": 5388,
+      "F1_from_author_examine": 0.622,
+      "normalized_bytes": 0.1120885646967692,
+      "evaluation_pred_0.5": {
+        "tp": 245,
+        "fp": 9,
+        "fn": 289,
+        "F1_exact": 0.6218274111675127,
+        "F1_author_rounded": 0.622
+      },
+      "evaluation_pred_0.3": {
+        "tp": 278,
+        "fp": 22,
+        "fn": 256,
+        "F1_exact": 0.6666666666666666,
+        "F1_author_rounded": 0.667
+      },
+      "resolution": 0.8,
+      "qp": 34
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_34",
+      "total_bytes": 218233,
+      "base_bytes": 218233,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "88bcf74c540c80cc7cd665bcfc2e96072a0581b79c6fd143557a1367843edebc",
+      "result_rows": 5178,
+      "F1_from_author_examine": 0.603,
+      "normalized_bytes": 0.09391515777469366,
+      "evaluation_pred_0.5": {
+        "tp": 235,
+        "fp": 10,
+        "fn": 299,
+        "F1_exact": 0.6033376123234917,
+        "F1_author_rounded": 0.603
+      },
+      "evaluation_pred_0.3": {
+        "tp": 255,
+        "fp": 17,
+        "fn": 279,
+        "F1_exact": 0.6327543424317618,
+        "F1_author_rounded": 0.633
+      },
+      "resolution": 0.7,
+      "qp": 34
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_34",
+      "total_bytes": 138891,
+      "base_bytes": 138891,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "579b69a582ce1f7b81c136916fb867d8e84d9daeb665d2996b8537c9bc48fb79",
+      "result_rows": 3844,
+      "F1_from_author_examine": 0.495,
+      "normalized_bytes": 0.059770842074686116,
+      "evaluation_pred_0.5": {
+        "tp": 178,
+        "fp": 7,
+        "fn": 356,
+        "F1_exact": 0.4951321279554937,
+        "F1_author_rounded": 0.495
+      },
+      "evaluation_pred_0.3": {
+        "tp": 225,
+        "fp": 15,
+        "fn": 309,
+        "F1_exact": 0.5813953488372093,
+        "F1_author_rounded": 0.581
+      },
+      "resolution": 0.5,
+      "qp": 34
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_36",
+      "total_bytes": 170448,
+      "base_bytes": 170448,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "5dbfc77bb84d40f2c028db35ee684c54215bf81937088fa77a230d86a2f2a474",
+      "result_rows": 4940,
+      "F1_from_author_examine": 0.589,
+      "normalized_bytes": 0.07335119258948455,
+      "evaluation_pred_0.5": {
+        "tp": 226,
+        "fp": 7,
+        "fn": 308,
+        "F1_exact": 0.5893089960886571,
+        "F1_author_rounded": 0.589
+      },
+      "evaluation_pred_0.3": {
+        "tp": 254,
+        "fp": 14,
+        "fn": 280,
+        "F1_exact": 0.6334164588528678,
+        "F1_author_rounded": 0.633
+      },
+      "resolution": 0.7,
+      "qp": 36
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_36",
+      "total_bytes": 112054,
+      "base_bytes": 112054,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "44beb3c9447c795458ac28ddb72339dc310cc75cb4ad53072b3c079b0274bac8",
+      "result_rows": 3729,
+      "F1_from_author_examine": 0.315,
+      "normalized_bytes": 0.04822171298238819,
+      "evaluation_pred_0.5": {
+        "tp": 100,
+        "fp": 1,
+        "fn": 434,
+        "F1_exact": 0.31496062992125984,
+        "F1_author_rounded": 0.315
+      },
+      "evaluation_pred_0.3": {
+        "tp": 139,
+        "fp": 7,
+        "fn": 395,
+        "F1_exact": 0.4088235294117647,
+        "F1_author_rounded": 0.409
+      },
+      "resolution": 0.5,
+      "qp": 36
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_38",
+      "total_bytes": 154414,
+      "base_bytes": 154414,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "a75a1101bb89b0aa16e11b19e3ae747d3f767e9230daf906eff7fbce217b224a",
+      "result_rows": 5367,
+      "F1_from_author_examine": 0.386,
+      "normalized_bytes": 0.06645106456228685,
+      "evaluation_pred_0.5": {
+        "tp": 129,
+        "fp": 5,
+        "fn": 405,
+        "F1_exact": 0.38622754491017963,
+        "F1_author_rounded": 0.386
+      },
+      "evaluation_pred_0.3": {
+        "tp": 220,
+        "fp": 10,
+        "fn": 314,
+        "F1_exact": 0.5759162303664922,
+        "F1_author_rounded": 0.576
+      },
+      "resolution": 0.8,
+      "qp": 38
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_38",
+      "total_bytes": 131979,
+      "base_bytes": 131979,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "6f2fba8277ed608574b9bdf8a52cb02ba03aa6d5e5499a687c2f03bf80eb1820",
+      "result_rows": 5089,
+      "F1_from_author_examine": 0.5,
+      "normalized_bytes": 0.05679630765258367,
+      "evaluation_pred_0.5": {
+        "tp": 179,
+        "fp": 3,
+        "fn": 355,
+        "F1_exact": 0.5,
+        "F1_author_rounded": 0.5
+      },
+      "evaluation_pred_0.3": {
+        "tp": 230,
+        "fp": 19,
+        "fn": 304,
+        "F1_exact": 0.5874840357598978,
+        "F1_author_rounded": 0.587
+      },
+      "resolution": 0.7,
+      "qp": 38
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_38",
+      "total_bytes": 89277,
+      "base_bytes": 89277,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "590e3461ffbf51ab8647767aad16aca2ec94630ec65fbe559b4b0dfa32c65de3",
+      "result_rows": 3594,
+      "F1_from_author_examine": 0.233,
+      "normalized_bytes": 0.038419778588258076,
+      "evaluation_pred_0.5": {
+        "tp": 71,
+        "fp": 4,
+        "fn": 463,
+        "F1_exact": 0.23316912972085385,
+        "F1_author_rounded": 0.233
+      },
+      "evaluation_pred_0.3": {
+        "tp": 95,
+        "fp": 4,
+        "fn": 439,
+        "F1_exact": 0.3001579778830964,
+        "F1_author_rounded": 0.3
+      },
+      "resolution": 0.5,
+      "qp": 38
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_40",
+      "total_bytes": 125946,
+      "base_bytes": 125946,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "5c0c56c014fff4c22dff04a9ea3f3315ebcbb5e09e7c6c11ff307ce4b3970945",
+      "result_rows": 4708,
+      "F1_from_author_examine": 0.372,
+      "normalized_bytes": 0.05420004518606978,
+      "evaluation_pred_0.5": {
+        "tp": 123,
+        "fp": 4,
+        "fn": 411,
+        "F1_exact": 0.3721633888048411,
+        "F1_author_rounded": 0.372
+      },
+      "evaluation_pred_0.3": {
+        "tp": 163,
+        "fp": 4,
+        "fn": 371,
+        "F1_exact": 0.46504992867332384,
+        "F1_author_rounded": 0.465
+      },
+      "resolution": 0.8,
+      "qp": 40
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_40",
+      "total_bytes": 108403,
+      "base_bytes": 108403,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "50133405e802505866f9ef0507385a63b20a933b90386a26cba2193e3127f388",
+      "result_rows": 4554,
+      "F1_from_author_examine": 0.399,
+      "normalized_bytes": 0.04665052878460231,
+      "evaluation_pred_0.5": {
+        "tp": 134,
+        "fp": 3,
+        "fn": 400,
+        "F1_exact": 0.39940387481371087,
+        "F1_author_rounded": 0.399
+      },
+      "evaluation_pred_0.3": {
+        "tp": 196,
+        "fp": 8,
+        "fn": 338,
+        "F1_exact": 0.5311653116531165,
+        "F1_author_rounded": 0.531
+      },
+      "resolution": 0.7,
+      "qp": 40
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_40",
+      "total_bytes": 74120,
+      "base_bytes": 74120,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "1ff8b5cadddc281ba5228c543037d08c61aae43d23f482db6c13a5647db82e52",
+      "result_rows": 3687,
+      "F1_from_author_examine": 0.19,
+      "normalized_bytes": 0.031897061829605486,
+      "evaluation_pred_0.5": {
+        "tp": 56,
+        "fp": 0,
+        "fn": 478,
+        "F1_exact": 0.18983050847457628,
+        "F1_author_rounded": 0.19
+      },
+      "evaluation_pred_0.3": {
+        "tp": 88,
+        "fp": 3,
+        "fn": 446,
+        "F1_exact": 0.2816,
+        "F1_author_rounded": 0.282
+      },
+      "resolution": 0.5,
+      "qp": 40
+    }
+  ],
+  "pareto_rule": "Exclude if another measured configuration has strictly lower bytes and strictly higher F1; matches official AWStream profiling source",
+  "pareto_methods": [
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_40",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_38",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_40",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_38",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_36",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_32",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_30",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_34",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_32",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.5_26",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_30",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_28",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_26",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_26"
+  ],
+  "minimum_static_bytes_with_F1_at_least_DDS": {
+    "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_36",
+    "total_bytes": 170448,
+    "base_bytes": 170448,
+    "second_phase_bytes": 0,
+    "frame_count": 210,
+    "first_frame": 0,
+    "last_frame": 209,
+    "output_sha256": "5dbfc77bb84d40f2c028db35ee684c54215bf81937088fa77a230d86a2f2a474",
+    "result_rows": 4940,
+    "F1_from_author_examine": 0.589,
+    "normalized_bytes": 0.07335119258948455,
+    "evaluation_pred_0.5": {
+      "tp": 226,
+      "fp": 7,
+      "fn": 308,
+      "F1_exact": 0.5893089960886571,
+      "F1_author_rounded": 0.589
+    },
+    "evaluation_pred_0.3": {
+      "tp": 254,
+      "fp": 14,
+      "fn": 280,
+      "F1_exact": 0.6334164588528678,
+      "F1_author_rounded": 0.633
+    },
+    "resolution": 0.7,
+    "qp": 36
+  },
+  "best_static_quality_with_bytes_at_most_DDS": {
+    "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_32",
+    "total_bytes": 283655,
+    "base_bytes": 283655,
+    "second_phase_bytes": 0,
+    "frame_count": 210,
+    "first_frame": 0,
+    "last_frame": 209,
+    "output_sha256": "a5bc21265844e2c433defe437302e87477da7e18443b65251de4b7bbede924e8",
+    "result_rows": 5718,
+    "F1_from_author_examine": 0.628,
+    "normalized_bytes": 0.12206909165241153,
+    "evaluation_pred_0.5": {
+      "tp": 257,
+      "fp": 28,
+      "fn": 277,
+      "F1_exact": 0.6275946275946276,
+      "F1_author_rounded": 0.628
+    },
+    "evaluation_pred_0.3": {
+      "tp": 315,
+      "fp": 54,
+      "fn": 219,
+      "F1_exact": 0.6976744186046512,
+      "F1_author_rounded": 0.698
+    },
+    "resolution": 0.7,
+    "qp": 32
+  },
+  "awstream_source_commit": "c6be66fa176572e19c4be2b252a9bd5d1a3326c6",
+  "matplotlib": "3.10.7",
+  "generator_sha256": "ae7385ce19d6003f59b2e2a3423a129b74a25629942b7d17bbdc6d7f6774c394",
+  "report_requirements_lock_sha256": "2f71bc9dd88a43feb9fd3bdbac01da20d3882f315bac2cbeb0cdb739d0b08ee8"
+}

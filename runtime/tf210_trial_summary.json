@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-04",
+  "ok": true,
+  "scope": "15 original author frames, not Figure 9 reproduction",
+  "environment": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "gpu": "RTX 3080",
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0"
+  },
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "graph_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "evaluation": "author examine.py, vehicle, IoU 0.3, GT confidence 0.3, prediction confidence 0.5, max box area 0.04",
+  "results": [
+    {
+      "method": "trafficcam_1_first15_mpeg_0.8_36",
+      "total_bytes": 97466,
+      "base_bytes": 97466,
+      "second_phase_bytes": 0,
+      "F1_from_author_examine": 0.856
+    },
+    {
+      "method": "trafficcam_1_first15_mpeg_0.8_26",
+      "total_bytes": 397116,
+      "base_bytes": 397116,
+      "second_phase_bytes": 0,
+      "F1_from_author_examine": 0.906
+    },
+    {
+      "method": "trafficcam_1_first15_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 146945,
+      "base_bytes": 97466,
+      "second_phase_bytes": 49479,
+      "F1_from_author_examine": 0.87
+    }
+  ],
+  "coverage": {
+    "trafficcam_1_first15_gt": {
+      "frame_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "result_rows": 1140
+    },
+    "trafficcam_1_first15_mpeg_0.8_36": {
+      "frame_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "result_rows": 1148
+    },
+    "trafficcam_1_first15_mpeg_0.8_26": {
+      "frame_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "result_rows": 1123
+    },
+    "trafficcam_1_first15_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01": {
+      "frame_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "result_rows": 161
+    }
+  },
+  "single_frame_cpu_gpu_comparison": {
+    "tolerance": 0.0001,
+    "cpu_valid_vehicles": 12,
+    "gpu_valid_vehicles": 12,
+    "cpu_rpn_regions": 52,
+    "gpu_rpn_regions": 52,
+    "max_box_abs_difference": 3.5762786865234375e-07,
+    "max_score_abs_difference": 1.8477439880371094e-06,
+    "gpu_conv_ops_observed": 14327,
+    "scope": "One fixed author frame and checkpoint, not all-video equivalence.",
+    "ok": true
+  },
+  "same_bytes_and_rounded_F1_as_tf114_cpu": true,
+  "gpu_protocol_devices_created": 4,
+  "dds_requested_regions": 744,
+  "limitations": [
+    "MPEG is not AWStream",
+    "No GPU latency benchmark",
+    "GT is model-generated reference, not human annotations",
+    "No claim of byte-identical author checkpoint",
+    "Emulation mode; HTTP network path not tested"
+  ]
+}

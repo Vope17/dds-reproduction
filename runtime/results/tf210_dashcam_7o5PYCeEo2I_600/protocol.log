@@ -1,0 +1,715 @@
+2026-11-06 15:52:53.532544: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:52:53.610675: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-06 15:52:53.950469: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:52:53.950502: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:52:53.950508: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+dds -- INFO -- 22 -- Starting server with high threshold of 0.8 low threshold of 0.3 tracker length of 4
+dds -- WARNING -- 55 -- Running in MPEG mode with resolution 1.0 on results/author_dashcam_7o5PYCeEo2I_1fps_first600_gt
+2026-11-06 15:52:55.263137: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:52:55.282176: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:52:55.286897: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:52:55.288793: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:52:55.738194: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:52:55.740885: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:52:55.742502: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:52:55.744165: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 6692 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3080, pci bus id: 0000:01:00.0, compute capability: 8.6
+object_detector -- INFO -- 35 -- Object detector initialized
+server -- INFO -- 29 -- Server started (target=vehicle; source=/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_7o5PYCeEo2I_600/backend/server.py)
+dds -- INFO -- 59 -- Starting client
+client -- INFO -- 30 -- Client initialized
+client -- INFO -- 55 -- 701.53125KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+2026-11-06 15:52:57.563683: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:354] MLIR V1 optimization pass is not enabled
+2026-11-06 15:52:59.317887: W tensorflow/core/grappler/costs/op_level_cost_estimator.cc:690] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key: "method" value { s: "bilinear" } } inputs { dtype: DT_FLOAT shape { dim { size: -316 } dim { size: -346 } dim { size: -347 } dim { size: 1024 } } } inputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 4 } } } inputs { dtype: DT_INT32 shape { dim { size: -23 } } } inputs { dtype: DT_INT32 shape { dim { size: 2 } } value { dtype: DT_INT32 tensor_shape { dim { size: 2 } } int_val: 14 } } device { type: "GPU" vendor: "NVIDIA" model: "NVIDIA GeForce RTX 3080" frequency: 1740 num_cores: 68 environment { key: "architecture" value: "8.6" } environment { key: "cuda" value: "11020" } environment { key: "cudnn" value: "8100" } num_registers: 65536 l1_cache_size: 24576 l2_cache_size: 5242880 shared_memory_size_per_multiprocessor: 102400 memory_size: 7017398272 bandwidth: 760080000 } outputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 14 } dim { size: 14 } dim { size: 1024 } } }
+2026-11-06 15:53:01.209994: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-11-06 15:53:02.182537: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+client -- INFO -- 64 -- Detection 27 regions for batch 0 to 15 with a total size of 701.53125KB
+client -- INFO -- 55 -- 523.8876953125KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 21 regions for batch 15 to 30 with a total size of 523.8876953125KB
+client -- INFO -- 55 -- 972.8310546875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 25 regions for batch 30 to 45 with a total size of 972.8310546875KB
+client -- INFO -- 55 -- 1473.09765625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 69 regions for batch 45 to 60 with a total size of 1473.09765625KB
+client -- INFO -- 55 -- 1367.6953125KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 126 regions for batch 60 to 75 with a total size of 1367.6953125KB
+client -- INFO -- 55 -- 1644.478515625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 273 regions for batch 75 to 90 with a total size of 1644.478515625KB
+client -- INFO -- 55 -- 923.353515625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 130 regions for batch 90 to 105 with a total size of 923.353515625KB
+client -- INFO -- 55 -- 1244.7568359375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 97 regions for batch 105 to 120 with a total size of 1244.7568359375KB
+client -- INFO -- 55 -- 1612.5546875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 279 regions for batch 120 to 135 with a total size of 1612.5546875KB
+client -- INFO -- 55 -- 1448.3837890625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 281 regions for batch 135 to 150 with a total size of 1448.3837890625KB
+client -- INFO -- 55 -- 947.68359375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 173 regions for batch 150 to 165 with a total size of 947.68359375KB
+client -- INFO -- 55 -- 1050.419921875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 96 regions for batch 165 to 180 with a total size of 1050.419921875KB
+client -- INFO -- 55 -- 947.791015625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 100 regions for batch 180 to 195 with a total size of 947.791015625KB
+client -- INFO -- 55 -- 1071.5185546875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 111 regions for batch 195 to 210 with a total size of 1071.5185546875KB
+client -- INFO -- 55 -- 845.69140625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 116 regions for batch 210 to 225 with a total size of 845.69140625KB
+client -- INFO -- 55 -- 807.4248046875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 146 regions for batch 225 to 240 with a total size of 807.4248046875KB
+client -- INFO -- 55 -- 959.068359375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 195 regions for batch 240 to 255 with a total size of 959.068359375KB
+client -- INFO -- 55 -- 1057.0234375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 149 regions for batch 255 to 270 with a total size of 1057.0234375KB
+client -- INFO -- 55 -- 921.232421875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 180 regions for batch 270 to 285 with a total size of 921.232421875KB
+client -- INFO -- 55 -- 910.3310546875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 91 regions for batch 285 to 300 with a total size of 910.3310546875KB
+client -- INFO -- 55 -- 874.1787109375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 131 regions for batch 300 to 315 with a total size of 874.1787109375KB
+client -- INFO -- 55 -- 989.0546875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 159 regions for batch 315 to 330 with a total size of 989.0546875KB
+client -- INFO -- 55 -- 1050.943359375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 207 regions for batch 330 to 345 with a total size of 1050.943359375KB
+client -- INFO -- 55 -- 1234.9140625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 220 regions for batch 345 to 360 with a total size of 1234.9140625KB
+client -- INFO -- 55 -- 1107.69140625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 183 regions for batch 360 to 375 with a total size of 1107.69140625KB
+client -- INFO -- 55 -- 1056.5166015625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 201 regions for batch 375 to 390 with a total size of 1056.5166015625KB
+client -- INFO -- 55 -- 1033.4453125KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 121 regions for batch 390 to 405 with a total size of 1033.4453125KB
+client -- INFO -- 55 -- 921.201171875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 141 regions for batch 405 to 420 with a total size of 921.201171875KB
+client -- INFO -- 55 -- 1019.4541015625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 200 regions for batch 420 to 435 with a total size of 1019.4541015625KB
+client -- INFO -- 55 -- 1092.03515625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 146 regions for batch 435 to 450 with a total size of 1092.03515625KB
+client -- INFO -- 55 -- 1489.8876953125KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 177 regions for batch 450 to 465 with a total size of 1489.8876953125KB
+client -- INFO -- 55 -- 1665.8603515625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 71 regions for batch 465 to 480 with a total size of 1665.8603515625KB
+client -- INFO -- 55 -- 1567.470703125KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 86 regions for batch 480 to 495 with a total size of 1567.470703125KB
+client -- INFO -- 55 -- 987.01171875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 144 regions for batch 495 to 510 with a total size of 987.01171875KB
+client -- INFO -- 55 -- 1150.478515625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 219 regions for batch 510 to 525 with a total size of 1150.478515625KB
+client -- INFO -- 55 -- 1152.1435546875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 217 regions for batch 525 to 540 with a total size of 1152.1435546875KB
+client -- INFO -- 55 -- 995.875KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 201 regions for batch 540 to 555 with a total size of 995.875KB
+client -- INFO -- 55 -- 1114.1015625KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 160 regions for batch 555 to 570 with a total size of 1114.1015625KB
+client -- INFO -- 55 -- 1006.162109375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 157 regions for batch 570 to 585 with a total size of 1006.162109375KB
+client -- INFO -- 55 -- 949.740234375KB sent in base phase using 24QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 109 regions for batch 585 to 600 with a total size of 949.740234375KB
+dds -- INFO -- 93 -- No groundtruth given skipping evalution
+Only one resolution given, running MPEG emulation
+2026-11-06 15:54:55.738546: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:54:55.822641: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-06 15:54:56.193442: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:54:56.193478: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:54:56.193492: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+dds -- INFO -- 22 -- Starting server with high threshold of 0.8 low threshold of 0.3 tracker length of 4
+dds -- WARNING -- 55 -- Running in MPEG mode with resolution 0.8 on results/author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_36
+2026-11-06 15:54:57.456856: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:54:57.467963: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:54:57.471761: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:54:57.472641: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:54:57.837744: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:54:57.839621: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:54:57.841231: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:54:57.842827: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 6633 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3080, pci bus id: 0000:01:00.0, compute capability: 8.6
+object_detector -- INFO -- 35 -- Object detector initialized
+server -- INFO -- 29 -- Server started (target=vehicle; source=/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_7o5PYCeEo2I_600/backend/server.py)
+dds -- INFO -- 59 -- Starting client
+client -- INFO -- 30 -- Client initialized
+client -- INFO -- 55 -- 119.4296875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+2026-11-06 15:54:59.161866: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:354] MLIR V1 optimization pass is not enabled
+2026-11-06 15:55:00.893297: W tensorflow/core/grappler/costs/op_level_cost_estimator.cc:690] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key: "method" value { s: "bilinear" } } inputs { dtype: DT_FLOAT shape { dim { size: -316 } dim { size: -346 } dim { size: -347 } dim { size: 1024 } } } inputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 4 } } } inputs { dtype: DT_INT32 shape { dim { size: -23 } } } inputs { dtype: DT_INT32 shape { dim { size: 2 } } value { dtype: DT_INT32 tensor_shape { dim { size: 2 } } int_val: 14 } } device { type: "GPU" vendor: "NVIDIA" model: "NVIDIA GeForce RTX 3080" frequency: 1740 num_cores: 68 environment { key: "architecture" value: "8.6" } environment { key: "cuda" value: "11020" } environment { key: "cudnn" value: "8100" } num_registers: 65536 l1_cache_size: 24576 l2_cache_size: 5242880 shared_memory_size_per_multiprocessor: 102400 memory_size: 6955204608 bandwidth: 760080000 } outputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 14 } dim { size: 14 } dim { size: 1024 } } }
+2026-11-06 15:55:02.692860: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-11-06 15:55:03.673983: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+client -- INFO -- 64 -- Detection 27 regions for batch 0 to 15 with a total size of 119.4296875KB
+client -- INFO -- 55 -- 73.498046875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 13 regions for batch 15 to 30 with a total size of 73.498046875KB
+client -- INFO -- 55 -- 196.0166015625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 33 regions for batch 30 to 45 with a total size of 196.0166015625KB
+client -- INFO -- 55 -- 341.515625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 82 regions for batch 45 to 60 with a total size of 341.515625KB
+client -- INFO -- 55 -- 293.9326171875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 128 regions for batch 60 to 75 with a total size of 293.9326171875KB
+client -- INFO -- 55 -- 379.8203125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 276 regions for batch 75 to 90 with a total size of 379.8203125KB
+client -- INFO -- 55 -- 194.806640625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 120 regions for batch 90 to 105 with a total size of 194.806640625KB
+client -- INFO -- 55 -- 283.56640625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 86 regions for batch 105 to 120 with a total size of 283.56640625KB
+client -- INFO -- 55 -- 370.6123046875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 256 regions for batch 120 to 135 with a total size of 370.6123046875KB
+client -- INFO -- 55 -- 319.25390625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 228 regions for batch 135 to 150 with a total size of 319.25390625KB
+client -- INFO -- 55 -- 194.919921875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 157 regions for batch 150 to 165 with a total size of 194.919921875KB
+client -- INFO -- 55 -- 241.8369140625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 99 regions for batch 165 to 180 with a total size of 241.8369140625KB
+client -- INFO -- 55 -- 207.0859375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 93 regions for batch 180 to 195 with a total size of 207.0859375KB
+client -- INFO -- 55 -- 255.51953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 109 regions for batch 195 to 210 with a total size of 255.51953125KB
+client -- INFO -- 55 -- 184.4775390625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 111 regions for batch 210 to 225 with a total size of 184.4775390625KB
+client -- INFO -- 55 -- 173.091796875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 127 regions for batch 225 to 240 with a total size of 173.091796875KB
+client -- INFO -- 55 -- 208.0263671875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 186 regions for batch 240 to 255 with a total size of 208.0263671875KB
+client -- INFO -- 55 -- 228.0478515625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 138 regions for batch 255 to 270 with a total size of 228.0478515625KB
+client -- INFO -- 55 -- 201.01171875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 179 regions for batch 270 to 285 with a total size of 201.01171875KB
+client -- INFO -- 55 -- 188.7744140625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 94 regions for batch 285 to 300 with a total size of 188.7744140625KB
+client -- INFO -- 55 -- 191.01953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 130 regions for batch 300 to 315 with a total size of 191.01953125KB
+client -- INFO -- 55 -- 212.5771484375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 159 regions for batch 315 to 330 with a total size of 212.5771484375KB
+client -- INFO -- 55 -- 218.1376953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 201 regions for batch 330 to 345 with a total size of 218.1376953125KB
+client -- INFO -- 55 -- 268.30859375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 194 regions for batch 345 to 360 with a total size of 268.30859375KB
+client -- INFO -- 55 -- 234.951171875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 170 regions for batch 360 to 375 with a total size of 234.951171875KB
+client -- INFO -- 55 -- 226.6953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 178 regions for batch 375 to 390 with a total size of 226.6953125KB
+client -- INFO -- 55 -- 227.126953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 114 regions for batch 390 to 405 with a total size of 227.126953125KB
+client -- INFO -- 55 -- 183.126953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 114 regions for batch 405 to 420 with a total size of 183.126953125KB
+client -- INFO -- 55 -- 209.505859375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 182 regions for batch 420 to 435 with a total size of 209.505859375KB
+client -- INFO -- 55 -- 232.486328125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 156 regions for batch 435 to 450 with a total size of 232.486328125KB
+client -- INFO -- 55 -- 346.91796875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 141 regions for batch 450 to 465 with a total size of 346.91796875KB
+client -- INFO -- 55 -- 407.6201171875KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 74 regions for batch 465 to 480 with a total size of 407.6201171875KB
+client -- INFO -- 55 -- 372.302734375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 88 regions for batch 480 to 495 with a total size of 372.302734375KB
+client -- INFO -- 55 -- 211.6259765625KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 133 regions for batch 495 to 510 with a total size of 211.6259765625KB
+client -- INFO -- 55 -- 248.0380859375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 228 regions for batch 510 to 525 with a total size of 248.0380859375KB
+client -- INFO -- 55 -- 255.7568359375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 216 regions for batch 525 to 540 with a total size of 255.7568359375KB
+client -- INFO -- 55 -- 239.1953125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 210 regions for batch 540 to 555 with a total size of 239.1953125KB
+client -- INFO -- 55 -- 251.4609375KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 166 regions for batch 555 to 570 with a total size of 251.4609375KB
+client -- INFO -- 55 -- 229.1298828125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 156 regions for batch 570 to 585 with a total size of 229.1298828125KB
+client -- INFO -- 55 -- 194.548828125KB sent in base phase using 36QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 97 regions for batch 585 to 600 with a total size of 194.548828125KB
+dds -- INFO -- 83 -- Reading ground truth results complete
+dds -- INFO -- 88 -- Got an f1 score of 0.775 for this experiment mpeg with tp 2421 fp 74 fn 1333 with total bandwidth 9846555
+Only one resolution given, running MPEG emulation
+2026-11-06 15:56:33.935447: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:56:34.017831: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-06 15:56:34.367220: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:56:34.367253: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:56:34.367265: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+dds -- INFO -- 22 -- Starting server with high threshold of 0.8 low threshold of 0.3 tracker length of 4
+dds -- WARNING -- 55 -- Running in MPEG mode with resolution 0.8 on results/author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_26
+2026-11-06 15:56:35.644088: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:56:35.655255: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:56:35.658994: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:56:35.659850: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:56:36.006111: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:56:36.008023: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:56:36.009654: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:56:36.011261: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 6660 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3080, pci bus id: 0000:01:00.0, compute capability: 8.6
+object_detector -- INFO -- 35 -- Object detector initialized
+server -- INFO -- 29 -- Server started (target=vehicle; source=/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_7o5PYCeEo2I_600/backend/server.py)
+dds -- INFO -- 59 -- Starting client
+client -- INFO -- 30 -- Client initialized
+client -- INFO -- 55 -- 384.9462890625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+2026-11-06 15:56:37.432313: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:354] MLIR V1 optimization pass is not enabled
+2026-11-06 15:56:39.131647: W tensorflow/core/grappler/costs/op_level_cost_estimator.cc:690] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key: "method" value { s: "bilinear" } } inputs { dtype: DT_FLOAT shape { dim { size: -316 } dim { size: -346 } dim { size: -347 } dim { size: 1024 } } } inputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 4 } } } inputs { dtype: DT_INT32 shape { dim { size: -23 } } } inputs { dtype: DT_INT32 shape { dim { size: 2 } } value { dtype: DT_INT32 tensor_shape { dim { size: 2 } } int_val: 14 } } device { type: "GPU" vendor: "NVIDIA" model: "NVIDIA GeForce RTX 3080" frequency: 1740 num_cores: 68 environment { key: "architecture" value: "8.6" } environment { key: "cuda" value: "11020" } environment { key: "cudnn" value: "8100" } num_registers: 65536 l1_cache_size: 24576 l2_cache_size: 5242880 shared_memory_size_per_multiprocessor: 102400 memory_size: 6984368128 bandwidth: 760080000 } outputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 14 } dim { size: 14 } dim { size: 1024 } } }
+2026-11-06 15:56:41.064065: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-11-06 15:56:42.100082: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+client -- INFO -- 64 -- Detection 26 regions for batch 0 to 15 with a total size of 384.9462890625KB
+client -- INFO -- 55 -- 263.04296875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 23 regions for batch 15 to 30 with a total size of 263.04296875KB
+client -- INFO -- 55 -- 579.3876953125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 28 regions for batch 30 to 45 with a total size of 579.3876953125KB
+client -- INFO -- 55 -- 945.0927734375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 72 regions for batch 45 to 60 with a total size of 945.0927734375KB
+client -- INFO -- 55 -- 821.990234375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 133 regions for batch 60 to 75 with a total size of 821.990234375KB
+client -- INFO -- 55 -- 1038.5908203125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 272 regions for batch 75 to 90 with a total size of 1038.5908203125KB
+client -- INFO -- 55 -- 566.322265625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 128 regions for batch 90 to 105 with a total size of 566.322265625KB
+client -- INFO -- 55 -- 789.7890625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 88 regions for batch 105 to 120 with a total size of 789.7890625KB
+client -- INFO -- 55 -- 1022.6171875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 281 regions for batch 120 to 135 with a total size of 1022.6171875KB
+client -- INFO -- 55 -- 905.123046875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 278 regions for batch 135 to 150 with a total size of 905.123046875KB
+client -- INFO -- 55 -- 584.251953125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 182 regions for batch 150 to 165 with a total size of 584.251953125KB
+client -- INFO -- 55 -- 663.751953125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 96 regions for batch 165 to 180 with a total size of 663.751953125KB
+client -- INFO -- 55 -- 596.3779296875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 94 regions for batch 180 to 195 with a total size of 596.3779296875KB
+client -- INFO -- 55 -- 693.681640625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 120 regions for batch 195 to 210 with a total size of 693.681640625KB
+client -- INFO -- 55 -- 527.7373046875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 104 regions for batch 210 to 225 with a total size of 527.7373046875KB
+client -- INFO -- 55 -- 500.7255859375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 147 regions for batch 225 to 240 with a total size of 500.7255859375KB
+client -- INFO -- 55 -- 601.34765625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 194 regions for batch 240 to 255 with a total size of 601.34765625KB
+client -- INFO -- 55 -- 665.681640625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 138 regions for batch 255 to 270 with a total size of 665.681640625KB
+client -- INFO -- 55 -- 585.4052734375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 174 regions for batch 270 to 285 with a total size of 585.4052734375KB
+client -- INFO -- 55 -- 569.6435546875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 98 regions for batch 285 to 300 with a total size of 569.6435546875KB
+client -- INFO -- 55 -- 550.5830078125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 142 regions for batch 300 to 315 with a total size of 550.5830078125KB
+client -- INFO -- 55 -- 621.98046875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 164 regions for batch 315 to 330 with a total size of 621.98046875KB
+client -- INFO -- 55 -- 658.84375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 205 regions for batch 330 to 345 with a total size of 658.84375KB
+client -- INFO -- 55 -- 790.4638671875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 209 regions for batch 345 to 360 with a total size of 790.4638671875KB
+client -- INFO -- 55 -- 697.4541015625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 191 regions for batch 360 to 375 with a total size of 697.4541015625KB
+client -- INFO -- 55 -- 663.369140625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 196 regions for batch 375 to 390 with a total size of 663.369140625KB
+client -- INFO -- 55 -- 650.392578125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 121 regions for batch 390 to 405 with a total size of 650.392578125KB
+client -- INFO -- 55 -- 571.4072265625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 134 regions for batch 405 to 420 with a total size of 571.4072265625KB
+client -- INFO -- 55 -- 636.4892578125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 209 regions for batch 420 to 435 with a total size of 636.4892578125KB
+client -- INFO -- 55 -- 687.7412109375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 142 regions for batch 435 to 450 with a total size of 687.7412109375KB
+client -- INFO -- 55 -- 1003.7880859375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 169 regions for batch 450 to 465 with a total size of 1003.7880859375KB
+client -- INFO -- 55 -- 1171.947265625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 66 regions for batch 465 to 480 with a total size of 1171.947265625KB
+client -- INFO -- 55 -- 1063.1826171875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 80 regions for batch 480 to 495 with a total size of 1063.1826171875KB
+client -- INFO -- 55 -- 624.9326171875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 133 regions for batch 495 to 510 with a total size of 624.9326171875KB
+client -- INFO -- 55 -- 726.3701171875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 228 regions for batch 510 to 525 with a total size of 726.3701171875KB
+client -- INFO -- 55 -- 737.3173828125KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 229 regions for batch 525 to 540 with a total size of 737.3173828125KB
+client -- INFO -- 55 -- 655.5947265625KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 192 regions for batch 540 to 555 with a total size of 655.5947265625KB
+client -- INFO -- 55 -- 736.1708984375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 152 regions for batch 555 to 570 with a total size of 736.1708984375KB
+client -- INFO -- 55 -- 652.2763671875KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 158 regions for batch 570 to 585 with a total size of 652.2763671875KB
+client -- INFO -- 55 -- 604.2958984375KB sent in base phase using 26QP
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 64 -- Detection 101 regions for batch 585 to 600 with a total size of 604.2958984375KB
+dds -- INFO -- 83 -- Reading ground truth results complete
+dds -- INFO -- 88 -- Got an f1 score of 0.797 for this experiment mpeg with tp 2509 fp 30 fn 1250 with total bandwidth 28477550
+Only one resolution given, running MPEG emulation
+2026-11-06 15:58:13.806316: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:58:13.886814: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-06 15:58:14.243404: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:58:14.243436: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/lib/python3.10/site-packages/cv2/../../lib64:/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/compat/cuda112/lib
+2026-11-06 15:58:14.243442: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+dds -- INFO -- 22 -- Starting server with high threshold of 0.8 low threshold of 0.3 tracker length of 4
+dds -- WARNING -- 44 -- Running DDS in EMULATION mode on results/author_dashcam_7o5PYCeEo2I_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01
+2026-11-06 15:58:15.575558: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 AVX_VNNI FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 15:58:15.591315: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:58:15.597173: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:58:15.598854: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:58:16.020635: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:58:16.022432: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:58:16.023951: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:980] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero
+2026-11-06 15:58:16.025480: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 6646 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3080, pci bus id: 0000:01:00.0, compute capability: 8.6
+object_detector -- INFO -- 35 -- Object detector initialized
+server -- INFO -- 29 -- Server started (target=vehicle; source=/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_7o5PYCeEo2I_600/backend/server.py)
+dds -- INFO -- 47 -- Starting client
+client -- INFO -- 30 -- Client initialized
+client -- INFO -- 107 -- Processing batch from 0 to 15
+client -- INFO -- 120 -- Sent 119.4296875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 583 regions which have 85.529296875KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+2026-11-06 15:58:19.058723: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:354] MLIR V1 optimization pass is not enabled
+2026-11-06 15:58:20.809662: W tensorflow/core/grappler/costs/op_level_cost_estimator.cc:690] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key: "method" value { s: "bilinear" } } inputs { dtype: DT_FLOAT shape { dim { size: -316 } dim { size: -346 } dim { size: -347 } dim { size: 1024 } } } inputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 4 } } } inputs { dtype: DT_INT32 shape { dim { size: -23 } } } inputs { dtype: DT_INT32 shape { dim { size: 2 } } value { dtype: DT_INT32 tensor_shape { dim { size: 2 } } int_val: 14 } } device { type: "GPU" vendor: "NVIDIA" model: "NVIDIA GeForce RTX 3080" frequency: 1740 num_cores: 68 environment { key: "architecture" value: "8.6" } environment { key: "cuda" value: "11020" } environment { key: "cudnn" value: "8100" } num_registers: 65536 l1_cache_size: 24576 l2_cache_size: 5242880 shared_memory_size_per_multiprocessor: 102400 memory_size: 6969688064 bandwidth: 760080000 } outputs { dtype: DT_FLOAT shape { dim { size: -23 } dim { size: 14 } dim { size: 14 } dim { size: 1024 } } }
+2026-11-06 15:58:22.788969: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-11-06 15:58:23.832450: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+client -- INFO -- 151 -- Got 23 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 15 to 30
+client -- INFO -- 120 -- Sent 73.498046875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 436 regions which have 61.0498046875KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 28 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 30 to 45
+client -- INFO -- 120 -- Sent 196.0166015625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 387 regions which have 82.7705078125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 36 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 45 to 60
+client -- INFO -- 120 -- Sent 341.515625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 494 regions which have 98.9775390625KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 73 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 60 to 75
+client -- INFO -- 120 -- Sent 293.9326171875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 796 regions which have 113.75390625KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 140 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 75 to 90
+client -- INFO -- 120 -- Sent 379.8203125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 845 regions which have 129.5615234375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 281 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 90 to 105
+client -- INFO -- 120 -- Sent 194.806640625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 582 regions which have 71.484375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 126 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 105 to 120
+client -- INFO -- 120 -- Sent 283.56640625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 418 regions which have 58.0185546875KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 98 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 120 to 135
+client -- INFO -- 120 -- Sent 370.6123046875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1033 regions which have 127.8466796875KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 258 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 135 to 150
+client -- INFO -- 120 -- Sent 319.25390625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1035 regions which have 122.8994140625KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 257 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 150 to 165
+client -- INFO -- 120 -- Sent 194.919921875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 950 regions which have 108.2099609375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 190 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 165 to 180
+client -- INFO -- 120 -- Sent 241.8369140625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 720 regions which have 105.2744140625KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 102 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 180 to 195
+client -- INFO -- 120 -- Sent 207.0859375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 879 regions which have 102.828125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 106 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 195 to 210
+client -- INFO -- 120 -- Sent 255.51953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1045 regions which have 141.54296875KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 127 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 210 to 225
+client -- INFO -- 120 -- Sent 184.4775390625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1014 regions which have 118.6484375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 121 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 225 to 240
+client -- INFO -- 120 -- Sent 173.091796875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1097 regions which have 96.859375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 141 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 240 to 255
+client -- INFO -- 120 -- Sent 208.0263671875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 884 regions which have 102.8173828125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 196 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 255 to 270
+client -- INFO -- 120 -- Sent 228.0478515625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 976 regions which have 117.8984375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 148 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 270 to 285
+client -- INFO -- 120 -- Sent 201.01171875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 878 regions which have 106.599609375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 187 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 285 to 300
+client -- INFO -- 120 -- Sent 188.7744140625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 739 regions which have 82.61328125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 100 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 300 to 315
+client -- INFO -- 120 -- Sent 191.01953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 692 regions which have 86.599609375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 143 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 315 to 330
+client -- INFO -- 120 -- Sent 212.5771484375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 748 regions which have 97.65234375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 183 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 330 to 345
+client -- INFO -- 120 -- Sent 218.1376953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 859 regions which have 108.1923828125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 209 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 345 to 360
+client -- INFO -- 120 -- Sent 268.30859375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 970 regions which have 130.365234375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 207 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 360 to 375
+client -- INFO -- 120 -- Sent 234.951171875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1030 regions which have 132.7412109375KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 200 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 375 to 390
+client -- INFO -- 120 -- Sent 226.6953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1031 regions which have 108.830078125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 186 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 390 to 405
+client -- INFO -- 120 -- Sent 227.126953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 751 regions which have 96.095703125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 124 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 405 to 420
+client -- INFO -- 120 -- Sent 183.126953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1043 regions which have 104.2158203125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 129 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 420 to 435
+client -- INFO -- 120 -- Sent 209.505859375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 1083 regions which have 126.9501953125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 186 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 435 to 450
+client -- INFO -- 120 -- Sent 232.486328125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 829 regions which have 102.189453125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 149 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 450 to 465
+client -- INFO -- 120 -- Sent 346.91796875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 762 regions which have 96.2314453125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 155 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 465 to 480
+client -- INFO -- 120 -- Sent 407.6201171875 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 521 regions which have 60.455078125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 75 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 480 to 495
+client -- INFO -- 120 -- Sent 372.302734375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 508 regions which have 53.0595703125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 87 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 495 to 510
+client -- INFO -- 120 -- Sent 211.6259765625 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 909 regions which have 94.98046875KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 158 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 510 to 525
+client -- INFO -- 120 -- Sent 248.0380859375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 807 regions which have 92.0634765625KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 237 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 525 to 540
+client -- INFO -- 120 -- Sent 255.7568359375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 792 regions which have 105.853515625KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 210 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 540 to 555
+client -- INFO -- 120 -- Sent 239.1953125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 706 regions which have 126.0595703125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 212 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 555 to 570
+client -- INFO -- 120 -- Sent 251.4609375 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 683 regions which have 78.7001953125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 160 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 570 to 585
+client -- INFO -- 120 -- Sent 229.1298828125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 926 regions which have 111.8251953125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 169 results in second phase of batch
+client -- INFO -- 107 -- Processing batch from 585 to 600
+client -- INFO -- 120 -- Sent 194.548828125 in base phase
+server -- INFO -- 133 -- Getting results with threshold 0.3 and 0.8
+client -- INFO -- 143 -- Sent 508 regions which have 61.7001953125KB in second phase using 26
+server -- INFO -- 53 -- Running inference on 15 frames
+client -- INFO -- 151 -- Got 108 results in second phase of batch
+client -- INFO -- 162 -- Got 2497 unique results in base phase
+client -- INFO -- 164 -- Got 6025 positive identifications out of 31949 requests in second phase
+client -- INFO -- 174 -- Writing results for results/author_dashcam_7o5PYCeEo2I_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01
+client -- INFO -- 175 -- 8530 objects detected and 4106183 total size of regions sent in high resolution
+dds -- INFO -- 83 -- Reading ground truth results complete
+dds -- INFO -- 88 -- Got an f1 score of 0.799 for this experiment emulation with tp 2573 fp 127 fn 1170 with total bandwidth 13952738
+Discarding low images path

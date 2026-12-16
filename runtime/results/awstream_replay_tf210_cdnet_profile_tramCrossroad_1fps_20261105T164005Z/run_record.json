@@ -1,0 +1,937 @@
+{
+  "started_utc": "2026-11-05T16:40:05.636125+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_cdnet_profile_tramCrossroad_1fps",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "eb2d1ea5654c4195a09947172aeae2d7f2046686709c4b00d1294e8f0e4526af",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "d1fd68e2962c8b63305de747a65d518ea2c61e622c157b3916210ba35a564b85",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 49305,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1399050,
+  "client_pid": 1399052,
+  "warmup_started_utc": "2026-11-05T16:40:05.712230+00:00",
+  "warmup_ended_utc": "2026-11-05T16:41:05.778860+00:00",
+  "measurement_log_start_byte": 167953,
+  "measurement": {
+    "frames": 600,
+    "segments": 40,
+    "TP": 1811,
+    "FP": 280,
+    "FN": 2856,
+    "F1": 0.5359573838413731,
+    "media_bytes": 899072,
+    "data_wire_bytes": 902032,
+    "selected_levels": [
+      8
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T16:41:07.794329+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T16:41:07.799396+00:00",
+  "receiver_events": [
+    {
+      "level": 8,
+      "segment_id": 1,
+      "payload_bytes": 28794,
+      "wire_bytes": 28868,
+      "receiver_log_line": "2026-11-05 16:41:06.485 received data, level: 8, frame: 1, payload: 28794, wire: 28868",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        68,
+        6,
+        62
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 2,
+      "payload_bytes": 21089,
+      "wire_bytes": 21163,
+      "receiver_log_line": "2026-11-05 16:41:06.518 received data, level: 8, frame: 2, payload: 21089, wire: 21163",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        41,
+        3,
+        94
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 3,
+      "payload_bytes": 18190,
+      "wire_bytes": 18264,
+      "receiver_log_line": "2026-11-05 16:41:06.550 received data, level: 8, frame: 3, payload: 18190, wire: 18264",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        30,
+        45
+      ],
+      "TP_FP_FN": [
+        7,
+        7,
+        67
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 4,
+      "payload_bytes": 24764,
+      "wire_bytes": 24838,
+      "receiver_log_line": "2026-11-05 16:41:06.584 received data, level: 8, frame: 4, payload: 24764, wire: 24838",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        45,
+        60
+      ],
+      "TP_FP_FN": [
+        75,
+        6,
+        78
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 5,
+      "payload_bytes": 21474,
+      "wire_bytes": 21548,
+      "receiver_log_line": "2026-11-05 16:41:06.617 received data, level: 8, frame: 5, payload: 21474, wire: 21548",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        60,
+        75
+      ],
+      "TP_FP_FN": [
+        79,
+        9,
+        73
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 6,
+      "payload_bytes": 24221,
+      "wire_bytes": 24295,
+      "receiver_log_line": "2026-11-05 16:41:06.649 received data, level: 8, frame: 6, payload: 24221, wire: 24295",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        75,
+        90
+      ],
+      "TP_FP_FN": [
+        49,
+        2,
+        54
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 7,
+      "payload_bytes": 19116,
+      "wire_bytes": 19190,
+      "receiver_log_line": "2026-11-05 16:41:06.683 received data, level: 8, frame: 7, payload: 19116, wire: 19190",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        90,
+        105
+      ],
+      "TP_FP_FN": [
+        37,
+        6,
+        65
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 8,
+      "payload_bytes": 23839,
+      "wire_bytes": 23913,
+      "receiver_log_line": "2026-11-05 16:41:06.715 received data, level: 8, frame: 8, payload: 23839, wire: 23913",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        105,
+        120
+      ],
+      "TP_FP_FN": [
+        48,
+        3,
+        45
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 9,
+      "payload_bytes": 30063,
+      "wire_bytes": 30137,
+      "receiver_log_line": "2026-11-05 16:41:06.748 received data, level: 8, frame: 9, payload: 30063, wire: 30137",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        120,
+        135
+      ],
+      "TP_FP_FN": [
+        50,
+        2,
+        69
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 10,
+      "payload_bytes": 21660,
+      "wire_bytes": 21734,
+      "receiver_log_line": "2026-11-05 16:41:06.781 received data, level: 8, frame: 10, payload: 21660, wire: 21734",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        135,
+        150
+      ],
+      "TP_FP_FN": [
+        16,
+        3,
+        42
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 11,
+      "payload_bytes": 19636,
+      "wire_bytes": 19710,
+      "receiver_log_line": "2026-11-05 16:41:06.814 received data, level: 8, frame: 11, payload: 19636, wire: 19710",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        150,
+        165
+      ],
+      "TP_FP_FN": [
+        16,
+        3,
+        61
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 12,
+      "payload_bytes": 26340,
+      "wire_bytes": 26414,
+      "receiver_log_line": "2026-11-05 16:41:06.847 received data, level: 8, frame: 12, payload: 26340, wire: 26414",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        165,
+        180
+      ],
+      "TP_FP_FN": [
+        68,
+        3,
+        108
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 13,
+      "payload_bytes": 21924,
+      "wire_bytes": 21998,
+      "receiver_log_line": "2026-11-05 16:41:06.880 received data, level: 8, frame: 13, payload: 21924, wire: 21998",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        180,
+        195
+      ],
+      "TP_FP_FN": [
+        51,
+        7,
+        74
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 14,
+      "payload_bytes": 18670,
+      "wire_bytes": 18744,
+      "receiver_log_line": "2026-11-05 16:41:06.913 received data, level: 8, frame: 14, payload: 18670, wire: 18744",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        195,
+        210
+      ],
+      "TP_FP_FN": [
+        56,
+        1,
+        91
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 15,
+      "payload_bytes": 15485,
+      "wire_bytes": 15559,
+      "receiver_log_line": "2026-11-05 16:41:06.946 received data, level: 8, frame: 15, payload: 15485, wire: 15559",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        210,
+        225
+      ],
+      "TP_FP_FN": [
+        84,
+        3,
+        59
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 16,
+      "payload_bytes": 22309,
+      "wire_bytes": 22383,
+      "receiver_log_line": "2026-11-05 16:41:06.979 received data, level: 8, frame: 16, payload: 22309, wire: 22383",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        225,
+        240
+      ],
+      "TP_FP_FN": [
+        55,
+        2,
+        94
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 17,
+      "payload_bytes": 28038,
+      "wire_bytes": 28112,
+      "receiver_log_line": "2026-11-05 16:41:07.012 received data, level: 8, frame: 17, payload: 28038, wire: 28112",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        240,
+        255
+      ],
+      "TP_FP_FN": [
+        68,
+        11,
+        99
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 18,
+      "payload_bytes": 17943,
+      "wire_bytes": 18017,
+      "receiver_log_line": "2026-11-05 16:41:07.046 received data, level: 8, frame: 18, payload: 17943, wire: 18017",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        255,
+        270
+      ],
+      "TP_FP_FN": [
+        9,
+        6,
+        54
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 19,
+      "payload_bytes": 19083,
+      "wire_bytes": 19157,
+      "receiver_log_line": "2026-11-05 16:41:07.078 received data, level: 8, frame: 19, payload: 19083, wire: 19157",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        270,
+        285
+      ],
+      "TP_FP_FN": [
+        26,
+        3,
+        43
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 20,
+      "payload_bytes": 32272,
+      "wire_bytes": 32346,
+      "receiver_log_line": "2026-11-05 16:41:07.112 received data, level: 8, frame: 20, payload: 32272, wire: 32346",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        285,
+        300
+      ],
+      "TP_FP_FN": [
+        105,
+        12,
+        109
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 21,
+      "payload_bytes": 32846,
+      "wire_bytes": 32920,
+      "receiver_log_line": "2026-11-05 16:41:07.145 received data, level: 8, frame: 21, payload: 32846, wire: 32920",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        300,
+        315
+      ],
+      "TP_FP_FN": [
+        78,
+        11,
+        105
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 22,
+      "payload_bytes": 23647,
+      "wire_bytes": 23721,
+      "receiver_log_line": "2026-11-05 16:41:07.177 received data, level: 8, frame: 22, payload: 23647, wire: 23721",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        315,
+        330
+      ],
+      "TP_FP_FN": [
+        55,
+        1,
+        131
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 23,
+      "payload_bytes": 20401,
+      "wire_bytes": 20475,
+      "receiver_log_line": "2026-11-05 16:41:07.210 received data, level: 8, frame: 23, payload: 20401, wire: 20475",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        330,
+        345
+      ],
+      "TP_FP_FN": [
+        34,
+        16,
+        121
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 24,
+      "payload_bytes": 22592,
+      "wire_bytes": 22666,
+      "receiver_log_line": "2026-11-05 16:41:07.243 received data, level: 8, frame: 24, payload: 22592, wire: 22666",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        345,
+        360
+      ],
+      "TP_FP_FN": [
+        50,
+        14,
+        98
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 25,
+      "payload_bytes": 30562,
+      "wire_bytes": 30636,
+      "receiver_log_line": "2026-11-05 16:41:07.276 received data, level: 8, frame: 25, payload: 30562, wire: 30636",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        360,
+        375
+      ],
+      "TP_FP_FN": [
+        51,
+        18,
+        92
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 26,
+      "payload_bytes": 25882,
+      "wire_bytes": 25956,
+      "receiver_log_line": "2026-11-05 16:41:07.309 received data, level: 8, frame: 26, payload: 25882, wire: 25956",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        375,
+        390
+      ],
+      "TP_FP_FN": [
+        51,
+        10,
+        73
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 27,
+      "payload_bytes": 19231,
+      "wire_bytes": 19305,
+      "receiver_log_line": "2026-11-05 16:41:07.342 received data, level: 8, frame: 27, payload: 19231, wire: 19305",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        390,
+        405
+      ],
+      "TP_FP_FN": [
+        9,
+        4,
+        68
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 28,
+      "payload_bytes": 33737,
+      "wire_bytes": 33811,
+      "receiver_log_line": "2026-11-05 16:41:07.375 received data, level: 8, frame: 28, payload: 33737, wire: 33811",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        405,
+        420
+      ],
+      "TP_FP_FN": [
+        85,
+        12,
+        101
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 29,
+      "payload_bytes": 22453,
+      "wire_bytes": 22527,
+      "receiver_log_line": "2026-11-05 16:41:07.408 received data, level: 8, frame: 29, payload: 22453, wire: 22527",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        420,
+        435
+      ],
+      "TP_FP_FN": [
+        46,
+        3,
+        100
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 30,
+      "payload_bytes": 16561,
+      "wire_bytes": 16635,
+      "receiver_log_line": "2026-11-05 16:41:07.441 received data, level: 8, frame: 30, payload: 16561, wire: 16635",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        435,
+        450
+      ],
+      "TP_FP_FN": [
+        28,
+        26,
+        23
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 31,
+      "payload_bytes": 17689,
+      "wire_bytes": 17763,
+      "receiver_log_line": "2026-11-05 16:41:07.475 received data, level: 8, frame: 31, payload: 17689, wire: 17763",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        450,
+        465
+      ],
+      "TP_FP_FN": [
+        29,
+        2,
+        50
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 32,
+      "payload_bytes": 19153,
+      "wire_bytes": 19227,
+      "receiver_log_line": "2026-11-05 16:41:07.507 received data, level: 8, frame: 32, payload: 19153, wire: 19227",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        465,
+        480
+      ],
+      "TP_FP_FN": [
+        32,
+        13,
+        51
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 33,
+      "payload_bytes": 24981,
+      "wire_bytes": 25055,
+      "receiver_log_line": "2026-11-05 16:41:07.541 received data, level: 8, frame: 33, payload: 24981, wire: 25055",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        480,
+        495
+      ],
+      "TP_FP_FN": [
+        48,
+        5,
+        73
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 34,
+      "payload_bytes": 20173,
+      "wire_bytes": 20247,
+      "receiver_log_line": "2026-11-05 16:41:07.574 received data, level: 8, frame: 34, payload: 20173, wire: 20247",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        495,
+        510
+      ],
+      "TP_FP_FN": [
+        52,
+        4,
+        84
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 35,
+      "payload_bytes": 20359,
+      "wire_bytes": 20433,
+      "receiver_log_line": "2026-11-05 16:41:07.606 received data, level: 8, frame: 35, payload: 20359, wire: 20433",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        510,
+        525
+      ],
+      "TP_FP_FN": [
+        19,
+        0,
+        41
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 36,
+      "payload_bytes": 26969,
+      "wire_bytes": 27043,
+      "receiver_log_line": "2026-11-05 16:41:07.640 received data, level: 8, frame: 36, payload: 26969, wire: 27043",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        525,
+        540
+      ],
+      "TP_FP_FN": [
+        44,
+        5,
+        66
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 37,
+      "payload_bytes": 18253,
+      "wire_bytes": 18327,
+      "receiver_log_line": "2026-11-05 16:41:07.673 received data, level: 8, frame: 37, payload: 18253, wire: 18327",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        540,
+        555
+      ],
+      "TP_FP_FN": [
+        32,
+        19,
+        46
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 38,
+      "payload_bytes": 15761,
+      "wire_bytes": 15835,
+      "receiver_log_line": "2026-11-05 16:41:07.705 received data, level: 8, frame: 38, payload: 15761, wire: 15835",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        555,
+        570
+      ],
+      "TP_FP_FN": [
+        12,
+        2,
+        50
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 39,
+      "payload_bytes": 17031,
+      "wire_bytes": 17105,
+      "receiver_log_line": "2026-11-05 16:41:07.739 received data, level: 8, frame: 39, payload: 17031, wire: 17105",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        570,
+        585
+      ],
+      "TP_FP_FN": [
+        18,
+        9,
+        29
+      ]
+    },
+    {
+      "level": 8,
+      "segment_id": 40,
+      "payload_bytes": 15881,
+      "wire_bytes": 15955,
+      "receiver_log_line": "2026-11-05 16:41:07.771 received data, level: 8, frame: 40, payload: 15881, wire: 15955",
+      "method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.7_34",
+      "configuration": {
+        "width": 448,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        585,
+        600
+      ],
+      "TP_FP_FN": [
+        30,
+        8,
+        13
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "0889001d93ab3b9e977115944caef45581bf195720badd8c33f5c2d6e632e293",
+    "client.log": "4f2c1c276c10c22680b62ad52f84b41ac9cbfd9e9260663a4a0a1392d3cc5d0f"
+  }
+}

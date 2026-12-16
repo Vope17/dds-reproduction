@@ -1,0 +1,205 @@
+{
+  "purpose": "Protocol functional trial, not paper latency results",
+  "source": "replacement_drone_uav0000161_00000_v_stride24 first 13 frames",
+  "provenance": {
+    "status": "validated",
+    "started_utc": "2026-11-05T14:44:26.305602+00:00",
+    "dataset_name": "replacement_drone_uav0000161_00000_v_stride24",
+    "sequence_id": "uav0000161_00000_v",
+    "source_kind": "Drone",
+    "source_url": "https://github.com/VisDrone/VisDrone-Dataset",
+    "archive_sha256": "5026e6b7565557d9479d890f20a8e34b9c936a80fa8075f345f3df2c8ef6e64a",
+    "replacement_authorized": true,
+    "replacement_reason": "Original DDS Drone alias mapping unavailable; user explicitly allows changed-data reproduction",
+    "provenance_kind": "Official VID test-dev replacement, selected before model inference",
+    "selection_manifest_sha256": "2af54d0ab7c8c48552cfe1f62bbce7911b97357ed3b7f4893380877d7a2899d8",
+    "source_index_stride": 24,
+    "sampling_fps": null,
+    "physical_timebase_verified": false,
+    "source_frame_count": 308,
+    "source_members_selected": [
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000001.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000025.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000049.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000073.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000097.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000121.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000145.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000169.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000193.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000217.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000241.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000265.jpg",
+      "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000289.jpg"
+    ],
+    "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+    "opencv": "4.5.5",
+    "frames": [
+      {
+        "frame": "0000000000.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000001.jpg",
+        "source_sha256": "c69b2e716792900d3e428736c3efb0195b49cf6470f053e0a7752edfddaba135",
+        "sha256": "5dacda1427b912803ec4cf272da77ccc7037fe26dee63de43d8c240211c7dfc2",
+        "bytes": 1034992
+      },
+      {
+        "frame": "0000000001.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000025.jpg",
+        "source_sha256": "0f81c1bb977d18e2f4fd6999d08cc6a89ce5aa07b8f4b6929e5e566c61dad16a",
+        "sha256": "cf2edcc2ba61a1f09b4d75a8403cc9f0455d3cd4407a0b12caad7e59a710dd51",
+        "bytes": 1039145
+      },
+      {
+        "frame": "0000000002.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000049.jpg",
+        "source_sha256": "e4d496d16513f6a9b1eada5b216624b93d85e48d5e0a2dcd5fdf943e499f75c0",
+        "sha256": "868c76c03e9c769ea36cf7d1cd9d875743449431c4f3c36729131860a397feb4",
+        "bytes": 1039037
+      },
+      {
+        "frame": "0000000003.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000073.jpg",
+        "source_sha256": "5a3cc985ae3275968ff5d5536ec6ac99471b5117c6f4980c6bf1d1a071391818",
+        "sha256": "1fafcd0b78a72009b2aa67c4912b6d6538b71dd8301a0775da78a8227bfb9f94",
+        "bytes": 1046219
+      },
+      {
+        "frame": "0000000004.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000097.jpg",
+        "source_sha256": "5ac439b29805c1663711371a4db1497623ae6c7bb5d04fa79fa9709a03c01dd1",
+        "sha256": "3298957cbd9b02b9eb3f15d185184b8221c79ae196aa4c9fe0a0da0fd3a31d04",
+        "bytes": 1049664
+      },
+      {
+        "frame": "0000000005.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000121.jpg",
+        "source_sha256": "9ac8e0b06ffac3bc880307d4fd1a29ddfc3577738dad30e86352d52c9f05af00",
+        "sha256": "8dd29bdabc3c520d432336e7e92dd76287f1683b5a80469a902dc8dd5c6f08c6",
+        "bytes": 1060837
+      },
+      {
+        "frame": "0000000006.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000145.jpg",
+        "source_sha256": "6700235b40a2a23589817a667a27729c7d2ec8a25eb135f8e898d6f484b50084",
+        "sha256": "0549f43b5f45e9a7a7f4710adc9e5af4cec9d40f9dc23c7c0f0a2b22f42358c3",
+        "bytes": 1066118
+      },
+      {
+        "frame": "0000000007.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000169.jpg",
+        "source_sha256": "79509521751dbe58e2ca25244360f2b1b88b1e81ecb16469093235c19d9999e2",
+        "sha256": "e0153016567bcc1f1a0bbb4661c3aee23c3873781ce4ede8960db36e79fd5d21",
+        "bytes": 1062991
+      },
+      {
+        "frame": "0000000008.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000193.jpg",
+        "source_sha256": "5689cb9de92b3bc34939b38c88c4721e9180c6683e7d0238e8637f35e1036060",
+        "sha256": "4a9d1191a544aa32c2c601ff1f44d729e70cf950cc7017c0df31aeebb2e5bc6a",
+        "bytes": 1048931
+      },
+      {
+        "frame": "0000000009.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000217.jpg",
+        "source_sha256": "176b0beda45acb78056eb1598f20e652e5d19a7ae236dcb689b9979c5243679e",
+        "sha256": "7e17fe5737e23c97ffe58129b2773ac6fa722c2d2833f0f734d16cffc5b9bf68",
+        "bytes": 1060833
+      },
+      {
+        "frame": "0000000010.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000241.jpg",
+        "source_sha256": "6478b37c84c9e291aa3e52a7943881fd1063257fd07ac268cc2492c30ec9606b",
+        "sha256": "4e4a30a779d22d2d04ae84835af1b174ff46e8fa9351ae6fee9e5a71756207ae",
+        "bytes": 1055808
+      },
+      {
+        "frame": "0000000011.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000265.jpg",
+        "source_sha256": "b9f13d335e063079c61a969573cffdbf438aa924d2384a1d5b2defbae4d6a8c4",
+        "sha256": "665778e96e2254c63f39ca938c1de02b88271253498e610547030070c642b3f8",
+        "bytes": 1041455
+      },
+      {
+        "frame": "0000000012.png",
+        "source_member": "VisDrone2019-VID-test-dev/sequences/uav0000161_00000_v/0000289.jpg",
+        "source_sha256": "879ae99d7511bfa4c90c3847ab71f89e79428c86b8311a0d4d6aa820557d4d92",
+        "sha256": "282adcc9aa0a1a0f6007f8fc33d48b3867b2491d0f4251ce266ef464fed52554",
+        "bytes": 1025595
+      }
+    ],
+    "frame_count": 13,
+    "dimensions": [
+      [
+        960,
+        540
+      ]
+    ],
+    "total_png_bytes": 13631625,
+    "ended_utc": "2026-11-05T14:44:26.596406+00:00"
+  },
+  "target_label": "persons",
+  "frames": [
+    {
+      "frame": "0000000000.png",
+      "sha256": "5dacda1427b912803ec4cf272da77ccc7037fe26dee63de43d8c240211c7dfc2"
+    },
+    {
+      "frame": "0000000001.png",
+      "sha256": "cf2edcc2ba61a1f09b4d75a8403cc9f0455d3cd4407a0b12caad7e59a710dd51"
+    },
+    {
+      "frame": "0000000002.png",
+      "sha256": "868c76c03e9c769ea36cf7d1cd9d875743449431c4f3c36729131860a397feb4"
+    },
+    {
+      "frame": "0000000003.png",
+      "sha256": "1fafcd0b78a72009b2aa67c4912b6d6538b71dd8301a0775da78a8227bfb9f94"
+    },
+    {
+      "frame": "0000000004.png",
+      "sha256": "3298957cbd9b02b9eb3f15d185184b8221c79ae196aa4c9fe0a0da0fd3a31d04"
+    },
+    {
+      "frame": "0000000005.png",
+      "sha256": "8dd29bdabc3c520d432336e7e92dd76287f1683b5a80469a902dc8dd5c6f08c6"
+    },
+    {
+      "frame": "0000000006.png",
+      "sha256": "0549f43b5f45e9a7a7f4710adc9e5af4cec9d40f9dc23c7c0f0a2b22f42358c3"
+    },
+    {
+      "frame": "0000000007.png",
+      "sha256": "e0153016567bcc1f1a0bbb4661c3aee23c3873781ce4ede8960db36e79fd5d21"
+    },
+    {
+      "frame": "0000000008.png",
+      "sha256": "4a9d1191a544aa32c2c601ff1f44d729e70cf950cc7017c0df31aeebb2e5bc6a"
+    },
+    {
+      "frame": "0000000009.png",
+      "sha256": "7e17fe5737e23c97ffe58129b2773ac6fa722c2d2833f0f734d16cffc5b9bf68"
+    },
+    {
+      "frame": "0000000010.png",
+      "sha256": "4e4a30a779d22d2d04ae84835af1b174ff46e8fa9351ae6fee9e5a71756207ae"
+    },
+    {
+      "frame": "0000000011.png",
+      "sha256": "665778e96e2254c63f39ca938c1de02b88271253498e610547030070c642b3f8"
+    },
+    {
+      "frame": "0000000012.png",
+      "sha256": "282adcc9aa0a1a0f6007f8fc33d48b3867b2491d0f4251ce266ef464fed52554"
+    }
+  ],
+  "config_differences": [
+    "video name/data path",
+    "debug artifacts disabled"
+  ],
+  "methods": [
+    "gt",
+    "mpeg QP36",
+    "mpeg QP26",
+    "dds"
+  ]
+}

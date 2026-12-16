@@ -1,0 +1,30 @@
+--- upstream/runtime/src/server.rs
++++ build/runtime/src/server.rs
+@@ -30,7 +30,7 @@
+ pub fn server(setting: Setting) {
+     let mut core = Core::new().unwrap();
+     let handle = core.handle();
+-    let addr = ([0, 0, 0, 0], setting.port).into();
++    let addr = ([127, 0, 0, 1], setting.port).into();
+     let listener = TcpListener::bind(&addr, &handle).unwrap();
+ 
+     // Accept all incoming sockets
+@@ -175,6 +175,7 @@
+         self.update_latency(latency);
+         self.update_app_latency(latency);
+         self.analytics.add(frame_num, level)?;
++        info!("received data, level: {}, frame: {}, payload: {}, wire: {}", level, frame_num, datum.mem.len(), datum.net_len());
+         trace!(
+             "level: {}, latency: {:.1}, size: {}",
+             level,
+--- upstream/runtime/src/source.rs
++++ build/runtime/src/source.rs
+@@ -155,7 +155,7 @@
+ 
+                     let level = source.current_level();
+                     let data_to_send = AsDatum::new(level, frame_num, vec![0; size]);
+-                    info!("add new, level: {}, size: {}", level, size);
++                    info!("add new, level: {}, frame: {}, size: {}", level, frame_num, size);
+                     counter_clone.fetch_add(data_to_send.net_len(), Ordering::SeqCst);
+                     data_tx.send(data_to_send).map(|_| ()).map_err(|_| ())
+                 }

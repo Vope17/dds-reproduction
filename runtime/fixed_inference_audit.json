@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-11-06T18:01:17.151246+00:00",
+  "scope": "Fixed pretrained graph forward inference; encoding parameters vary, network weights do not.",
+  "actual_model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "validated_protocols_with_same_model": 9,
+  "source_file": "upstream/backend/object_detector.py",
+  "source_sha256": "aca2f878a8807d84a33c499ad5bc6278f81a053d4baae46670378c11a53a44f6",
+  "source_observation": "Loads frozen GraphDef; session.run fetches detection/RPN tensors with image_tensor input. No optimizer, gradient or fitting is invoked in this detector code.",
+  "protocol_summary": "dashcam_protocol_summary.json",
+  "latest_protocol_summary_generated_utc": "2026-11-06T17:58:18.963704+00:00",
+  "initial_checked_utc": "2026-11-06T08:41:02.871723+00:00",
+  "protocol_summary_sha256": "c459f5c152a5530dc95d0d0252945b25213535d03b0875d3614dcfa40e0cb01d"
+}

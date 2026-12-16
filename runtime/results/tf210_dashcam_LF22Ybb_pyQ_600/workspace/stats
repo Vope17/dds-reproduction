@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/author_dashcam_LF22Ybb_pyQ_1fps_first600_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,29343984,0,29343984,600,mpeg
+results/author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,2060,82,939,0.801,6903202,0,6903202,600,mpeg
+results/author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,2350,41,654,0.871,18992507,0,18992507,600,mpeg
+results/author_dashcam_LF22Ybb_pyQ_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,2249,147,741,0.835,6903202,1503160,8406362,600,emulation

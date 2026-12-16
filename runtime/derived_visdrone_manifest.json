@@ -1,0 +1,178 @@
+{
+  "status": "validated",
+  "replacement_data": true,
+  "datasets": [
+    {
+      "name": "replacement_drone_uav0000009_03358_v_stride24",
+      "sequence_id": "uav0000009_03358_v",
+      "frames": 10,
+      "source_manifest_sha256": "fc08f54c21677752b02e6c2e28ab63b00ff147526dac2331cca1f0f3777f65db",
+      "dimensions": [
+        [
+          1360,
+          765
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000073_00600_v_stride24",
+      "sequence_id": "uav0000073_00600_v",
+      "frames": 14,
+      "source_manifest_sha256": "eb93d7e1d5f57e2b4859b79fdd4ab7b46fc3401758e62479d49ae6781a7ecf18",
+      "dimensions": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000073_04464_v_stride24",
+      "sequence_id": "uav0000073_04464_v",
+      "frames": 13,
+      "source_manifest_sha256": "8efdaedaa68bd20559e82d4739f92b1ced60fb7d6b59523add8e8fae2cb2a0a8",
+      "dimensions": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000077_00720_v_stride24",
+      "sequence_id": "uav0000077_00720_v",
+      "frames": 33,
+      "source_manifest_sha256": "3bf0ea83ae951179ab2ded4ab6db3d91090f180a7ad457da44b939c97be96c24",
+      "dimensions": [
+        [
+          1360,
+          765
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000088_00290_v_stride24",
+      "sequence_id": "uav0000088_00290_v",
+      "frames": 13,
+      "source_manifest_sha256": "ca1344b46bb5b417be893df1f0b726f56214d7480546ef1d38b8bc5f99a30257",
+      "dimensions": [
+        [
+          960,
+          540
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000119_02301_v_stride24",
+      "sequence_id": "uav0000119_02301_v",
+      "frames": 8,
+      "source_manifest_sha256": "8496cb1cbbfe1848c05e87e0deeb632524427e9bd64077a6b8c3c1d01360fa0f",
+      "dimensions": [
+        [
+          1360,
+          765
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000120_04775_v_stride24",
+      "sequence_id": "uav0000120_04775_v",
+      "frames": 42,
+      "source_manifest_sha256": "b477ad3c683cf37c4279047b194659bd4c1ea221d77a5e6906088600a79b6cee",
+      "dimensions": [
+        [
+          1360,
+          765
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000161_00000_v_stride24",
+      "sequence_id": "uav0000161_00000_v",
+      "frames": 13,
+      "source_manifest_sha256": "14fe813933900e6f9854c7d9e4fbbf6c812c51aeabf044a34bedf5010fb663b1",
+      "dimensions": [
+        [
+          960,
+          540
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000188_00000_v_stride24",
+      "sequence_id": "uav0000188_00000_v",
+      "frames": 11,
+      "source_manifest_sha256": "40f37ea0054ce2a05b4688e872c29a2968898ae227d92f44c06a4b52329dfada",
+      "dimensions": [
+        [
+          960,
+          540
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000201_00000_v_stride24",
+      "sequence_id": "uav0000201_00000_v",
+      "frames": 29,
+      "source_manifest_sha256": "0c9b68eceaf236afc57d0fbc2d4826a37fe5596cc5c24dddb38bf676fefb8153",
+      "dimensions": [
+        [
+          1344,
+          756
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000249_00001_v_stride24",
+      "sequence_id": "uav0000249_00001_v",
+      "frames": 15,
+      "source_manifest_sha256": "fc082cbcfa886b81448ee9bee89771586161e369b6025c3fade07d036f430cf2",
+      "dimensions": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000249_02688_v_stride24",
+      "sequence_id": "uav0000249_02688_v",
+      "frames": 11,
+      "source_manifest_sha256": "99f5ac535a14f6ef2ca7bdffdb7d8099baf4d2e9db49be48eeb8f161cccc50b8",
+      "dimensions": [
+        [
+          1344,
+          756
+        ]
+      ],
+      "target_label": "persons"
+    },
+    {
+      "name": "replacement_drone_uav0000297_00000_v_stride24",
+      "sequence_id": "uav0000297_00000_v",
+      "frames": 7,
+      "source_manifest_sha256": "afb06db010b73f58dd4ea24a068e5412fe8d5ce7e3f6af136dad8378dbfac4e9",
+      "dimensions": [
+        [
+          1904,
+          1071
+        ]
+      ],
+      "target_label": "persons"
+    }
+  ],
+  "selection_sha256": "2af54d0ab7c8c48552cfe1f62bbce7911b97357ed3b7f4893380877d7a2899d8",
+  "total_sampled_frames": 219,
+  "timebase": "index stride 24; physical FPS not asserted"
+}

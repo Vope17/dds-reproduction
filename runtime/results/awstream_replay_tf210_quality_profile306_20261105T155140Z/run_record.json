@@ -1,0 +1,519 @@
+{
+  "started_utc": "2026-11-05T15:51:40.095682+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_quality_profile306",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "c50904feabbf7c8ebbe333397c5395935c28e94a5d1321f489de3b84cacbe35c",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "e0dc87ec5c8e19c95db22a06c430d6e5d8825938714ae728255f9afaadd8da75",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 59855,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1107637,
+  "client_pid": 1107639,
+  "warmup_started_utc": "2026-11-05T15:51:40.153519+00:00",
+  "warmup_ended_utc": "2026-11-05T15:52:40.203709+00:00",
+  "measurement_log_start_byte": 169883,
+  "measurement": {
+    "frames": 306,
+    "segments": 21,
+    "TP": 2478,
+    "FP": 23,
+    "FN": 680,
+    "F1": 0.875773104788832,
+    "media_bytes": 2370388,
+    "data_wire_bytes": 2371942,
+    "selected_levels": [
+      7
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T15:52:41.168872+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T15:52:41.171229+00:00",
+  "receiver_events": [
+    {
+      "level": 7,
+      "segment_id": 1,
+      "payload_bytes": 97466,
+      "wire_bytes": 97540,
+      "receiver_log_line": "2026-11-05 15:52:40.486 received data, level: 7, frame: 1, payload: 97466, wire: 97540",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        101,
+        1,
+        33
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 2,
+      "payload_bytes": 111273,
+      "wire_bytes": 111347,
+      "receiver_log_line": "2026-11-05 15:52:40.520 received data, level: 7, frame: 2, payload: 111273, wire: 111347",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        96,
+        0,
+        24
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 3,
+      "payload_bytes": 134378,
+      "wire_bytes": 134452,
+      "receiver_log_line": "2026-11-05 15:52:40.553 received data, level: 7, frame: 3, payload: 134378, wire: 134452",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        30,
+        45
+      ],
+      "TP_FP_FN": [
+        167,
+        2,
+        39
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 4,
+      "payload_bytes": 160102,
+      "wire_bytes": 160176,
+      "receiver_log_line": "2026-11-05 15:52:40.586 received data, level: 7, frame: 4, payload: 160102, wire: 160176",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        45,
+        60
+      ],
+      "TP_FP_FN": [
+        168,
+        1,
+        43
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 5,
+      "payload_bytes": 144177,
+      "wire_bytes": 144251,
+      "receiver_log_line": "2026-11-05 15:52:40.619 received data, level: 7, frame: 5, payload: 144177, wire: 144251",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        60,
+        75
+      ],
+      "TP_FP_FN": [
+        155,
+        5,
+        34
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 6,
+      "payload_bytes": 94917,
+      "wire_bytes": 94991,
+      "receiver_log_line": "2026-11-05 15:52:40.652 received data, level: 7, frame: 6, payload: 94917, wire: 94991",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        75,
+        90
+      ],
+      "TP_FP_FN": [
+        96,
+        0,
+        19
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 7,
+      "payload_bytes": 91397,
+      "wire_bytes": 91471,
+      "receiver_log_line": "2026-11-05 15:52:40.684 received data, level: 7, frame: 7, payload: 91397, wire: 91471",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        90,
+        105
+      ],
+      "TP_FP_FN": [
+        84,
+        0,
+        21
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 8,
+      "payload_bytes": 105211,
+      "wire_bytes": 105285,
+      "receiver_log_line": "2026-11-05 15:52:40.717 received data, level: 7, frame: 8, payload: 105211, wire: 105285",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        105,
+        120
+      ],
+      "TP_FP_FN": [
+        100,
+        0,
+        21
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 9,
+      "payload_bytes": 79845,
+      "wire_bytes": 79919,
+      "receiver_log_line": "2026-11-05 15:52:40.751 received data, level: 7, frame: 9, payload: 79845, wire: 79919",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        120,
+        135
+      ],
+      "TP_FP_FN": [
+        75,
+        0,
+        24
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 10,
+      "payload_bytes": 138564,
+      "wire_bytes": 138638,
+      "receiver_log_line": "2026-11-05 15:52:40.785 received data, level: 7, frame: 10, payload: 138564, wire: 138638",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        135,
+        150
+      ],
+      "TP_FP_FN": [
+        160,
+        0,
+        29
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 11,
+      "payload_bytes": 106504,
+      "wire_bytes": 106578,
+      "receiver_log_line": "2026-11-05 15:52:40.817 received data, level: 7, frame: 11, payload: 106504, wire: 106578",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        150,
+        165
+      ],
+      "TP_FP_FN": [
+        144,
+        1,
+        42
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 12,
+      "payload_bytes": 129714,
+      "wire_bytes": 129788,
+      "receiver_log_line": "2026-11-05 15:52:40.850 received data, level: 7, frame: 12, payload: 129714, wire: 129788",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        165,
+        180
+      ],
+      "TP_FP_FN": [
+        151,
+        3,
+        57
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 13,
+      "payload_bytes": 133805,
+      "wire_bytes": 133879,
+      "receiver_log_line": "2026-11-05 15:52:40.883 received data, level: 7, frame: 13, payload: 133805, wire: 133879",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        180,
+        195
+      ],
+      "TP_FP_FN": [
+        150,
+        2,
+        49
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 14,
+      "payload_bytes": 140007,
+      "wire_bytes": 140081,
+      "receiver_log_line": "2026-11-05 15:52:40.916 received data, level: 7, frame: 14, payload: 140007, wire: 140081",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        195,
+        210
+      ],
+      "TP_FP_FN": [
+        162,
+        3,
+        45
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 15,
+      "payload_bytes": 123144,
+      "wire_bytes": 123218,
+      "receiver_log_line": "2026-11-05 15:52:40.949 received data, level: 7, frame: 15, payload: 123144, wire: 123218",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        210,
+        225
+      ],
+      "TP_FP_FN": [
+        135,
+        2,
+        41
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 16,
+      "payload_bytes": 103983,
+      "wire_bytes": 104057,
+      "receiver_log_line": "2026-11-05 15:52:40.982 received data, level: 7, frame: 16, payload: 103983, wire: 104057",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        225,
+        240
+      ],
+      "TP_FP_FN": [
+        84,
+        0,
+        23
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 17,
+      "payload_bytes": 100800,
+      "wire_bytes": 100874,
+      "receiver_log_line": "2026-11-05 15:52:41.014 received data, level: 7, frame: 17, payload: 100800, wire: 100874",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        240,
+        255
+      ],
+      "TP_FP_FN": [
+        96,
+        1,
+        35
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 18,
+      "payload_bytes": 99036,
+      "wire_bytes": 99110,
+      "receiver_log_line": "2026-11-05 15:52:41.048 received data, level: 7, frame: 18, payload: 99036, wire: 99110",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        255,
+        270
+      ],
+      "TP_FP_FN": [
+        99,
+        1,
+        32
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 19,
+      "payload_bytes": 100300,
+      "wire_bytes": 100374,
+      "receiver_log_line": "2026-11-05 15:52:41.080 received data, level: 7, frame: 19, payload: 100300, wire: 100374",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        270,
+        285
+      ],
+      "TP_FP_FN": [
+        112,
+        1,
+        33
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 20,
+      "payload_bytes": 101782,
+      "wire_bytes": 101856,
+      "receiver_log_line": "2026-11-05 15:52:41.114 received data, level: 7, frame: 20, payload: 101782, wire: 101856",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        285,
+        300
+      ],
+      "TP_FP_FN": [
+        96,
+        0,
+        23
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 21,
+      "payload_bytes": 73983,
+      "wire_bytes": 74057,
+      "receiver_log_line": "2026-11-05 15:52:41.146 received data, level: 7, frame: 21, payload: 73983, wire: 74057",
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 36
+      },
+      "original_frame_interval": [
+        300,
+        306
+      ],
+      "TP_FP_FN": [
+        47,
+        0,
+        13
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "178a0ea80d5c9dc6f71a9e3b9edbe50b4b6ece7160385d19f36ec34fcc592758",
+    "client.log": "72e2f0d11a42815a4eb09313473c43740dd47db867e3004fa9b76b50950c0990"
+  }
+}

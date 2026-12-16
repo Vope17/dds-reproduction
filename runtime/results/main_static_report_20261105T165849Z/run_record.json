@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "started_utc": "2026-11-05T16:58:49.450705+00:00",
+  "generator_sha256_at_launch": "85fe25fc5aa6366294e41628f5ec034e14a5bfdf58585191372aa5177e3dbc7f",
+  "pid": 1519827,
+  "pending_profiles": [
+    "tf210_profile_dashcam_kOMWAnxKq58_600",
+    "tf210_profile_dashcam_Cw0d-nqSNE8_600",
+    "tf210_profile_dashcam_fkps18H3SXY_600",
+    "tf210_profile_dashcam_7o5PYCeEo2I_600",
+    "tf210_profile_dashcam_6tyFAtgy4JA_600",
+    "tf210_profile_dashcam_LF22Ybb_pyQ_600",
+    "tf210_profile_dashcam_y1OCipyZefA_600",
+    "tf210_profile_dashcam_2LXwr2bRNic_600"
+  ],
+  "error": "RuntimeError('The producer failed before completing the primary profiles')",
+  "ended_utc": "2026-11-05T17:22:11.240276+00:00"
+}

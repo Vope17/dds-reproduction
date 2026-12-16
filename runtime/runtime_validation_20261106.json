@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-05T16:14:09.764486+00:00",
+  "python_runtime_script_count_parsed": 27,
+  "unittest_command": "reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-data/bin/python -m unittest discover -s reproduction/\u5947\u7570\u679c_DDS/runtime -p test_*.py",
+  "unittest_observed_result": "12 tests passed; test_task_adapter.py and test_awstream_replay.py",
+  "bash_syntax_observed_result": "bash -n run_author.sh: exit0",
+  "incomplete_export_guard": {
+    "command": ".venv-report/bin/python finalize_comparison.py --export",
+    "observed_returncode": 1,
+    "expected": true,
+    "reason": "All7/9/13 profiles and paired native measurements are required; no final figure exported"
+  },
+  "core_source_integrity": "awstream_source_integrity.json: seven files byte-identical",
+  "scope": "Helper verification only; does not assert full paper reproduction complete",
+  "latest_recorded_utc": "2026-11-06T07:21:59.620435+00:00",
+  "latest_unittest_observed_result": "21 tests passed; actual recorder CLI accepts hyphenated author ID and reaches frame validation without creating a trial",
+  "naming_failure_recovery": "identifier_failure_recovery.json",
+  "original_12_test_observation_preserved": true
+}

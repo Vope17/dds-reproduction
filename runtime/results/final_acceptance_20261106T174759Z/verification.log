@@ -1,0 +1,11 @@
+/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/final_acceptance_20261106T174759Z/run_record.json
+Traceback (most recent call last):
+  File "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/verify_final_results.py", line 189, in <module>
+    main()
+  File "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/verify_final_results.py", line 75, in main
+    check_csv(root / 'static_comparison.csv', rows)
+  File "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/verify_final_results.py", line 28, in check_csv
+    require(written == {key: '' if value is None else str(value) for key, value in row.items()},
+  File "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/verify_final_results.py", line 20, in require
+    raise RuntimeError(message)
+RuntimeError: CSV values differ: static_comparison.csv

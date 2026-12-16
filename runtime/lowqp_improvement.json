@@ -1,0 +1,167 @@
+{
+ "pred_conf": 0.5,
+ "checks": [
+  {
+   "check": "trafficcam_1 QP36 rerun",
+   "identical_output": true,
+   "identical_batch_bytes": true
+  }
+ ],
+ "summary": {
+  "eps=0.01/Traffic": {
+   "n": 6,
+   "chosen": {
+    "36": 4,
+    "38": 2,
+    "40": 0
+   },
+   "mean_saving_vs_fixed36": 0.03792746660624687,
+   "sd_saving_vs_fixed36": 0.05556333559888371,
+   "mean_F1_change": -0.014622850250052591,
+   "helped": 1,
+   "opp_before_dds_fewer": 2,
+   "opp_before_mean_saving": -0.2774472392514333,
+   "opp_after_dds_fewer": 3,
+   "opp_after_mean_saving": -0.24591483800062686,
+   "opp_after_F1_ge": 2
+  },
+  "eps=0.01/Dashcam": {
+   "n": 9,
+   "chosen": {
+    "36": 3,
+    "38": 1,
+    "40": 5
+   },
+   "mean_saving_vs_fixed36": 0.17765640937961164,
+   "sd_saving_vs_fixed36": 0.13363239870758178,
+   "mean_F1_change": -0.004121773000953708,
+   "helped": 4,
+   "opp_before_dds_fewer": 9,
+   "opp_before_mean_saving": 0.30285768307448524,
+   "opp_after_dds_fewer": 9,
+   "opp_after_mean_saving": 0.41810083290660016,
+   "opp_after_F1_ge": 7
+  },
+  "eps=0.01/ALL": {
+   "n": 15,
+   "chosen": {
+    "36": 7,
+    "38": 3,
+    "40": 5
+   },
+   "mean_saving_vs_fixed36": 0.12176483227026573,
+   "sd_saving_vs_fixed36": 0.1289778550116642,
+   "mean_F1_change": -0.008322203900593262,
+   "helped": 5,
+   "opp_before_dds_fewer": 11,
+   "opp_before_mean_saving": 0.07073571414411785,
+   "opp_after_dds_fewer": 12,
+   "opp_after_mean_saving": 0.15249456454370935,
+   "opp_after_F1_ge": 9
+  },
+  "eps=0.0/Traffic": {
+   "n": 6,
+   "chosen": {
+    "36": 6,
+    "38": 0,
+    "40": 0
+   },
+   "mean_saving_vs_fixed36": 0.0,
+   "sd_saving_vs_fixed36": 0.0,
+   "mean_F1_change": 0.0,
+   "helped": 0,
+   "opp_before_dds_fewer": 2,
+   "opp_before_mean_saving": -0.2774472392514333,
+   "opp_after_dds_fewer": 2,
+   "opp_after_mean_saving": -0.2774472392514333,
+   "opp_after_F1_ge": 2
+  },
+  "eps=0.0/Dashcam": {
+   "n": 9,
+   "chosen": {
+    "36": 9,
+    "38": 0,
+    "40": 0
+   },
+   "mean_saving_vs_fixed36": 0.0,
+   "sd_saving_vs_fixed36": 0.0,
+   "mean_F1_change": 0.0,
+   "helped": 0,
+   "opp_before_dds_fewer": 9,
+   "opp_before_mean_saving": 0.30285768307448524,
+   "opp_after_dds_fewer": 9,
+   "opp_after_mean_saving": 0.30285768307448524,
+   "opp_after_F1_ge": 9
+  },
+  "eps=0.0/ALL": {
+   "n": 15,
+   "chosen": {
+    "36": 15,
+    "38": 0,
+    "40": 0
+   },
+   "mean_saving_vs_fixed36": 0.0,
+   "sd_saving_vs_fixed36": 0.0,
+   "mean_F1_change": 0.0,
+   "helped": 0,
+   "opp_before_dds_fewer": 11,
+   "opp_before_mean_saving": 0.07073571414411785,
+   "opp_after_dds_fewer": 11,
+   "opp_after_mean_saving": 0.07073571414411785,
+   "opp_after_F1_ge": 11
+  },
+  "eps=0.02/Traffic": {
+   "n": 6,
+   "chosen": {
+    "36": 4,
+    "38": 2,
+    "40": 0
+   },
+   "mean_saving_vs_fixed36": 0.03792746660624687,
+   "sd_saving_vs_fixed36": 0.05556333559888371,
+   "mean_F1_change": -0.014622850250052591,
+   "helped": 1,
+   "opp_before_dds_fewer": 2,
+   "opp_before_mean_saving": -0.2774472392514333,
+   "opp_after_dds_fewer": 3,
+   "opp_after_mean_saving": -0.24591483800062686,
+   "opp_after_F1_ge": 2
+  },
+  "eps=0.02/Dashcam": {
+   "n": 9,
+   "chosen": {
+    "36": 1,
+    "38": 2,
+    "40": 6
+   },
+   "mean_saving_vs_fixed36": 0.22436377686694836,
+   "sd_saving_vs_fixed36": 0.09793267888906458,
+   "mean_F1_change": -0.005299291898093343,
+   "helped": 6,
+   "opp_before_dds_fewer": 9,
+   "opp_before_mean_saving": 0.30285768307448524,
+   "opp_after_dds_fewer": 9,
+   "opp_after_mean_saving": 0.44801719776812,
+   "opp_after_F1_ge": 7
+  },
+  "eps=0.02/ALL": {
+   "n": 15,
+   "chosen": {
+    "36": 5,
+    "38": 4,
+    "40": 6
+   },
+   "mean_saving_vs_fixed36": 0.14978925276266777,
+   "sd_saving_vs_fixed36": 0.1238201878929795,
+   "mean_F1_change": -0.009028715238877043,
+   "helped": 7,
+   "opp_before_dds_fewer": 11,
+   "opp_before_mean_saving": 0.07073571414411785,
+   "opp_after_dds_fewer": 12,
+   "opp_after_mean_saving": 0.17044438346062124,
+   "opp_after_F1_ge": 9
+  }
+ },
+ "script_sha256": "b39f7d2059bd0def4691937d947b67689b3c3be094d4de65f3120e2f467d96ce",
+ "protocol_sha256": "b3e02fd49e41423820a61e88041859dfbd6b3646def42edaead2ca2134c398ca"
+}

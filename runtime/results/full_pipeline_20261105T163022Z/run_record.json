@@ -1,0 +1,34 @@
+{
+  "status": "failed",
+  "started_utc": "2026-11-05T16:30:22.102112+00:00",
+  "scope": "Full authorized changed-data collection and measurement; native replay is supplementary, no automatic paper/55% success claim",
+  "supervisor_sha256": "bfc5e9514f07993fa81376fd8b968b3805c15e57443554343f586779d647a722",
+  "waiting_for": [
+    "cdnet_batch_progress.json",
+    "dashcam_acquisition_progress.json"
+  ],
+  "steps": [
+    {
+      "name": "dashcam_gpu",
+      "command": [
+        "bash",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_author.sh",
+        "dashcam-batch-tf210"
+      ],
+      "started_utc": "2026-11-05T17:01:12.320312+00:00",
+      "status": "failed",
+      "pid": 1535953,
+      "returncode": 1,
+      "ended_utc": "2026-11-05T17:22:06.416099+00:00",
+      "log_sha256": "dfb6b0d0dba6d002636e042c26540ac65ed29f4bd747cd8bd069af3116395cfe"
+    }
+  ],
+  "producer_gate_validated_utc": "2026-11-05T17:01:12.318654+00:00",
+  "producer_record_sha256": {
+    "cdnet_batch_progress.json": "74385580d000d0de9ef59d7e494c66a16cbddc4a70b111e308f748ef06984d75",
+    "dashcam_acquisition_progress.json": "8ae5d5aec0559516f67750ad87752c9099d5d56dbc17f130efad4d906e246603"
+  },
+  "dashcam_catalog_sha256": "f86ed3ff213dbf1856f14893d5bab0033661a7760330800c84f4218d2a3fdfcc",
+  "error": "RuntimeError('Pipeline phase failed; retain outputs and inspect before retry: dashcam_gpu')",
+  "ended_utc": "2026-11-05T17:22:06.416191+00:00"
+}

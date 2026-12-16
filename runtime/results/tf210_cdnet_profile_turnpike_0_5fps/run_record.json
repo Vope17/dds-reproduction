@@ -1,0 +1,525 @@
+{
+  "started_utc": "2026-11-05T16:49:59.508539+00:00",
+  "status": "validated",
+  "trial": "tf210_cdnet_profile_turnpike_0_5fps",
+  "frames": 300,
+  "source_video": "replacement_traffic_cdnet_turnpike_0_5fps",
+  "argv": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+    "--trial",
+    "tf210_cdnet_profile_turnpike_0_5fps",
+    "--frames",
+    "300",
+    "--source-video",
+    "replacement_traffic_cdnet_turnpike_0_5fps",
+    "--data-root",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+    "--target-label",
+    "vehicle",
+    "--guard-empty-metrics",
+    "--profile-from",
+    "tf210_cdnet_turnpike_0_5fps",
+    "--timeout-seconds",
+    "14400"
+  ],
+  "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "target_label": "vehicle",
+  "guard_empty_metrics": true,
+  "target_coco_ids": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "python_executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-glibc2.44",
+  "tensorflow": "2.10.1",
+  "runtime_library_manifest": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "packages": [
+      {
+        "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "verified_published_digest": {
+          "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+        },
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+        "bytes": 661187277
+      },
+      {
+        "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "verified_published_digest": {
+          "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+        },
+        "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+        "bytes": 665609758
+      }
+    ]
+  },
+  "precision_environment": {
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "requirements_lock_sha256": "92c26c32b2b1a74bb04e3928316a66e26a185ae5dee86d001993327ace52892e",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "upstream_tracked_diff": "",
+  "steps": [
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/prepare_cpu_trial.py",
+        "--trial",
+        "tf210_cdnet_profile_turnpike_0_5fps",
+        "--frames",
+        "300",
+        "--source-video",
+        "replacement_traffic_cdnet_turnpike_0_5fps",
+        "--target-label",
+        "vehicle",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+        "--guard-empty-metrics"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime",
+      "log": "prepare.log",
+      "started_utc": "2026-11-05T16:49:59.636605+00:00",
+      "ended_utc": "2026-11-05T16:49:59.836747+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "timeout",
+        "14400s",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "entrance.py"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_cdnet_profile_turnpike_0_5fps/workspace",
+      "log": "protocol.log",
+      "started_utc": "2026-11-05T16:49:59.886387+00:00",
+      "ended_utc": "2026-11-05T17:01:11.194178+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "examine.py",
+        "replacement_traffic_cdnet_turnpike_0_5fps_first300",
+        "results",
+        "stats"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_cdnet_profile_turnpike_0_5fps/workspace",
+      "log": "evaluation.txt",
+      "started_utc": "2026-11-05T17:01:11.194463+00:00",
+      "ended_utc": "2026-11-05T17:01:11.786512+00:00",
+      "returncode": 0
+    }
+  ],
+  "scope": "Derived source dataset; original/replacement provenance is recorded in trial_manifest.json; not canonical author PNGs or the full Figure 9",
+  "recorder_sha256": "d35579c6f7d8c6fca061413f1258742eda9bc67a42cf87c0fa8b3bdd4768f112",
+  "preparation_script_sha256": "6f924719c35ea179cc5ef77d0d666294117a9d43e02c0c67fa9f21a2851b0c44",
+  "derived_data_root": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+  "source_provenance_sha256": "5e8c50f8722258b5d7e1ed2c05d4a0518075945c5c07f6ee6cc2af97811b22b2",
+  "task_adapter_sha256": "174522ca4e73f136e5c72a1ecc27d58b0966cf4bcd17451737474cdc7a4808eb",
+  "reused_from": {
+    "trial": "tf210_cdnet_turnpike_0_5fps",
+    "run_record_sha256": "6e4c67c5f8bbe435a69ba23422d8c21706761c0b7235193fd602af5edc3d03c0",
+    "outputs": [
+      {
+        "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_gt",
+        "total_bytes": 1266338,
+        "base_bytes": 1266338,
+        "second_phase_bytes": 0,
+        "frame_count": 300,
+        "first_frame": 0,
+        "last_frame": 299,
+        "output_sha256": "b130d75fee10f207964c4830e050e62008b94f234869968530a57912c3f15c8b",
+        "result_rows": 11066
+      },
+      {
+        "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_36",
+        "total_bytes": 304390,
+        "base_bytes": 304390,
+        "second_phase_bytes": 0,
+        "frame_count": 300,
+        "first_frame": 0,
+        "last_frame": 299,
+        "output_sha256": "405852ceeaf3404835653e710917461b35469d665fb6bc8a77ded709c2d769ad",
+        "result_rows": 10789,
+        "F1_from_author_examine": 0.67
+      },
+      {
+        "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_26",
+        "total_bytes": 798175,
+        "base_bytes": 798175,
+        "second_phase_bytes": 0,
+        "frame_count": 300,
+        "first_frame": 0,
+        "last_frame": 299,
+        "output_sha256": "0b60df31554ef71dc5809ef07103e99469cbbd3baf7d81c73fc7a2f7ea616097",
+        "result_rows": 10790,
+        "F1_from_author_examine": 0.895
+      },
+      {
+        "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+        "total_bytes": 558599,
+        "base_bytes": 304390,
+        "second_phase_bytes": 254209,
+        "frame_count": 300,
+        "first_frame": 0,
+        "last_frame": 299,
+        "output_sha256": "6cf34a804fc30a874e0d5a2e0c29ad9b20712790687add2d8d73f779f92828ee",
+        "result_rows": 980,
+        "F1_from_author_examine": 0.711
+      }
+    ]
+  },
+  "profile_scope": "DDS paper section 5.1 resolution/QP grid in stable-network MPEG mode; configuration profile only, not the full AWStream runtime or a verified author selection policy",
+  "profile_grid": {
+    "method": "mpeg",
+    "low_resolution": [
+      0.8,
+      0.7,
+      0.5
+    ],
+    "low_qp": [
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ]
+  },
+  "configuration_sha256": "f604d25002d739d373be115c95294f98612d019c03177cda0834222cc764f7f0",
+  "data_manifest_sha256": "f874e5082b3cd29b039fd1c4f69f038f27cb47c035049d03821bebed992ce3df",
+  "ffmpeg_adapter_sha256": "06369a1ebbed1e549c658908b28b2461f6d6d1ba3388397802084b3e730890c8",
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu_devices_created": 22,
+  "dds_second_phase_used": true,
+  "dds_requested_regions_in_new_log": 0,
+  "measurements": [
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_gt",
+      "total_bytes": 1266338,
+      "base_bytes": 1266338,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "b130d75fee10f207964c4830e050e62008b94f234869968530a57912c3f15c8b",
+      "result_rows": 11066
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_36",
+      "total_bytes": 304390,
+      "base_bytes": 304390,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "405852ceeaf3404835653e710917461b35469d665fb6bc8a77ded709c2d769ad",
+      "result_rows": 10789,
+      "F1_from_author_examine": 0.67
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_26",
+      "total_bytes": 798175,
+      "base_bytes": 798175,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "0b60df31554ef71dc5809ef07103e99469cbbd3baf7d81c73fc7a2f7ea616097",
+      "result_rows": 10790,
+      "F1_from_author_examine": 0.895
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 558599,
+      "base_bytes": 304390,
+      "second_phase_bytes": 254209,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "6cf34a804fc30a874e0d5a2e0c29ad9b20712790687add2d8d73f779f92828ee",
+      "result_rows": 980,
+      "F1_from_author_examine": 0.711
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_26",
+      "total_bytes": 670259,
+      "base_bytes": 670259,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "ba6f973c95b95f3facfa9850415782c5e2bff9c68f75c8695d89e20abb0eafc3",
+      "result_rows": 9962,
+      "F1_from_author_examine": 0.858
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_26",
+      "total_bytes": 407508,
+      "base_bytes": 407508,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "070aba3c064eaaa3977e965494c286b0c03894d7aa664129cc373103f9e02f02",
+      "result_rows": 12932,
+      "F1_from_author_examine": 0.714
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_28",
+      "total_bytes": 653426,
+      "base_bytes": 653426,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "4d5628001e5532953d5ecb6a34c0ddfe74f6c4ab99785745cee4725f0f64d038",
+      "result_rows": 10936,
+      "F1_from_author_examine": 0.88
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_28",
+      "total_bytes": 552655,
+      "base_bytes": 552655,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "86ef132f27ad3b63838f02dd8c5b4c5d4176c2c18b5975a2ab41459b7d4f572e",
+      "result_rows": 10386,
+      "F1_from_author_examine": 0.833
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_28",
+      "total_bytes": 345865,
+      "base_bytes": 345865,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "8f3aceb77614edaf1409e69abb539cb91de2028bf8793767a648e3f8b582bc2c",
+      "result_rows": 13304,
+      "F1_from_author_examine": 0.681
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_30",
+      "total_bytes": 537043,
+      "base_bytes": 537043,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "09f41b53a72dcf92e93fbd208bccf3781132e18316467baa50cb56d20d7cafca",
+      "result_rows": 10815,
+      "F1_from_author_examine": 0.838
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_30",
+      "total_bytes": 457438,
+      "base_bytes": 457438,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "c703e276b15729ede345eaf9de49c242986cf0357df6b1bc7922433180f576bc",
+      "result_rows": 10546,
+      "F1_from_author_examine": 0.795
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_30",
+      "total_bytes": 295893,
+      "base_bytes": 295893,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "3c2221a730b3a0dc552c778bf94353ca1c244481f6d7c67dabbc4575c28a9040",
+      "result_rows": 12319,
+      "F1_from_author_examine": 0.607
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_32",
+      "total_bytes": 444296,
+      "base_bytes": 444296,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "4fe4331ffe88288e490e63fd08bf61f591fab7664cc1d9321e7a79917fa17ef9",
+      "result_rows": 10683,
+      "F1_from_author_examine": 0.811
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_32",
+      "total_bytes": 380760,
+      "base_bytes": 380760,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "e77cc9e54f4563bd16c3a25b07be4f62ceb1ee5d3c678df3ced66c0e6d6b2ecf",
+      "result_rows": 11892,
+      "F1_from_author_examine": 0.744
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_32",
+      "total_bytes": 251542,
+      "base_bytes": 251542,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "7e83c16d8488b239fb24be3f2ab8e48bda07a14eb5dca155ed24392e9493c824",
+      "result_rows": 11654,
+      "F1_from_author_examine": 0.528
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_34",
+      "total_bytes": 369240,
+      "base_bytes": 369240,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "7bd1ad8fbb7971b2772314dc432207680ed1aea492d9374aa9106637b1a5739d",
+      "result_rows": 10129,
+      "F1_from_author_examine": 0.757
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_34",
+      "total_bytes": 315690,
+      "base_bytes": 315690,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "afe24e34ca8829a2cedcd62fc073bad59afcef76d0455b8c27093968f95f490c",
+      "result_rows": 11386,
+      "F1_from_author_examine": 0.671
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_34",
+      "total_bytes": 211954,
+      "base_bytes": 211954,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "6135bd4eb550ed5649c465327798b528747cd24ebc00b960ab5ee59e18bd6ec6",
+      "result_rows": 11149,
+      "F1_from_author_examine": 0.468
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_36",
+      "total_bytes": 260284,
+      "base_bytes": 260284,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "d70f59a8af9c8250f7f9a6a8c4152e768d7b271a146a976f050082b6f1ddad2e",
+      "result_rows": 10854,
+      "F1_from_author_examine": 0.59
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_36",
+      "total_bytes": 176045,
+      "base_bytes": 176045,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "5f66311754c7086fd424bd966c5c8a162cfa364d1aae461f2152fa7861882200",
+      "result_rows": 10177,
+      "F1_from_author_examine": 0.37
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_38",
+      "total_bytes": 248312,
+      "base_bytes": 248312,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "e448a8825149ba12ea1bc73ffbd06da1e4f08661d1489fb4bb36030a1d91929b",
+      "result_rows": 10658,
+      "F1_from_author_examine": 0.586
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_38",
+      "total_bytes": 211323,
+      "base_bytes": 211323,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "e79151f979405b98d9b874e6607fe48d3affc4962671d91c81abfedcaa6b08d3",
+      "result_rows": 10436,
+      "F1_from_author_examine": 0.508
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_38",
+      "total_bytes": 144613,
+      "base_bytes": 144613,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "f234659e021fc4325b6ecf67e0ef58e5dc0d9b75b371e8c98a43620ff3136a1a",
+      "result_rows": 8245,
+      "F1_from_author_examine": 0.308
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_40",
+      "total_bytes": 202928,
+      "base_bytes": 202928,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "9b9b721587fac91792f486d0c577d08686319a5c10e16d0212dedb03eae37112",
+      "result_rows": 9931,
+      "F1_from_author_examine": 0.461
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.7_40",
+      "total_bytes": 172783,
+      "base_bytes": 172783,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "51deae903390da0d89d9bc3f7d3040de505a261a3e926b4b437b483c24ae49fd",
+      "result_rows": 9274,
+      "F1_from_author_examine": 0.386
+    },
+    {
+      "method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.5_40",
+      "total_bytes": 118230,
+      "base_bytes": 118230,
+      "second_phase_bytes": 0,
+      "frame_count": 300,
+      "first_frame": 0,
+      "last_frame": 299,
+      "output_sha256": "b4fa17dac599ac43ed77066c2fb6c510aae85507d3ba2226ed04e40c87cdae6d",
+      "result_rows": 7531,
+      "F1_from_author_examine": 0.186
+    }
+  ],
+  "evaluation": "author examine.py: vehicle, IoU .3, GT conf .3, prediction conf .5, max area .04",
+  "protocol_log_sha256": "24e0d2b724c2390a45bf72d3d1ba65ea810f49d049689e0c09e1a63c92d47833",
+  "evaluation_sha256": "6009febd77a6ca6a9514e156abf82fd7e52b8732b8863265badd9a0b2c90699b",
+  "ended_utc": "2026-11-05T17:01:12.079624+00:00"
+}

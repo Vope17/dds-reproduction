@@ -1,0 +1,219 @@
+{
+  "generated_utc": "2026-11-06T17:58:18.963704+00:00",
+  "expected_clips": 9,
+  "completed_protocols": 9,
+  "completed_24_config_profiles": 9,
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "catalog_sha256": "f86ed3ff213dbf1856f14893d5bab0033661a7760330800c84f4218d2a3fdfcc",
+  "generator_sha256": "016864f59716e550baab2e488199e7c67ef5b1e2ebe1529064255d6d28cc3351",
+  "scope": "Protocol progress only. Fixed QP26/QP36 points are not the approved best-of-24 main baseline. No training or weight updates are scheduled.",
+  "rows": [
+    {
+      "sequence_id": "7HaJArMDKgI",
+      "frames": 600,
+      "dimensions": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 173018443,
+      "MPEG_QP36_bytes": 38083304,
+      "MPEG_QP36_F1_rounded": 0.851,
+      "MPEG_QP26_bytes": 108967609,
+      "MPEG_QP26_F1_rounded": 0.863,
+      "DDS_bytes": 49185562,
+      "DDS_second_phase_bytes": 11102258,
+      "DDS_F1_exact": 0.8752429071123202,
+      "eligible_GT_boxes": 4300,
+      "run_record": "results/tf210_dashcam_7HaJArMDKgI_600/run_record.json",
+      "run_record_sha256": "dabe3ae5713fc94f3fb8ec9dc1485ba1b460f3c7c6bcff7316e31175d92a122a"
+    },
+    {
+      "sequence_id": "kOMWAnxKq58",
+      "frames": 600,
+      "dimensions": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 150675768,
+      "MPEG_QP36_bytes": 33668789,
+      "MPEG_QP36_F1_rounded": 0.86,
+      "MPEG_QP26_bytes": 95702336,
+      "MPEG_QP26_F1_rounded": 0.864,
+      "DDS_bytes": 44987223,
+      "DDS_second_phase_bytes": 11318434,
+      "DDS_F1_exact": 0.8734970712157024,
+      "eligible_GT_boxes": 5457,
+      "run_record": "results/tf210_dashcam_kOMWAnxKq58_600/run_record.json",
+      "run_record_sha256": "4ad245792b632d5b7f531eef980d642ace5223c86204646ce1843e9875ce6ba3"
+    },
+    {
+      "sequence_id": "Cw0d-nqSNE8",
+      "frames": 600,
+      "dimensions": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 147058847,
+      "MPEG_QP36_bytes": 34467617,
+      "MPEG_QP36_F1_rounded": 0.84,
+      "MPEG_QP26_bytes": 95517792,
+      "MPEG_QP26_F1_rounded": 0.848,
+      "DDS_bytes": 45196270,
+      "DDS_second_phase_bytes": 10728653,
+      "DDS_F1_exact": 0.857692743122382,
+      "eligible_GT_boxes": 4996,
+      "run_record": "results/tf210_dashcam_Cw0d-nqSNE8_600/run_record.json",
+      "run_record_sha256": "bcdfb7da189da913e61fc05ab786a57bb6b487244de09d848300ee1f33a9f2a0"
+    },
+    {
+      "sequence_id": "fkps18H3SXY",
+      "frames": 600,
+      "dimensions": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 117292966,
+      "MPEG_QP36_bytes": 23840299,
+      "MPEG_QP36_F1_rounded": 0.848,
+      "MPEG_QP26_bytes": 75257219,
+      "MPEG_QP26_F1_rounded": 0.863,
+      "DDS_bytes": 27371215,
+      "DDS_second_phase_bytes": 3530916,
+      "DDS_F1_exact": 0.8665732126927488,
+      "eligible_GT_boxes": 4424,
+      "run_record": "results/tf210_dashcam_fkps18H3SXY_600/run_record.json",
+      "run_record_sha256": "ca00aad545da6904751cdc82019a814c1a9c3d01291ca1d5cd1f0751ae9f1a99"
+    },
+    {
+      "sequence_id": "7o5PYCeEo2I",
+      "frames": 600,
+      "dimensions": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 44942255,
+      "MPEG_QP36_bytes": 9846555,
+      "MPEG_QP36_F1_rounded": 0.767,
+      "MPEG_QP26_bytes": 28477550,
+      "MPEG_QP26_F1_rounded": 0.789,
+      "DDS_bytes": 13952738,
+      "DDS_second_phase_bytes": 4106183,
+      "DDS_F1_exact": 0.7911731299691709,
+      "eligible_GT_boxes": 3630,
+      "run_record": "results/tf210_dashcam_7o5PYCeEo2I_600/run_record.json",
+      "run_record_sha256": "f2d156aea7f0fd2c81bc492ae9e2f503422a3e99a417fc595f07129c11f05f5d"
+    },
+    {
+      "sequence_id": "6tyFAtgy4JA",
+      "frames": 600,
+      "dimensions": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 162701913,
+      "MPEG_QP36_bytes": 37325134,
+      "MPEG_QP36_F1_rounded": 0.859,
+      "MPEG_QP26_bytes": 104440783,
+      "MPEG_QP26_F1_rounded": 0.879,
+      "DDS_bytes": 48236796,
+      "DDS_second_phase_bytes": 10911662,
+      "DDS_F1_exact": 0.881488736532811,
+      "eligible_GT_boxes": 2822,
+      "run_record": "results/tf210_dashcam_6tyFAtgy4JA_600/run_record.json",
+      "run_record_sha256": "a3379290a409679c7908903782658baad0e71c56c83c193db1df6a4d92c3b2c8"
+    },
+    {
+      "sequence_id": "LF22Ybb_pyQ",
+      "frames": 600,
+      "dimensions": [
+        [
+          1280,
+          720
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 29343984,
+      "MPEG_QP36_bytes": 6903202,
+      "MPEG_QP36_F1_rounded": 0.789,
+      "MPEG_QP26_bytes": 18992507,
+      "MPEG_QP26_F1_rounded": 0.864,
+      "DDS_bytes": 8406362,
+      "DDS_second_phase_bytes": 1503160,
+      "DDS_F1_exact": 0.8274173806609547,
+      "eligible_GT_boxes": 2756,
+      "run_record": "results/tf210_dashcam_LF22Ybb_pyQ_600/run_record.json",
+      "run_record_sha256": "fa3c19fb2d3b0c9a62cef9241c4a6f2dc9238aba3e2ae33c097de02a9442d27f"
+    },
+    {
+      "sequence_id": "y1OCipyZefA",
+      "frames": 600,
+      "dimensions": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 188841094,
+      "MPEG_QP36_bytes": 42556771,
+      "MPEG_QP36_F1_rounded": 0.865,
+      "MPEG_QP26_bytes": 121401171,
+      "MPEG_QP26_F1_rounded": 0.877,
+      "DDS_bytes": 53260555,
+      "DDS_second_phase_bytes": 10703784,
+      "DDS_F1_exact": 0.8886373924852875,
+      "eligible_GT_boxes": 2450,
+      "run_record": "results/tf210_dashcam_y1OCipyZefA_600/run_record.json",
+      "run_record_sha256": "26885b6ed543f9dc2e50b14cbc6b658cd460a0e3af47cb1efa7bde9edc56985b"
+    },
+    {
+      "sequence_id": "2LXwr2bRNic",
+      "frames": 600,
+      "dimensions": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "protocol_status": "validated",
+      "profile_status": "validated",
+      "GT_bytes": 58258173,
+      "MPEG_QP36_bytes": 12797132,
+      "MPEG_QP36_F1_rounded": 0.858,
+      "MPEG_QP26_bytes": 37212144,
+      "MPEG_QP26_F1_rounded": 0.876,
+      "DDS_bytes": 16781997,
+      "DDS_second_phase_bytes": 3984865,
+      "DDS_F1_exact": 0.8785131459655485,
+      "eligible_GT_boxes": 3657,
+      "run_record": "results/tf210_dashcam_2LXwr2bRNic_600/run_record.json",
+      "run_record_sha256": "45288b3380b20cbf41de44cd29847e290f678468912d9aca751039452dba9240"
+    }
+  ]
+}

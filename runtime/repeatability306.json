@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "first_record_sha256": "eb76b9a80cbb9fc35c2f981d8d662bfabc3a721925ecd13de8c48f7ed58cb91a",
+  "second_record_sha256": "bc0a4df43d19752082cc6605889a3b8896df8a31b7e7abea9f7bc05156f973c0",
+  "methods": [
+    {
+      "method": "trafficcam_1_first306_gt",
+      "bytes_equal": true,
+      "rounded_F1_equal": true,
+      "output_sha256_equal": true
+    },
+    {
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "bytes_equal": true,
+      "rounded_F1_equal": true,
+      "output_sha256_equal": true
+    },
+    {
+      "method": "trafficcam_1_first306_mpeg_0.8_26",
+      "bytes_equal": true,
+      "rounded_F1_equal": true,
+      "output_sha256_equal": true
+    },
+    {
+      "method": "trafficcam_1_first306_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "bytes_equal": true,
+      "rounded_F1_equal": true,
+      "output_sha256_equal": true
+    }
+  ],
+  "cache_reused_in_second_run": false,
+  "scope": "Two independent runs of one fixed video, model and environment; not cross-video 1-sigma"
+}

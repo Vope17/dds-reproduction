@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/author_dashcam_7HaJArMDKgI_1fps_first600_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,173018443,0,173018443,600,mpeg
+results/author_dashcam_7HaJArMDKgI_1fps_first600_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,3883,63,1067,0.873,38083304,0,38083304,600,mpeg
+results/author_dashcam_7HaJArMDKgI_1fps_first600_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,3937,26,1016,0.883,108967609,0,108967609,600,mpeg
+results/author_dashcam_7HaJArMDKgI_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,4027,72,892,0.893,38083304,11102258,49185562,600,emulation

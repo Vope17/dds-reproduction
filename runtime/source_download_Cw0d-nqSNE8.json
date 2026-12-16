@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-11-05T16:00:31.949987+00:00",
+  "status": "download_validated",
+  "source_url": "https://www.youtube.com/watch?v=Cw0d-nqSNE8",
+  "source_readme_sha256": "db2c28826cac3c39a8327531e872c01c9194ad1944f02510a41bd443d56692e0",
+  "scope": "Original author-listed video, up to first 600 seconds, best available video; no frame sampling or dataset-alias assignment yet",
+  "command": [
+    "timeout",
+    "1800s",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-data/bin/python",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/yt-dlp",
+    "--ignore-config",
+    "--no-cache-dir",
+    "--no-playlist",
+    "--socket-timeout",
+    "20",
+    "--retries",
+    "2",
+    "--extractor-retries",
+    "1",
+    "--js-runtimes",
+    "node",
+    "--abort-on-unavailable-fragments",
+    "--write-info-json",
+    "--match-filters",
+    "!is_live",
+    "--download-sections",
+    "*0-600",
+    "-f",
+    "bestvideo/best",
+    "-o",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/Cw0d-nqSNE8/%(id)s.%(ext)s",
+    "--print",
+    "after_move:filepath",
+    "https://www.youtube.com/watch?v=Cw0d-nqSNE8"
+  ],
+  "python": "3.14.9 (main, Nov  2 2026, 12:21:11) [GCC 16.2.1 20260810]",
+  "yt_dlp_version": "2026.10.26",
+  "yt_dlp_sha256": "e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3",
+  "returncode": 0,
+  "output": "downloads/author_videos/Cw0d-nqSNE8/Cw0d-nqSNE8.mp4",
+  "bytes": 961106033,
+  "sha256": "02e09c671be19feec6b1f0e7a8cec724140c0884ffe2167aa082f3a392dc7024",
+  "ffprobe_command": [
+    "ffprobe",
+    "-v",
+    "error",
+    "-select_streams",
+    "v:0",
+    "-show_entries",
+    "stream=codec_name,width,height,r_frame_rate:format=duration,size",
+    "-of",
+    "json",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/Cw0d-nqSNE8/Cw0d-nqSNE8.mp4"
+  ],
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "av1",
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "30/1"
+      }
+    ],
+    "format": {
+      "duration": "600.000000",
+      "size": "961106033"
+    }
+  },
+  "expected_clip_duration": 600,
+  "source_metadata_sha256": "dacf54e13b96048c99ff7f5d0bfed01b28e6383cfdba8a15213e07e14add6b63",
+  "source_metadata": {
+    "id": "Cw0d-nqSNE8",
+    "title": "Driving Downtown - Los Angeles 4K - USA",
+    "duration": 5065,
+    "upload_date": "20180623",
+    "is_live": false,
+    "was_live": false,
+    "live_status": "not_live"
+  },
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ended_utc": "2026-11-05T16:05:45.898068+00:00"
+}

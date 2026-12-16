@@ -1,0 +1,826 @@
+{
+  "scope": "Single author replacement_traffic_cdnet_highway sample, 71 frames; static quality profile, not full AWStream",
+  "run_record_sha256": "17362f50c0c319dc6d14f9580bb4c5e4ae4e8e58a647be6a7258467ed18454e9",
+  "author_eval_sha256": "54616f16fd2c5fc42f56eec908e3f55aa3fbac987e305d3c64a757f7d1f6dfd6",
+  "evaluator": "Four task-specific author functions loaded from trial workspace/examine.py; label/zero-division patches are documented in task_adapter.json",
+  "shared_evaluation": {
+    "class": "vehicle",
+    "iou": 0.3,
+    "gt_confidence": 0.3,
+    "max_area": 0.04
+  },
+  "reference_diagnostics": {
+    "eligible_GT_boxes": 200,
+    "frames_with_eligible_GT": 68,
+    "GT_boxes_before_area_filter": 242,
+    "area_filter_removed_fraction": 0.17355371900826444,
+    "definition": "Per-frame GT detections of the task class at confidence >=.3; eligible counts apply the unchanged max-area .04. No clip exclusion or metric change."
+  },
+  "undefined_metric_policy": "F1 is null for zero denominator; rows remain in CSV. No undefined point is ranked or plotted as perfect accuracy.",
+  "main_prediction_confidence": 0.5,
+  "sensitivity_prediction_confidence": 0.3,
+  "normalization_bytes": 400015,
+  "measurements": [
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_36",
+      "total_bytes": 65144,
+      "base_bytes": 65144,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "041132dab1d6e158fd0de98a4fbaf6dddf346b124c2623f5a9491f4af9d8b1f8",
+      "result_rows": 1987,
+      "F1_from_author_examine": 0.775,
+      "normalized_bytes": 0.1628538929790133,
+      "evaluation_pred_0.5": {
+        "tp": 126,
+        "fp": 1,
+        "fn": 72,
+        "F1_exact": 0.7753846153846153,
+        "F1_author_rounded": 0.775
+      },
+      "evaluation_pred_0.3": {
+        "tp": 150,
+        "fp": 3,
+        "fn": 48,
+        "F1_exact": 0.8547008547008547,
+        "F1_author_rounded": 0.855
+      },
+      "resolution": 0.8,
+      "qp": 36
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_26",
+      "total_bytes": 208977,
+      "base_bytes": 208977,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "8ddc3f99f1315f899aa115b0514a044fcb2b35066640ff922015df8b49e30479",
+      "result_rows": 1567,
+      "F1_from_author_examine": 0.886,
+      "normalized_bytes": 0.5224229091409072,
+      "evaluation_pred_0.5": {
+        "tp": 164,
+        "fp": 6,
+        "fn": 36,
+        "F1_exact": 0.8864864864864865,
+        "F1_author_rounded": 0.886
+      },
+      "evaluation_pred_0.3": {
+        "tp": 191,
+        "fp": 7,
+        "fn": 10,
+        "F1_exact": 0.9573934837092731,
+        "F1_author_rounded": 0.957
+      },
+      "resolution": 0.8,
+      "qp": 26
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 105349,
+      "base_bytes": 65144,
+      "second_phase_bytes": 40205,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "2b7d07b7519c03792b6ad892fe16ab54791d3bcae0f8ab0f5cc84a9e0f25ba95",
+      "result_rows": 195,
+      "F1_from_author_examine": 0.808,
+      "normalized_bytes": 0.2633626239016037,
+      "evaluation_pred_0.5": {
+        "tp": 135,
+        "fp": 1,
+        "fn": 63,
+        "F1_exact": 0.8083832335329342,
+        "F1_author_rounded": 0.808
+      },
+      "evaluation_pred_0.3": {
+        "tp": 146,
+        "fp": 3,
+        "fn": 52,
+        "F1_exact": 0.8414985590778098,
+        "F1_author_rounded": 0.841
+      }
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_26",
+      "total_bytes": 177847,
+      "base_bytes": 177847,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "d6196f9f3e88903bc779433ad8685d3ea0eb3d94d957231ef4fe4ddd693a7753",
+      "result_rows": 1552,
+      "F1_from_author_examine": 0.91,
+      "normalized_bytes": 0.4446008274689699,
+      "evaluation_pred_0.5": {
+        "tp": 166,
+        "fp": 0,
+        "fn": 33,
+        "F1_exact": 0.9095890410958904,
+        "F1_author_rounded": 0.91
+      },
+      "evaluation_pred_0.3": {
+        "tp": 182,
+        "fp": 1,
+        "fn": 17,
+        "F1_exact": 0.9528795811518325,
+        "F1_author_rounded": 0.953
+      },
+      "resolution": 0.7,
+      "qp": 26
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_26",
+      "total_bytes": 108642,
+      "base_bytes": 108642,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "e45fec1149b0fb0f88cc2a913bf28706ed25de0cdc41f4c5d95a6b955f11e541",
+      "result_rows": 1442,
+      "F1_from_author_examine": 0.79,
+      "normalized_bytes": 0.2715948151944302,
+      "evaluation_pred_0.5": {
+        "tp": 132,
+        "fp": 2,
+        "fn": 68,
+        "F1_exact": 0.7904191616766467,
+        "F1_author_rounded": 0.79
+      },
+      "evaluation_pred_0.3": {
+        "tp": 152,
+        "fp": 3,
+        "fn": 48,
+        "F1_exact": 0.856338028169014,
+        "F1_author_rounded": 0.856
+      },
+      "resolution": 0.5,
+      "qp": 26
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_28",
+      "total_bytes": 163207,
+      "base_bytes": 163207,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "c61e46c72c5f7ac0495f3a808d1d8a074cfa7e10e0a167e1fa84650b7d12b375",
+      "result_rows": 1492,
+      "F1_from_author_examine": 0.886,
+      "normalized_bytes": 0.4080021999175031,
+      "evaluation_pred_0.5": {
+        "tp": 159,
+        "fp": 1,
+        "fn": 40,
+        "F1_exact": 0.8857938718662952,
+        "F1_author_rounded": 0.886
+      },
+      "evaluation_pred_0.3": {
+        "tp": 185,
+        "fp": 1,
+        "fn": 14,
+        "F1_exact": 0.961038961038961,
+        "F1_author_rounded": 0.961
+      },
+      "resolution": 0.8,
+      "qp": 28
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_28",
+      "total_bytes": 140219,
+      "base_bytes": 140219,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "255041f571f41e971dcdde146f6f5bd71f60b4caa4271b731c9e99afdb61c5d7",
+      "result_rows": 1530,
+      "F1_from_author_examine": 0.892,
+      "normalized_bytes": 0.35053435496168894,
+      "evaluation_pred_0.5": {
+        "tp": 161,
+        "fp": 1,
+        "fn": 38,
+        "F1_exact": 0.8919667590027701,
+        "F1_author_rounded": 0.892
+      },
+      "evaluation_pred_0.3": {
+        "tp": 172,
+        "fp": 1,
+        "fn": 27,
+        "F1_exact": 0.9247311827956989,
+        "F1_author_rounded": 0.925
+      },
+      "resolution": 0.7,
+      "qp": 28
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_28",
+      "total_bytes": 88682,
+      "base_bytes": 88682,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "bab3708dc259f3d25782e0ce8e583a09d3063bfe61d730637a019a0bee2364c1",
+      "result_rows": 1421,
+      "F1_from_author_examine": 0.769,
+      "normalized_bytes": 0.22169668637426096,
+      "evaluation_pred_0.5": {
+        "tp": 125,
+        "fp": 1,
+        "fn": 74,
+        "F1_exact": 0.7692307692307693,
+        "F1_author_rounded": 0.769
+      },
+      "evaluation_pred_0.3": {
+        "tp": 149,
+        "fp": 1,
+        "fn": 50,
+        "F1_exact": 0.8538681948424068,
+        "F1_author_rounded": 0.854
+      },
+      "resolution": 0.5,
+      "qp": 28
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_30",
+      "total_bytes": 128519,
+      "base_bytes": 128519,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "5f3dc2e42ebf8f23dd8dc51e204356f36d132d2a4aef8e7bac14cbcca463c22b",
+      "result_rows": 1600,
+      "F1_from_author_examine": 0.88,
+      "normalized_bytes": 0.3212854517955577,
+      "evaluation_pred_0.5": {
+        "tp": 161,
+        "fp": 5,
+        "fn": 39,
+        "F1_exact": 0.8797814207650273,
+        "F1_author_rounded": 0.88
+      },
+      "evaluation_pred_0.3": {
+        "tp": 183,
+        "fp": 6,
+        "fn": 17,
+        "F1_exact": 0.9408740359897172,
+        "F1_author_rounded": 0.941
+      },
+      "resolution": 0.8,
+      "qp": 30
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_30",
+      "total_bytes": 111670,
+      "base_bytes": 111670,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "bd40251dc4e02b4b3359dcfdfecf1b809e6c6c182d2d32bc90349c62eb0e8ce0",
+      "result_rows": 1536,
+      "F1_from_author_examine": 0.847,
+      "normalized_bytes": 0.2791645313300751,
+      "evaluation_pred_0.5": {
+        "tp": 147,
+        "fp": 0,
+        "fn": 53,
+        "F1_exact": 0.8472622478386167,
+        "F1_author_rounded": 0.847
+      },
+      "evaluation_pred_0.3": {
+        "tp": 170,
+        "fp": 0,
+        "fn": 30,
+        "F1_exact": 0.918918918918919,
+        "F1_author_rounded": 0.919
+      },
+      "resolution": 0.7,
+      "qp": 30
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_30",
+      "total_bytes": 72624,
+      "base_bytes": 72624,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "d69b2018bf4dc44536e83c5a5d4e48738e39d2b4ed6193ac557de9377f5fb206",
+      "result_rows": 1508,
+      "F1_from_author_examine": 0.74,
+      "normalized_bytes": 0.18155319175530918,
+      "evaluation_pred_0.5": {
+        "tp": 118,
+        "fp": 1,
+        "fn": 82,
+        "F1_exact": 0.7398119122257053,
+        "F1_author_rounded": 0.74
+      },
+      "evaluation_pred_0.3": {
+        "tp": 135,
+        "fp": 2,
+        "fn": 65,
+        "F1_exact": 0.8011869436201781,
+        "F1_author_rounded": 0.801
+      },
+      "resolution": 0.5,
+      "qp": 30
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_32",
+      "total_bytes": 101304,
+      "base_bytes": 101304,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "e318bd0ad25be0e7c25662614d34985d8b961d4c7a6a7ecd15eaea278a7f5ed9",
+      "result_rows": 1571,
+      "F1_from_author_examine": 0.877,
+      "normalized_bytes": 0.2532505031061335,
+      "evaluation_pred_0.5": {
+        "tp": 160,
+        "fp": 5,
+        "fn": 40,
+        "F1_exact": 0.8767123287671232,
+        "F1_author_rounded": 0.877
+      },
+      "evaluation_pred_0.3": {
+        "tp": 176,
+        "fp": 7,
+        "fn": 24,
+        "F1_exact": 0.9190600522193212,
+        "F1_author_rounded": 0.919
+      },
+      "resolution": 0.8,
+      "qp": 32
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_32",
+      "total_bytes": 88510,
+      "base_bytes": 88510,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "574713e508c07c2e536b8241201bd98dd980b356b98d2b351b6cde72dbe311d8",
+      "result_rows": 1583,
+      "F1_from_author_examine": 0.831,
+      "normalized_bytes": 0.2212667024986563,
+      "evaluation_pred_0.5": {
+        "tp": 143,
+        "fp": 2,
+        "fn": 56,
+        "F1_exact": 0.8313953488372093,
+        "F1_author_rounded": 0.831
+      },
+      "evaluation_pred_0.3": {
+        "tp": 162,
+        "fp": 3,
+        "fn": 37,
+        "F1_exact": 0.8901098901098901,
+        "F1_author_rounded": 0.89
+      },
+      "resolution": 0.7,
+      "qp": 32
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_32",
+      "total_bytes": 59125,
+      "base_bytes": 59125,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "9f7111e6287e26b56a1c1007b5d36025be416661cd5fafa148b3ce54d3225f39",
+      "result_rows": 1369,
+      "F1_from_author_examine": 0.71,
+      "normalized_bytes": 0.14780695723910353,
+      "evaluation_pred_0.5": {
+        "tp": 110,
+        "fp": 1,
+        "fn": 89,
+        "F1_exact": 0.7096774193548387,
+        "F1_author_rounded": 0.71
+      },
+      "evaluation_pred_0.3": {
+        "tp": 126,
+        "fp": 2,
+        "fn": 73,
+        "F1_exact": 0.7706422018348624,
+        "F1_author_rounded": 0.771
+      },
+      "resolution": 0.5,
+      "qp": 32
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_34",
+      "total_bytes": 81129,
+      "base_bytes": 81129,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "bb4ac6c075e6d19eca34288158b93c7606d8ccefa5579ac113431e863f2c616f",
+      "result_rows": 1718,
+      "F1_from_author_examine": 0.851,
+      "normalized_bytes": 0.20281489444145845,
+      "evaluation_pred_0.5": {
+        "tp": 149,
+        "fp": 1,
+        "fn": 51,
+        "F1_exact": 0.8514285714285714,
+        "F1_author_rounded": 0.851
+      },
+      "evaluation_pred_0.3": {
+        "tp": 168,
+        "fp": 3,
+        "fn": 31,
+        "F1_exact": 0.9081081081081082,
+        "F1_author_rounded": 0.908
+      },
+      "resolution": 0.8,
+      "qp": 34
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+      "total_bytes": 70973,
+      "base_bytes": 70973,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "5a67f0d5d8becd6ec6da024bf8738b4e259cdb5f52b4184917f8725ba8f206ac",
+      "result_rows": 1723,
+      "F1_from_author_examine": 0.78,
+      "normalized_bytes": 0.1774258465307551,
+      "evaluation_pred_0.5": {
+        "tp": 128,
+        "fp": 1,
+        "fn": 71,
+        "F1_exact": 0.7804878048780488,
+        "F1_author_rounded": 0.78
+      },
+      "evaluation_pred_0.3": {
+        "tp": 150,
+        "fp": 3,
+        "fn": 49,
+        "F1_exact": 0.8522727272727273,
+        "F1_author_rounded": 0.852
+      },
+      "resolution": 0.7,
+      "qp": 34
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_34",
+      "total_bytes": 48799,
+      "base_bytes": 48799,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "b1d517b9cfb52ef5148e2ffc656e6c2aed2fadc90971600a4b8ac64fd74dbeeb",
+      "result_rows": 1643,
+      "F1_from_author_examine": 0.635,
+      "normalized_bytes": 0.12199292526530255,
+      "evaluation_pred_0.5": {
+        "tp": 93,
+        "fp": 0,
+        "fn": 107,
+        "F1_exact": 0.6348122866894198,
+        "F1_author_rounded": 0.635
+      },
+      "evaluation_pred_0.3": {
+        "tp": 115,
+        "fp": 2,
+        "fn": 84,
+        "F1_exact": 0.7278481012658228,
+        "F1_author_rounded": 0.728
+      },
+      "resolution": 0.5,
+      "qp": 34
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_36",
+      "total_bytes": 57443,
+      "base_bytes": 57443,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "6ff314015638a0f90dcad6ae982ea78949dbe2af30ba6630ef6eb3098736434f",
+      "result_rows": 1836,
+      "F1_from_author_examine": 0.726,
+      "normalized_bytes": 0.14360211492069047,
+      "evaluation_pred_0.5": {
+        "tp": 115,
+        "fp": 2,
+        "fn": 85,
+        "F1_exact": 0.7255520504731862,
+        "F1_author_rounded": 0.726
+      },
+      "evaluation_pred_0.3": {
+        "tp": 138,
+        "fp": 5,
+        "fn": 62,
+        "F1_exact": 0.8046647230320699,
+        "F1_author_rounded": 0.805
+      },
+      "resolution": 0.7,
+      "qp": 36
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_36",
+      "total_bytes": 40073,
+      "base_bytes": 40073,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "b623719194a0580746a5927b57afd55d154becc2ef1f20ea7dac0a8bfadadb46",
+      "result_rows": 1972,
+      "F1_from_author_examine": 0.589,
+      "normalized_bytes": 0.10017874329712635,
+      "evaluation_pred_0.5": {
+        "tp": 84,
+        "fp": 1,
+        "fn": 116,
+        "F1_exact": 0.5894736842105263,
+        "F1_author_rounded": 0.589
+      },
+      "evaluation_pred_0.3": {
+        "tp": 102,
+        "fp": 2,
+        "fn": 98,
+        "F1_exact": 0.6710526315789473,
+        "F1_author_rounded": 0.671
+      },
+      "resolution": 0.5,
+      "qp": 36
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_38",
+      "total_bytes": 52152,
+      "base_bytes": 52152,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "55723d9d1a025008f7b91360b78abbfc7346bdbd10c36abc4d6891ab68ab9cb2",
+      "result_rows": 2192,
+      "F1_from_author_examine": 0.697,
+      "normalized_bytes": 0.13037511093334,
+      "evaluation_pred_0.5": {
+        "tp": 108,
+        "fp": 2,
+        "fn": 92,
+        "F1_exact": 0.6967741935483871,
+        "F1_author_rounded": 0.697
+      },
+      "evaluation_pred_0.3": {
+        "tp": 132,
+        "fp": 2,
+        "fn": 68,
+        "F1_exact": 0.7904191616766467,
+        "F1_author_rounded": 0.79
+      },
+      "resolution": 0.8,
+      "qp": 38
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_38",
+      "total_bytes": 45944,
+      "base_bytes": 45944,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "1c785215ec22563145593c5e81bf30509bbfc4d7221069e2346fcc5213aa4526",
+      "result_rows": 1658,
+      "F1_from_author_examine": 0.724,
+      "normalized_bytes": 0.11485569291151582,
+      "evaluation_pred_0.5": {
+        "tp": 113,
+        "fp": 0,
+        "fn": 86,
+        "F1_exact": 0.7243589743589743,
+        "F1_author_rounded": 0.724
+      },
+      "evaluation_pred_0.3": {
+        "tp": 139,
+        "fp": 1,
+        "fn": 60,
+        "F1_exact": 0.8200589970501475,
+        "F1_author_rounded": 0.82
+      },
+      "resolution": 0.7,
+      "qp": 38
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_38",
+      "total_bytes": 32926,
+      "base_bytes": 32926,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "0f654269911e82ac7ea0c4c8c4ffd75f8dc869b6cbab6ec42cabe9ce1070a90e",
+      "result_rows": 1495,
+      "F1_from_author_examine": 0.504,
+      "normalized_bytes": 0.08231191330325113,
+      "evaluation_pred_0.5": {
+        "tp": 68,
+        "fp": 2,
+        "fn": 132,
+        "F1_exact": 0.5037037037037037,
+        "F1_author_rounded": 0.504
+      },
+      "evaluation_pred_0.3": {
+        "tp": 80,
+        "fp": 3,
+        "fn": 120,
+        "F1_exact": 0.5653710247349824,
+        "F1_author_rounded": 0.565
+      },
+      "resolution": 0.5,
+      "qp": 38
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_40",
+      "total_bytes": 42742,
+      "base_bytes": 42742,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "8cd8042402f51f4d2bd457b60c09dd438c936bc7d54a505b663a760b3fee2015",
+      "result_rows": 1750,
+      "F1_from_author_examine": 0.656,
+      "normalized_bytes": 0.10685099308775921,
+      "evaluation_pred_0.5": {
+        "tp": 98,
+        "fp": 1,
+        "fn": 102,
+        "F1_exact": 0.6555183946488294,
+        "F1_author_rounded": 0.656
+      },
+      "evaluation_pred_0.3": {
+        "tp": 124,
+        "fp": 1,
+        "fn": 76,
+        "F1_exact": 0.7630769230769231,
+        "F1_author_rounded": 0.763
+      },
+      "resolution": 0.8,
+      "qp": 40
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_40",
+      "total_bytes": 37818,
+      "base_bytes": 37818,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "f2bd1f795d506f1bbf2e3bedadddf321429e70d66f35b853baf7d10e981c2ef6",
+      "result_rows": 1488,
+      "F1_from_author_examine": 0.651,
+      "normalized_bytes": 0.09454145469544892,
+      "evaluation_pred_0.5": {
+        "tp": 97,
+        "fp": 1,
+        "fn": 103,
+        "F1_exact": 0.6510067114093959,
+        "F1_author_rounded": 0.651
+      },
+      "evaluation_pred_0.3": {
+        "tp": 118,
+        "fp": 2,
+        "fn": 82,
+        "F1_exact": 0.7375,
+        "F1_author_rounded": 0.738
+      },
+      "resolution": 0.7,
+      "qp": 40
+    },
+    {
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.5_40",
+      "total_bytes": 27479,
+      "base_bytes": 27479,
+      "second_phase_bytes": 0,
+      "frame_count": 71,
+      "first_frame": 0,
+      "last_frame": 70,
+      "output_sha256": "bd49eb2ac99668b6792c651115d3be82b7c068536e4bec3dcefed61e30597896",
+      "result_rows": 1084,
+      "F1_from_author_examine": 0.361,
+      "normalized_bytes": 0.06869492394035223,
+      "evaluation_pred_0.5": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 156,
+        "F1_exact": 0.36065573770491804,
+        "F1_author_rounded": 0.361
+      },
+      "evaluation_pred_0.3": {
+        "tp": 59,
+        "fp": 1,
+        "fn": 141,
+        "F1_exact": 0.45384615384615384,
+        "F1_author_rounded": 0.454
+      },
+      "resolution": 0.5,
+      "qp": 40
+    }
+  ],
+  "pareto_rule": "Exclude if another measured configuration has strictly lower bytes and strictly higher F1; matches official AWStream profiling source",
+  "pareto_methods": [
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.5_40",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.5_38",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.7_40",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.8_40",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.7_38",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.7_36",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.8_36",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.8_34",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.8_32",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.8_30",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.7_28",
+    "replacement_traffic_cdnet_highway_first71_mpeg_0.7_26"
+  ],
+  "minimum_static_bytes_with_F1_at_least_DDS": {
+    "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_34",
+    "total_bytes": 81129,
+    "base_bytes": 81129,
+    "second_phase_bytes": 0,
+    "frame_count": 71,
+    "first_frame": 0,
+    "last_frame": 70,
+    "output_sha256": "bb4ac6c075e6d19eca34288158b93c7606d8ccefa5579ac113431e863f2c616f",
+    "result_rows": 1718,
+    "F1_from_author_examine": 0.851,
+    "normalized_bytes": 0.20281489444145845,
+    "evaluation_pred_0.5": {
+      "tp": 149,
+      "fp": 1,
+      "fn": 51,
+      "F1_exact": 0.8514285714285714,
+      "F1_author_rounded": 0.851
+    },
+    "evaluation_pred_0.3": {
+      "tp": 168,
+      "fp": 3,
+      "fn": 31,
+      "F1_exact": 0.9081081081081082,
+      "F1_author_rounded": 0.908
+    },
+    "resolution": 0.8,
+    "qp": 34
+  },
+  "best_static_quality_with_bytes_at_most_DDS": {
+    "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_32",
+    "total_bytes": 101304,
+    "base_bytes": 101304,
+    "second_phase_bytes": 0,
+    "frame_count": 71,
+    "first_frame": 0,
+    "last_frame": 70,
+    "output_sha256": "e318bd0ad25be0e7c25662614d34985d8b961d4c7a6a7ecd15eaea278a7f5ed9",
+    "result_rows": 1571,
+    "F1_from_author_examine": 0.877,
+    "normalized_bytes": 0.2532505031061335,
+    "evaluation_pred_0.5": {
+      "tp": 160,
+      "fp": 5,
+      "fn": 40,
+      "F1_exact": 0.8767123287671232,
+      "F1_author_rounded": 0.877
+    },
+    "evaluation_pred_0.3": {
+      "tp": 176,
+      "fp": 7,
+      "fn": 24,
+      "F1_exact": 0.9190600522193212,
+      "F1_author_rounded": 0.919
+    },
+    "resolution": 0.8,
+    "qp": 32
+  },
+  "awstream_source_commit": "c6be66fa176572e19c4be2b252a9bd5d1a3326c6",
+  "matplotlib": "3.10.7",
+  "generator_sha256": "ae7385ce19d6003f59b2e2a3423a129b74a25629942b7d17bbdc6d7f6774c394",
+  "report_requirements_lock_sha256": "2f71bc9dd88a43feb9fd3bdbac01da20d3882f315bac2cbeb0cdb739d0b08ee8"
+}

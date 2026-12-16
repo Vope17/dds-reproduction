@@ -1,0 +1,526 @@
+{
+  "started_utc": "2026-11-06T12:37:51.322889+00:00",
+  "status": "validated",
+  "trial": "tf210_profile_dashcam_7o5PYCeEo2I_600",
+  "frames": 600,
+  "source_video": "author_dashcam_7o5PYCeEo2I_1fps",
+  "argv": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+    "--trial",
+    "tf210_profile_dashcam_7o5PYCeEo2I_600",
+    "--frames",
+    "600",
+    "--source-video",
+    "author_dashcam_7o5PYCeEo2I_1fps",
+    "--data-root",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+    "--target-label",
+    "vehicle",
+    "--timeout-seconds",
+    "14400",
+    "--guard-empty-metrics",
+    "--profile-from",
+    "tf210_dashcam_7o5PYCeEo2I_600"
+  ],
+  "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "target_label": "vehicle",
+  "guard_empty_metrics": true,
+  "target_coco_ids": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "python_executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-glibc2.44",
+  "tensorflow": "2.10.1",
+  "runtime_library_manifest": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "packages": [
+      {
+        "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "verified_published_digest": {
+          "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+        },
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+        "bytes": 661187277
+      },
+      {
+        "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "verified_published_digest": {
+          "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+        },
+        "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+        "bytes": 665609758
+      }
+    ]
+  },
+  "precision_environment": {
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "requirements_lock_sha256": "92c26c32b2b1a74bb04e3928316a66e26a185ae5dee86d001993327ace52892e",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "upstream_tracked_diff": "",
+  "steps": [
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/prepare_cpu_trial.py",
+        "--trial",
+        "tf210_profile_dashcam_7o5PYCeEo2I_600",
+        "--frames",
+        "600",
+        "--source-video",
+        "author_dashcam_7o5PYCeEo2I_1fps",
+        "--target-label",
+        "vehicle",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+        "--guard-empty-metrics"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime",
+      "log": "prepare.log",
+      "started_utc": "2026-11-06T12:37:51.455114+00:00",
+      "ended_utc": "2026-11-06T12:37:52.407728+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "timeout",
+        "14400s",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "entrance.py"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_profile_dashcam_7o5PYCeEo2I_600/workspace",
+      "log": "protocol.log",
+      "started_utc": "2026-11-06T12:37:52.464164+00:00",
+      "ended_utc": "2026-11-06T13:09:50.512306+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "examine.py",
+        "author_dashcam_7o5PYCeEo2I_1fps_first600",
+        "results",
+        "stats"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_profile_dashcam_7o5PYCeEo2I_600/workspace",
+      "log": "evaluation.txt",
+      "started_utc": "2026-11-06T13:09:50.512605+00:00",
+      "ended_utc": "2026-11-06T13:09:52.666396+00:00",
+      "returncode": 0
+    }
+  ],
+  "scope": "Derived source dataset; original/replacement provenance is recorded in trial_manifest.json; not canonical author PNGs or the full Figure 9",
+  "recorder_sha256": "6edf208db252521ff6f4797489b4589dbbffd501de0532eca90c76f0582b53ab",
+  "preparation_script_sha256": "aaa2783ac186046302f16a0efe282039950b644535190621760a3997eedd90ac",
+  "identifier_validator_sha256": "e702be00bfd8b44fec27f974e752929e80f42ff10696a699a3beb3ca970f97af",
+  "derived_data_root": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+  "source_provenance_sha256": "3150555e6d35f6303203148eab2dc3f1e15f4e50648ba80f72992492d6d6b6fe",
+  "task_adapter_sha256": "174522ca4e73f136e5c72a1ecc27d58b0966cf4bcd17451737474cdc7a4808eb",
+  "reused_from": {
+    "trial": "tf210_dashcam_7o5PYCeEo2I_600",
+    "run_record_sha256": "f2d156aea7f0fd2c81bc492ae9e2f503422a3e99a417fc595f07129c11f05f5d",
+    "outputs": [
+      {
+        "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_gt",
+        "total_bytes": 44942255,
+        "base_bytes": 44942255,
+        "second_phase_bytes": 0,
+        "frame_count": 600,
+        "first_frame": 0,
+        "last_frame": 599,
+        "output_sha256": "9e2ca74a1ccf594138d34922dbae572ddec69158353a123f8d389e9f916f6c37",
+        "result_rows": 46724
+      },
+      {
+        "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_36",
+        "total_bytes": 9846555,
+        "base_bytes": 9846555,
+        "second_phase_bytes": 0,
+        "frame_count": 600,
+        "first_frame": 0,
+        "last_frame": 599,
+        "output_sha256": "288ad41ef63e3bc2dd5af4bdec483faafca7f89b4eb83886c0153cae174d4a67",
+        "result_rows": 46734,
+        "F1_from_author_examine": 0.767
+      },
+      {
+        "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_26",
+        "total_bytes": 28477550,
+        "base_bytes": 28477550,
+        "second_phase_bytes": 0,
+        "frame_count": 600,
+        "first_frame": 0,
+        "last_frame": 599,
+        "output_sha256": "29008a84b7b2bfaf3ec848469d1461baa63e4294b5c1e3a73639bd32a06eb044",
+        "result_rows": 46807,
+        "F1_from_author_examine": 0.789
+      },
+      {
+        "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+        "total_bytes": 13952738,
+        "base_bytes": 9846555,
+        "second_phase_bytes": 4106183,
+        "frame_count": 600,
+        "first_frame": 0,
+        "last_frame": 599,
+        "output_sha256": "ddd863ae5e6671d0253308846efa4ecc143d5099c0d72102bd6172e1d36ec7cb",
+        "result_rows": 3983,
+        "F1_from_author_examine": 0.791
+      }
+    ]
+  },
+  "profile_scope": "DDS paper section 5.1 resolution/QP grid in stable-network MPEG mode; configuration profile only, not the full AWStream runtime or a verified author selection policy",
+  "profile_grid": {
+    "method": "mpeg",
+    "low_resolution": [
+      0.8,
+      0.7,
+      0.5
+    ],
+    "low_qp": [
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ]
+  },
+  "configuration_sha256": "5ed38fa705c874d1b007ff07f3adc4f480d6eddabb3a21648dc90fbb219b3d62",
+  "data_manifest_sha256": "4058f8083da443b96d9591218509de4e14b1b3001c6771e5b981d18ca9053dd4",
+  "ffmpeg_adapter_sha256": "06369a1ebbed1e549c658908b28b2461f6d6d1ba3388397802084b3e730890c8",
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu_devices_created": 22,
+  "dds_second_phase_used": true,
+  "dds_requested_regions_in_new_log": 0,
+  "measurements": [
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_gt",
+      "total_bytes": 44942255,
+      "base_bytes": 44942255,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "9e2ca74a1ccf594138d34922dbae572ddec69158353a123f8d389e9f916f6c37",
+      "result_rows": 46724
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_36",
+      "total_bytes": 9846555,
+      "base_bytes": 9846555,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "288ad41ef63e3bc2dd5af4bdec483faafca7f89b4eb83886c0153cae174d4a67",
+      "result_rows": 46734,
+      "F1_from_author_examine": 0.767
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_26",
+      "total_bytes": 28477550,
+      "base_bytes": 28477550,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "29008a84b7b2bfaf3ec848469d1461baa63e4294b5c1e3a73639bd32a06eb044",
+      "result_rows": 46807,
+      "F1_from_author_examine": 0.789
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 13952738,
+      "base_bytes": 9846555,
+      "second_phase_bytes": 4106183,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "ddd863ae5e6671d0253308846efa4ecc143d5099c0d72102bd6172e1d36ec7cb",
+      "result_rows": 3983,
+      "F1_from_author_examine": 0.791
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_26",
+      "total_bytes": 24428423,
+      "base_bytes": 24428423,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "75785a18b734598f91eb79e2d955579a024bbe24f6dfa2b25538c383a8c85741",
+      "result_rows": 45634,
+      "F1_from_author_examine": 0.788
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_26",
+      "total_bytes": 16288481,
+      "base_bytes": 16288481,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "6d36574eb0946f38d59c7363ec37f390d5105fcd88a6cf70cc2cda7f68c342bc",
+      "result_rows": 43864,
+      "F1_from_author_examine": 0.775
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_28",
+      "total_bytes": 23247592,
+      "base_bytes": 23247592,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "0f90a7544037f91e0cd09f07a65fd8e0795bfe3c428a3c6308995e5b3ed3ef8a",
+      "result_rows": 46757,
+      "F1_from_author_examine": 0.787
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_28",
+      "total_bytes": 19954519,
+      "base_bytes": 19954519,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "5c2816d71c97302af9833754e4c4db994cc5b910dce51cfd430769ec37348cb4",
+      "result_rows": 45551,
+      "F1_from_author_examine": 0.787
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_28",
+      "total_bytes": 13425382,
+      "base_bytes": 13425382,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "40711da440fddb31d0bb60ad954cbcafb355e113d5704b187648e512bed55748",
+      "result_rows": 43938,
+      "F1_from_author_examine": 0.773
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_30",
+      "total_bytes": 18844696,
+      "base_bytes": 18844696,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "48ac0048a1ecabf236376d01869782d0e4c3934d18e47cf12ff3dd390900d295",
+      "result_rows": 46782,
+      "F1_from_author_examine": 0.787
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_30",
+      "total_bytes": 16179111,
+      "base_bytes": 16179111,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "3f08bb877954cd2b4bc3899be5123e9c9408e54f5aeff64b99dea7609dfdbc05",
+      "result_rows": 45593,
+      "F1_from_author_examine": 0.788
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_30",
+      "total_bytes": 10950762,
+      "base_bytes": 10950762,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "93683c7c005f691e268a01999619a52c9796ecf18bff0631ed5bf25dd9e58f1a",
+      "result_rows": 44307,
+      "F1_from_author_examine": 0.755
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_32",
+      "total_bytes": 15257188,
+      "base_bytes": 15257188,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "008974ea8e155150f1eb25a19d2a9301c85f5bc3725bc22df5b08fc298fd5ed3",
+      "result_rows": 46672,
+      "F1_from_author_examine": 0.779
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_32",
+      "total_bytes": 13071918,
+      "base_bytes": 13071918,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "015d1823863a50ff92db3808826855e064fcd263b5d596cd01a7bd4c7d513bbd",
+      "result_rows": 45948,
+      "F1_from_author_examine": 0.779
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_32",
+      "total_bytes": 8853934,
+      "base_bytes": 8853934,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "0b78fb03dda5b141c65b4b62014069405c3a4772abe0b0bf50f061e1c1de2a53",
+      "result_rows": 44142,
+      "F1_from_author_examine": 0.755
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_34",
+      "total_bytes": 12300586,
+      "base_bytes": 12300586,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "7d0f8e62d449b442497be55186300563026c806d2765e7a5becae1656e0bff66",
+      "result_rows": 46690,
+      "F1_from_author_examine": 0.776
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_34",
+      "total_bytes": 10484388,
+      "base_bytes": 10484388,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "d0c86a3d21a9e2b8ea3505219e16eb6a2eff2142b331d587d315b5c12d6b87f1",
+      "result_rows": 45554,
+      "F1_from_author_examine": 0.773
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_34",
+      "total_bytes": 7046440,
+      "base_bytes": 7046440,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "f8ad9960da5cb3d69f15ae179051c4261c0aa12e4c6e857d22f143f31d0c4f29",
+      "result_rows": 44233,
+      "F1_from_author_examine": 0.73
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_36",
+      "total_bytes": 8328175,
+      "base_bytes": 8328175,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "abe14f76921e26771d633f1720a0bd6d9bcb4d0fa023d949471b703e2e86b4fe",
+      "result_rows": 45439,
+      "F1_from_author_examine": 0.762
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_36",
+      "total_bytes": 5511981,
+      "base_bytes": 5511981,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "f329a03c2d4ad11703fdc480daa231136039efdce9fe03bb6ceac52a81c015ed",
+      "result_rows": 44205,
+      "F1_from_author_examine": 0.72
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_38",
+      "total_bytes": 7718219,
+      "base_bytes": 7718219,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "4f724fbc9677120ebc090640edba98e8d4d3ff648320e3effcd9eae9b5df714a",
+      "result_rows": 46453,
+      "F1_from_author_examine": 0.757
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_38",
+      "total_bytes": 6484104,
+      "base_bytes": 6484104,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "6ce17068e0b4f218129783116eda8fa0d3e8ae736cda4d2ea6e9354e605c934f",
+      "result_rows": 45379,
+      "F1_from_author_examine": 0.745
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_38",
+      "total_bytes": 4203962,
+      "base_bytes": 4203962,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "3593325405a904a411f95f002a27c8e068ca324b4473dfbe25fd0ea92e99b1eb",
+      "result_rows": 44276,
+      "F1_from_author_examine": 0.699
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.8_40",
+      "total_bytes": 6137625,
+      "base_bytes": 6137625,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "95dcc68cac8e128372cb912bb0bbd1a9769e186c7edfa366bfff70864c7f4cac",
+      "result_rows": 46764,
+      "F1_from_author_examine": 0.732
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.7_40",
+      "total_bytes": 5102335,
+      "base_bytes": 5102335,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "9cc08485a84ccb3d069065068650e7d69fac47d47c54af43ebcce528b8ce247c",
+      "result_rows": 45146,
+      "F1_from_author_examine": 0.727
+    },
+    {
+      "method": "author_dashcam_7o5PYCeEo2I_1fps_first600_mpeg_0.5_40",
+      "total_bytes": 3224708,
+      "base_bytes": 3224708,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "b43d71735b317c2b9ccc600eebff67449ad8e370f9a44211c1283398d7beef21",
+      "result_rows": 43253,
+      "F1_from_author_examine": 0.666
+    }
+  ],
+  "evaluation": "author examine.py: vehicle, IoU .3, GT conf .3, prediction conf .5, max area .04",
+  "protocol_log_sha256": "c8cd6ff247d54cfd734787f576373ebd2b6815f8d29f5eb88e78690a130ba399",
+  "evaluation_sha256": "d435fede5898b06f96188d9f99882740305e829b2b9b6f3e2612efecf58e65d0",
+  "ended_utc": "2026-11-06T13:09:54.141148+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-11-05T15:22:07.337197+00:00",
+  "status": "validated",
+  "scope": "Synthetic protocol fixture only; these accuracy counts are not paper/model measurements",
+  "loopback_port": 53353,
+  "duration_seconds": 8,
+  "source_frame_ids": [
+    1,
+    90
+  ],
+  "source_sentinel_id": 91,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/debug/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/debug/client"
+  ],
+  "build_record_sha256": "7e49d4890f1044ac6f553d820550cd8c31b9566634dbafe29632ab1953a6ab7f",
+  "server_pid": 1008405,
+  "client_pid": 1008407,
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "received_events": 242,
+  "levels_seen": [
+    0,
+    1
+  ],
+  "ended_utc": "2026-11-05T15:22:15.407490+00:00"
+}

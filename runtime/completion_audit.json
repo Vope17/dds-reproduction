@@ -1,0 +1,115 @@
+{
+  "status": "completed_authorized_changed_data_reproduction",
+  "accepted_utc": "2026-11-06T18:03:51.509413+00:00",
+  "owner": "\u5947\u7570\u679c",
+  "scope": "7 Traffic/9 Dashcam/13 Drone;7232 frames;696 quality points;29 native supplements;fixed pretrained inference with approved data/environment/comparator changes",
+  "counts": {
+    "Traffic": 7,
+    "Dashcam": 9,
+    "Drone": 13,
+    "frames": 7232,
+    "quality_points": 696,
+    "native_selected_segments_recomputed": 487
+  },
+  "requirements": [
+    {
+      "requirement": "\u56fa\u5b9a\u5b98\u65b9\u9810\u8a13\u7df4\u6a21\u578b\u3001\u65b0uv\u74b0\u5883\u8207GPU\u529f\u80fd",
+      "status": "passed",
+      "evidence": {
+        "tf210_cpu_gpu_comparison.json": "75a055ff7358cb5e553bcca09c261a6a8366ab4d29df97d397f882dd9269626d",
+        "fixed_inference_audit.json": "977229e6febd3d350f6adce5bfe3c8ee2e98cfcbf84f620bc16da663d48fd69f"
+      }
+    },
+    {
+      "requirement": "7 Traffic\uff0f9 Dashcam\uff0f13 Drone\u30017232\u5be6\u969b\u5f71\u683c",
+      "status": "passed",
+      "evidence": {
+        "final_acceptance_input_audit.json": "18c8966e241ccb0d06353b74bf014c0bc1f961c4b994c8bd005a817eec7df4c5"
+      }
+    },
+    {
+      "requirement": "\u516829\u6bb5GT\uff0fMPEG\uff0fDDS\u8207\u56fa\u5b9a\u53c3\u6578\uff0f\u4f86\u6e90",
+      "status": "passed",
+      "evidence": {
+        "protocol_settings_audit.json": "b41516c104adc01af07856cc554c803a90e9bf31f7d0e6241c180b66ccf57b39",
+        "trial_settings_audit.json": "00406e88eb562a9c010e3fb7582b9bc4c79427c46156de6bb665a2e2b57b6d36"
+      }
+    },
+    {
+      "requirement": "\u516824\u8a2d\u5b9a\u00d729\u6bb5\u3001696\u9ede\u3001\u7cbe\u78baF1\u8207\u9078\u9ede",
+      "status": "passed",
+      "evidence": {
+        "final_acceptance.json": "b4cdbd05d1f5a38b9d9b4bc60354b94d4567e74045e3b29e1d41d51abb09ecde",
+        "static_comparison_quality_points.csv": "bf5ea2f740a305dc2c61b126f74ea9c0a0939ee52e8c95a4a021610342189482"
+      }
+    },
+    {
+      "requirement": "\u5df2\u78ba\u8a8d\u66ff\u4ee3\u4e3b\u6bd4\u8f03\u3001\u7f3a\u503c\u8207\u540c\u6279\u914d\u5c0d\u7d71\u8a08",
+      "status": "passed",
+      "evidence": {
+        "decisions.json": "8d219b7f1feabef73add393b7e600c173b3b52fe07c102f81b697a554719c01e",
+        "static_comparison.json": "25d36ab3f1b8ac2f690c0972670c968e80943c15e2b9c4c52fb6c73767f9decc",
+        "static_comparison.csv": "e52550243abeceaebc2dd691b17e76c795b50c74f712925bfb29c22fb2ba8731"
+      }
+    },
+    {
+      "requirement": "29\u6bb5\u539f\u751f\u88dc\u5145\u3001487\u500b\u9078\u4e2dsegment\u8207\u4e03\u6838\u5fc3\uff0f\u4e8c\u9032\u4f4d",
+      "status": "passed",
+      "evidence": {
+        "final_acceptance.json": "b4cdbd05d1f5a38b9d9b4bc60354b94d4567e74045e3b29e1d41d51abb09ecde",
+        "changed_data_comparison.json": "52d1be2224de91590da204cc38b607a970357c949b41301c3c937f9944187c67"
+      }
+    },
+    {
+      "requirement": "306\u5f35\u5169\u6b21\u7368\u7acb\u91cd\u8dd1\u56db\u8f38\u51faSHA\u76f8\u540c",
+      "status": "passed",
+      "evidence": {
+        "repeatability_current_audit.json": "3e93c4bee9c8207ecfc29a0bf30128bcdc97549e2682c779fc0c19b698597233"
+      }
+    },
+    {
+      "requirement": "\u6b63\u5f0f\u4e3b\u5716\u3001\u88dc\u5145\u5716\u53ca29\u4efd\u66f2\u7dda\u5b8c\u6574\u8207\u8996\u89ba\u901a\u904e",
+      "status": "passed",
+      "evidence": {
+        "final_visual_review.json": "2810b77625ef5a7893c7ae49040908b1b4c2a64f7cf23fd9ced0244992fdeea3",
+        "curve_report_refresh.json": "3d6890789e05938e10411e271814efb9f6aec40b5d168de7f8fd2a557500a85f"
+      }
+    },
+    {
+      "requirement": "\u547d\u4ee4\uff0f\u7248\u672c\uff0f\u6642\u9593\uff0fhash\u8207\u6210\u529f\u5931\u6557log\u4fdd\u7559",
+      "status": "passed",
+      "evidence": {
+        "full_pipeline_progress.json": "6d7e225998e8258f6a156bf9e3a5ab7928605ad3f04a36fd7e28191a3430d7b6",
+        "EXPERIMENT_LOG.md": "f99e9e396ba771c00419c9178ffa1d38670732e6fae2742ea9c963b8857ec06d"
+      }
+    },
+    {
+      "requirement": "\u8b8a\u66f4\u8cc7\u6599\uff0f\u74b0\u5883\uff0f\u9078\u9ede\u5dee\u7570\u8207\u672a\u8b49\u660e55%\u660e\u5217",
+      "status": "passed",
+      "evidence": {
+        "REPRODUCTION_REPORT.md": "9e0ecb4356d90df096e7a766d01b58a0c54dd7bb4dd4d58e3830f0171eca3778"
+      }
+    }
+  ],
+  "unmet_authorized_requirements": [],
+  "numerical_acceptance": {
+    "immutable_run_record": "results/final_acceptance_20261106T175016Z/run_record.json",
+    "sha256": "b4cdbd05d1f5a38b9d9b4bc60354b94d4567e74045e3b29e1d41d51abb09ecde",
+    "verification_log_sha256": "c9231a842e0343b6e7976c35947960d6c1d928c9df5894cd274108071d7bf10d",
+    "command_cwd": "reproduction/\u5947\u7570\u679c_DDS/runtime"
+  },
+  "visual_acceptance": {
+    "file": "final_visual_review.json",
+    "sha256": "2810b77625ef5a7893c7ae49040908b1b4c2a64f7cf23fd9ced0244992fdeea3"
+  },
+  "exact_original_paper_conditions_reproduced": false,
+  "original_55_percent_result_proven": false,
+  "scope_authorization_sha256": "8d219b7f1feabef73add393b7e600c173b3b52fe07c102f81b697a554719c01e",
+  "document_sha256": {
+    "COMPLETION_AUDIT.md": "866aa66f1669049dd681aeb3cc8e3fd99ea6b6ba6a6abefd89af09dc42b2ec90",
+    "REPRODUCTION_REPORT.md": "9e0ecb4356d90df096e7a766d01b58a0c54dd7bb4dd4d58e3830f0171eca3778",
+    "README.md": "457d2e425112e698771772b006b2655271479109d0a61d9aeab75e7001ecb1ac"
+  },
+  "final_evidence_hashes_checked_utc": "2026-11-06T18:05:24.888281+00:00",
+  "completion_snapshot": "results/completed_reproduction_20261106T180351Z"
+}

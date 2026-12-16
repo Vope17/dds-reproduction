@@ -1,0 +1,185 @@
+{
+  "started_utc": "2026-11-05T16:01:34.046581+00:00",
+  "status": "validated",
+  "trial": "tf210_cdnet_tunnelExit_0_35fps",
+  "frames": 210,
+  "source_video": "replacement_traffic_cdnet_tunnelExit_0_35fps",
+  "argv": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+    "--trial",
+    "tf210_cdnet_tunnelExit_0_35fps",
+    "--frames",
+    "210",
+    "--source-video",
+    "replacement_traffic_cdnet_tunnelExit_0_35fps",
+    "--data-root",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+    "--target-label",
+    "vehicle",
+    "--guard-empty-metrics"
+  ],
+  "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "target_label": "vehicle",
+  "guard_empty_metrics": true,
+  "target_coco_ids": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "python_executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-glibc2.44",
+  "tensorflow": "2.10.1",
+  "runtime_library_manifest": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "packages": [
+      {
+        "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "verified_published_digest": {
+          "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+        },
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+        "bytes": 661187277
+      },
+      {
+        "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "verified_published_digest": {
+          "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+        },
+        "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+        "bytes": 665609758
+      }
+    ]
+  },
+  "precision_environment": {
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "requirements_lock_sha256": "92c26c32b2b1a74bb04e3928316a66e26a185ae5dee86d001993327ace52892e",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "upstream_tracked_diff": "",
+  "steps": [
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/prepare_cpu_trial.py",
+        "--trial",
+        "tf210_cdnet_tunnelExit_0_35fps",
+        "--frames",
+        "210",
+        "--source-video",
+        "replacement_traffic_cdnet_tunnelExit_0_35fps",
+        "--target-label",
+        "vehicle",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+        "--guard-empty-metrics"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime",
+      "log": "prepare.log",
+      "started_utc": "2026-11-05T16:01:34.175035+00:00",
+      "ended_utc": "2026-11-05T16:01:34.347453+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "timeout",
+        "1800s",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "entrance.py"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_cdnet_tunnelExit_0_35fps/workspace",
+      "log": "protocol.log",
+      "started_utc": "2026-11-05T16:01:34.375694+00:00",
+      "ended_utc": "2026-11-05T16:03:24.157689+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "examine.py",
+        "replacement_traffic_cdnet_tunnelExit_0_35fps_first210",
+        "results",
+        "stats"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_cdnet_tunnelExit_0_35fps/workspace",
+      "log": "evaluation.txt",
+      "started_utc": "2026-11-05T16:03:24.158213+00:00",
+      "ended_utc": "2026-11-05T16:03:24.402715+00:00",
+      "returncode": 0
+    }
+  ],
+  "scope": "Derived source dataset; original/replacement provenance is recorded in trial_manifest.json; not canonical author PNGs or the full Figure 9",
+  "recorder_sha256": "d35579c6f7d8c6fca061413f1258742eda9bc67a42cf87c0fa8b3bdd4768f112",
+  "preparation_script_sha256": "6f924719c35ea179cc5ef77d0d666294117a9d43e02c0c67fa9f21a2851b0c44",
+  "derived_data_root": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+  "source_provenance_sha256": "66500090898a5a4dc750a82f7279252ee0e6690f34bb05633d5a936bde05521e",
+  "task_adapter_sha256": "174522ca4e73f136e5c72a1ecc27d58b0966cf4bcd17451737474cdc7a4808eb",
+  "configuration_sha256": "f21b34b53dd81b16477691c538f2442d2013b18e4d48179569cccb5bbff8d420",
+  "data_manifest_sha256": "13f85030efe2499486de4b988e9b340af080b4a20459500c4c3beff2e176b0d6",
+  "ffmpeg_adapter_sha256": "06369a1ebbed1e549c658908b28b2461f6d6d1ba3388397802084b3e730890c8",
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu_devices_created": 4,
+  "dds_second_phase_used": true,
+  "dds_requested_regions_in_new_log": 3725,
+  "measurements": [
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_gt",
+      "total_bytes": 2323725,
+      "base_bytes": 2323725,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "d5c2e37c5f58bc0cb1869b83333388bec936c13a54ccfe92297e239d18838e77",
+      "result_rows": 6446
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_36",
+      "total_bytes": 201775,
+      "base_bytes": 201775,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "05094233e205be68def7c43fd4dac855d4e8308906b902ad127cde3ee5190c13",
+      "result_rows": 5924,
+      "F1_from_author_examine": 0.549
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_26",
+      "total_bytes": 890528,
+      "base_bytes": 890528,
+      "second_phase_bytes": 0,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "4318df6bf0cac2963d6cc6108aed5163cb213dba3348c33f0760db0d3c21782b",
+      "result_rows": 6151,
+      "F1_from_author_examine": 0.733
+    },
+    {
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 336858,
+      "base_bytes": 201775,
+      "second_phase_bytes": 135083,
+      "frame_count": 210,
+      "first_frame": 0,
+      "last_frame": 209,
+      "output_sha256": "b075b618b67624a9d3b3a5ab0715161e446d798449c84c7c9314b1baa512c564",
+      "result_rows": 520,
+      "F1_from_author_examine": 0.586
+    }
+  ],
+  "evaluation": "author examine.py: vehicle, IoU .3, GT conf .3, prediction conf .5, max area .04",
+  "protocol_log_sha256": "15d0ef4c554ae2773eb815f395e9f0d26191a7ea0bc85da25ac0d80887255f38",
+  "evaluation_sha256": "64070961f47eb77eb1060a54b2ef0461489860768dd8c1a1f4cdc6a58b526428",
+  "ended_utc": "2026-11-05T16:03:24.431249+00:00"
+}

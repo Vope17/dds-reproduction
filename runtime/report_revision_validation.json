@@ -1,0 +1,72 @@
+{
+  "checked_utc": "2026-11-06T10:29:33.637795+00:00",
+  "syntax_checks": [
+    "bash -n reproduction/\u5947\u7570\u679c_DDS/runtime/run_author.sh",
+    "ast.parse: revise_static_report.py, runtime_status.py"
+  ],
+  "syntax_check_returncode": 0,
+  "actual_wait_integration": {
+    "worker_pid": 3585164,
+    "producer_pid": 2879391,
+    "verified_live": true,
+    "steps_started": 0,
+    "host_process_observation": {
+      "checked_utc": "2026-11-06T10:27:45.658413+00:00",
+      "jobs": [
+        {
+          "name": "gpu_pipeline",
+          "record_status": "running_dashcam_gpu",
+          "matching_processes": [
+            {
+              "pid": 2874372,
+              "state": "S",
+              "matches_project_command": true,
+              "live": true
+            }
+          ],
+          "verified_live": true,
+          "phase": "dashcam_gpu",
+          "phase_process": {
+            "pid": 2874376,
+            "state": "S",
+            "matches_project_command": true,
+            "live": true
+          }
+        },
+        {
+          "name": "main_report",
+          "record_status": "waiting_for_all_29_profiles",
+          "matching_processes": [
+            {
+              "pid": 2879391,
+              "state": "S",
+              "matches_project_command": true,
+              "live": true
+            }
+          ],
+          "verified_live": true
+        },
+        {
+          "name": "main_report_revision",
+          "record_status": "waiting_for_original_main_report",
+          "matching_processes": [
+            {
+              "pid": 3585164,
+              "state": "S",
+              "matches_project_command": true,
+              "live": true
+            }
+          ],
+          "verified_live": true
+        }
+      ],
+      "scope": "Run with host process visibility. Liveness uses actual /proc process identity and state, not status/lock files alone."
+    }
+  },
+  "source_sha256": {
+    "revise_static_report.py": "a426672b8817cde66039c886b35e9a9158ed356e16b2dd142e7fc88c280d8dd2",
+    "runtime_status.py": "ddc5ce8ffed3669afaa14defd31d1e8015ce5b1fbd1330296ed9e40b7eb82171",
+    "run_author.sh": "8ee075e25a2e0bae38251cf10b4e64fc30422f104ff82b487e5b6df25c5b5432"
+  },
+  "scope": "Syntax and real waiting-path integration verified. Final export, CSV equivalence, settings audit and final visual review have not run yet."
+}

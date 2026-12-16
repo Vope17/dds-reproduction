@@ -1,0 +1,28 @@
+{
+ "sequence": "turnpike_0_5fps",
+ "genre": "Traffic",
+ "video": "replacement_traffic_cdnet_turnpike_0_5fps_first300",
+ "trial": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/improve_lowqp_turnpike_0_5fps",
+ "code_from": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_cdnet_turnpike_0_5fps",
+ "configuration_sha256": "3579d0d504bd740cd5eba5cbad15278a2ccd4fdf4928d45303da727f2c69b58e",
+ "low_qps": [
+  38,
+  40
+ ],
+ "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+ "started_utc": "2026-12-01T16:30:57.676566+00:00",
+ "exit_code": 0,
+ "ended_utc": "2026-12-01T16:32:04.733121+00:00",
+ "log_sha256": "6a48b93724e2635b27072dffbbed9096ae1ad775c6bbf2f1d44640a0422dfd9c",
+ "outputs": {
+  "38": {
+   "name": "replacement_traffic_cdnet_turnpike_0_5fps_first300_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "b312ae74918a5b9e8f145d3ecdbaa90d9385cc9f325ae79b2b8002e89c8d1f93"
+  },
+  "40": {
+   "name": "replacement_traffic_cdnet_turnpike_0_5fps_first300_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "41c514aa2156126238e42fd637b9859a390cffcd725f83da1c42214565054237"
+  }
+ },
+ "status": "ok"
+}

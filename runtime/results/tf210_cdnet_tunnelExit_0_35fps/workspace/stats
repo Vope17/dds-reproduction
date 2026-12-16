@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/replacement_traffic_cdnet_tunnelExit_0_35fps_first210_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,2323725,0,2323725,210,mpeg
+results/replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,225,8,451,0.495,201775,0,201775,210,mpeg
+results/replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,444,27,232,0.774,890528,0,890528,210,mpeg
+results/replacement_traffic_cdnet_tunnelExit_0_35fps_first210_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,262,11,413,0.553,201775,135083,336858,210,emulation

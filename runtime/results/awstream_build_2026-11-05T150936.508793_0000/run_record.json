@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-11-05T15:09:36.508793+00:00",
+  "status": "tests_and_binaries_passed",
+  "original_repository": "https://github.com/awstream/awstream",
+  "original_commit": "c6be66fa176572e19c4be2b252a9bd5d1a3326c6",
+  "command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.rust/bin/cargo",
+    "test",
+    "--manifest-path",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/runtime/Cargo.toml",
+    "--jobs",
+    "2",
+    "--lib",
+    "--locked",
+    "--offline"
+  ],
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "isolation": "Local .rust compiler and .cargo cache; no host package or shell configuration changes",
+  "runtime_started": false,
+  "instrumentation_patch_sha256": "e1fa1bda039c30d5e556647bdaf9e686cf72f355c159ff0cd4f055f6081d24a7",
+  "source_profile_sha256": "59ca7259078321ce081cbe1f9de5720d882b33c78458791ee34e9aaaddab9353",
+  "returncode": 0,
+  "binary_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.rust/bin/cargo",
+    "build",
+    "--manifest-path",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/runtime/Cargo.toml",
+    "--jobs",
+    "2",
+    "--bins",
+    "--locked",
+    "--offline"
+  ],
+  "cargo_lock_sha256": "bfc2ae857137bf565cb83a45b2b040fed3e07b01c653ed6b21f2c8a8bd0f2d4f",
+  "ended_utc": "2026-11-05T15:09:38.111383+00:00"
+}

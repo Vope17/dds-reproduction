@@ -1,0 +1,5 @@
+Observed outer launcher exit code: 2
+Observed stderr after run_record.json was printed:
+reproduction/奇異果_DDS/runtime/run_author.sh: line 47: unexpected EOF while looking for matching single quote
+
+The Python experiment recorder finished validation and saved status=validated. All 24 MPEG configurations plus GT/DDS references cover frames 0..305. During the long-running shell invocation, run_author.sh was extended for the next experiment. A shell file edit while Bash is still reading it is the suspected launcher-only cause; bash -n on the resulting file passes. Do not edit a launcher until all active invocations terminate. Do not hide the nonzero outer exit or rerun valid GPU measurements solely for this shell parsing failure.

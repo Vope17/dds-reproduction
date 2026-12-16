@@ -1,0 +1,22 @@
+{
+  "cpython-3.7.7-linux64.tar.zst": {
+    "bytes": 24959624,
+    "sha256": "74799ae3b7f3ddc2d118516d65d46356fb3ef3ff3c4c4591a0dde073c413aff0"
+  },
+  "libxcrypt-compat.pkg.tar.zst": {
+    "bytes": 76905,
+    "sha256": "89476037bf6a96561b86b8b61a2b1d5c34ea2d07036bc9427abdf799d57e934c"
+  },
+  "python_source": "https://github.com/astral-sh/python-build-standalone/releases/tag/20200408",
+  "libcrypt_source": "https://archlinux.org/packages/core/x86_64/libxcrypt-compat/",
+  "cudatoolkit-10.0.130-0.conda": {
+    "bytes": 273930673,
+    "sha256": "208b656bd70ebebde57b7633a812582ee0f14559089255d927c35f38949cac97",
+    "source": "https://conda.anaconda.org/anaconda/linux-64/cudatoolkit-10.0.130-0.conda"
+  },
+  "cudnn-7.6.5-cuda10.0_0.conda": {
+    "bytes": 172967513,
+    "sha256": "770a0a802b642b380971d4d3d21309a45f84965f644011173dd4cc262d10accb",
+    "source": "https://conda.anaconda.org/anaconda/linux-64/cudnn-7.6.5-cuda10.0_0.conda"
+  }
+}

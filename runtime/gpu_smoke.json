@@ -1,0 +1,39 @@
+{
+  "tensorflow": "1.14.0",
+  "devices": [
+    {
+      "name": "/device:CPU:0",
+      "type": "CPU"
+    },
+    {
+      "name": "/device:XLA_CPU:0",
+      "type": "XLA_CPU"
+    },
+    {
+      "name": "/device:XLA_GPU:0",
+      "type": "XLA_GPU"
+    },
+    {
+      "name": "/device:GPU:0",
+      "type": "GPU"
+    }
+  ],
+  "product": [
+    [
+      1.0,
+      2.0
+    ],
+    [
+      3.0,
+      4.0
+    ]
+  ],
+  "conv_center": 27.0,
+  "conv_shape": [
+    1,
+    16,
+    16,
+    4
+  ],
+  "ok": true
+}

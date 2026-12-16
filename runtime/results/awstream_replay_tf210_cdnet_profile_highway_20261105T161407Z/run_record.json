@@ -1,0 +1,167 @@
+{
+  "started_utc": "2026-11-05T16:14:07.342873+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_cdnet_profile_highway",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "174dc405156f0e3b18e74df395627562baddfa11d8c1d5624344bc08e1fc46a4",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "f31809284c812365334893cb6728d5fd08524e3ad2ccc4e9c673b5bd001f8cc8",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 58459,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1227545,
+  "client_pid": 1227547,
+  "warmup_started_utc": "2026-11-05T16:14:07.415153+00:00",
+  "warmup_ended_utc": "2026-11-05T16:15:07.495282+00:00",
+  "measurement_log_start_byte": 165195,
+  "measurement": {
+    "frames": 71,
+    "segments": 5,
+    "TP": 128,
+    "FP": 1,
+    "FN": 71,
+    "F1": 0.7804878048780488,
+    "media_bytes": 70973,
+    "data_wire_bytes": 71343,
+    "selected_levels": [
+      7
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T16:15:07.757165+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T16:15:07.759670+00:00",
+  "receiver_events": [
+    {
+      "level": 7,
+      "segment_id": 1,
+      "payload_bytes": 12463,
+      "wire_bytes": 12537,
+      "receiver_log_line": "2026-11-05 16:15:07.586 received data, level: 7, frame: 1, payload: 12463, wire: 12537",
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        24,
+        0,
+        10
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 2,
+      "payload_bytes": 10984,
+      "wire_bytes": 11058,
+      "receiver_log_line": "2026-11-05 16:15:07.619 received data, level: 7, frame: 2, payload: 10984, wire: 11058",
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        17,
+        0,
+        6
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 3,
+      "payload_bytes": 17735,
+      "wire_bytes": 17809,
+      "receiver_log_line": "2026-11-05 16:15:07.652 received data, level: 7, frame: 3, payload: 17735, wire: 17809",
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        30,
+        45
+      ],
+      "TP_FP_FN": [
+        38,
+        1,
+        27
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 4,
+      "payload_bytes": 14996,
+      "wire_bytes": 15070,
+      "receiver_log_line": "2026-11-05 16:15:07.685 received data, level: 7, frame: 4, payload: 14996, wire: 15070",
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        45,
+        60
+      ],
+      "TP_FP_FN": [
+        21,
+        0,
+        16
+      ]
+    },
+    {
+      "level": 7,
+      "segment_id": 5,
+      "payload_bytes": 14795,
+      "wire_bytes": 14869,
+      "receiver_log_line": "2026-11-05 16:15:07.718 received data, level: 7, frame: 5, payload: 14795, wire: 14869",
+      "method": "replacement_traffic_cdnet_highway_first71_mpeg_0.7_34",
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 34
+      },
+      "original_frame_interval": [
+        60,
+        71
+      ],
+      "TP_FP_FN": [
+        28,
+        0,
+        12
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "5fb0385f08f66285179f0d1c9b1393167d1e9792aa2d44ec1bb5d55f1673ef90",
+    "client.log": "e9cec981c89382202c874e33ee8b7019f57ab5bd1ab9323dd2747035952672f7"
+  }
+}

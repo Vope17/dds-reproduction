@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-04",
+  "repository": "https://github.com/KuntaiDu/dds",
+  "branch": "baselines",
+  "commit": "e22107a4ec43f7b18c344634caf9692aa9d2550c",
+  "master_tree_checked_commit": "32ef62fde8c806404f2fb12e06ce1280777e4495",
+  "files": {
+    "README.md": "f52b192ed28512e969496d33993fe6167235eee88e492b5cfeec8e7bd0878e9b",
+    "traffic.txt": "a44dc3e56d575a02a3ea9d0313b5ddefa11c4681f82b78d087e57e018d90f934",
+    "examine.py": "ea3c08b39db336b06050918f7ba4924f0259066c88d9ff0533309c59679e0499",
+    "new_examine.py": "f39e8b98f12f4568c903de59ec19339407ff37fc644939471c0d0516bba79fbd",
+    "adaptation/plan_generator.py": "685f8e45df7e86067963c2ca588da75e8f8cfbbf0c163e14b0d628b359de9961",
+    "experiment-scripts/all-videos.py": "86d33f053dea0b829e0f28781db541515a8ed088051914fea96b5714ecfb4f1f",
+    "experiment-scripts/find_qp.py": "b2a0017e846a7a522b124383aea5e329ff1ae4ec5b1f8fe478c77b71e1acf6b0",
+    "experiment-scripts/prepare-data.sh": "96e916422c2d32ef9394f4306f1a91f27b3a088b378fefc192ffbf4e494e46a3",
+    "experiment-scripts/all-videos.sh": "b08628e97574bdefe001ee874a98a000aa0ee0c7300f7045ef910a013db1c766",
+    "experiment-scripts/run_single.sh": "dd705b5ab286ab92f0503bc975e39a2b228bda44eec501b7e17c626e82dee128",
+    "all-videos.py": "3d874632c960624ca7b718365893ead47a009ffb7e13f6d494ea7ccf00801da8",
+    "drone_examine.py": "5c12f0806c3fe454c518d735b3b722d166e1e703f85a16ef50341cabdd1ca390"
+  },
+  "observations": [
+    "README identifies one-resolution/one-QP MPEG invocation as AWStream mode",
+    "traffic.txt includes AWStream results but does not record the exact generation command/configuration",
+    "adaptation/plan_generator.py predicts bandwidth from previous segments but is not a complete configuration-selection implementation",
+    "examine.py uses GT/prediction confidence .3/.3; new_examine.py uses .3/.5",
+    "No complete AWStream profiling/selection pipeline located in the checked baselines and master file trees"
+  ],
+  "profile_to_run": {
+    "paper_section": "DDS author PDF section 5.1",
+    "resolutions": [
+      0.8,
+      0.7,
+      0.5
+    ],
+    "qps": [
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ],
+    "meaning": "stationary-network video quality profile; selection policy still unverified"
+  },
+  "additional_DDS_trees_checked": [
+    "clean_ext:d149fcc55df48488c4c91fcf0a7bda634a85317f",
+    "kuntai_dev:6ac26d43f285e457d6bc5908a180b5725c5730a0"
+  ],
+  "original_awstream_source": {
+    "repository": "https://github.com/awstream/awstream",
+    "commit": "c6be66fa176572e19c4be2b252a9bd5d1a3326c6",
+    "files": {
+      "runtime/src/profile.rs": "59ca7259078321ce081cbe1f9de5720d882b33c78458791ee34e9aaaddab9353",
+      "profiling/evaluation/src/profile.rs": "a65ad9070532e618b83a1da301ff3ae1f62fac40f42ef154469f55ffd5716472",
+      "profiling/README.md": "fff6cb8e3767f46d5c2e5af64327db025526b93d55702da9afb26d01cc2e3d4b"
+    },
+    "finding": "Profiling/Pareto and runtime adaptation present; local graph mirrors strict-both dominance only, not complete runtime or DDS author experiment policy"
+  },
+  "baselines_full_history_commits": [
+    "e22107a4ec43f7b18c344634caf9692aa9d2550c",
+    "e97abd91701aeafa2691939713810696f1511682"
+  ],
+  "public_issues_checked": 6,
+  "author_bandwidth_estimator_statement": {
+    "source": "https://github.com/KuntaiDu/dds/issues/3#issuecomment-781761069",
+    "finding": "Author states the public implementation intentionally leaves bandwidth estimation outside; no configuration-adjustment API answer in subsequent comments",
+    "download_sha256": "b86341fce28e795e589e9cd2625f6feee7f004a763edf598dc187e760b70c54a"
+  },
+  "rechecked_utc": "2026-11-05T16:31:51.545757+00:00",
+  "additional_observations": [
+    "find_qp.py tries to match original MP4 size by encoding, not an AWStream accuracy-based quality selector; its CompletedProcess==0 condition also does not correctly test returncode.",
+    "prepare-data.sh extracts local files already named with aliases; no alias-to-original-VisDrone mapping is present.",
+    "all-videos.py and drone_examine.py identify original local Drone aliases14..24,29,30; no public sequence ID mapping is present in these files.",
+    "Author PDF section5.1 says all baselines use the common emulator and mostly stable network. Original native AWStream segment replay is supplementary and not a substitute for the missing Figure9 operating-point selection."
+  ]
+}

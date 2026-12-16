@@ -1,0 +1,31 @@
+2026-11-05 15:49:16.054 INFO:awstream::client: conected to server: 127.0.0.1:46891
+2026-11-05 15:49:16.087 INFO:awstream::source: add new, level: 0, frame: 1, size: 1000
+2026-11-05 15:49:16.087 INFO:awstream::socket: complete sending item with size 1074
+
+thread 'main' (1100048) panicked at /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-cpupool-0.1.8/src/lib.rs:304:33:
+cannot poll CpuFuture twice: Canceled
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::result::unwrap_failed
+   3: <futures_cpupool::CpuFuture<(), ()> as futures::future::Future>::poll
+   4: futures::task_impl::std::set::<<futures::task_impl::Spawn<alloc::boxed::Box<dyn futures::future::Future<Item = (), Error = ()>>>>::enter<<futures::task_impl::Spawn<alloc::boxed::Box<dyn futures::future::Future<Item = (), Error = ()>>>>::poll_future_notify<tokio_current_thread::scheduler::Notify<tokio_executor::park::UnparkThread>>::{closure#0}, core::result::Result<futures::poll::Async<()>, ()>>::{closure#0}, core::result::Result<futures::poll::Async<()>, ()>>
+   5: <tokio_current_thread::scheduler::Scheduler<tokio_executor::park::UnparkThread>>::tick
+   6: <scoped_tls::ScopedKey<tokio_core::reactor::Core>>::set::<<tokio_core::reactor::Core>::poll::{closure#0}::{closure#0}::{closure#0}::{closure#2}, ()>
+   7: <std::thread::local::LocalKey<core::cell::Cell<tokio_executor::global::State>>>::with::<tokio_executor::global::with_default<tokio::runtime::threadpool::task_executor::TaskExecutor, <tokio_core::reactor::Core>::poll::{closure#0}::{closure#0}, ()>::{closure#0}, ()>
+   8: <tokio_core::reactor::Core>::poll
+   9: <tokio_core::reactor::Core>::run::<futures_cpupool::CpuFuture<(), awstream::errors::Error>>
+  10: awstream::client::run
+  11: client::main
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+thread '<unnamed>' (1100051) panicked at /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-0.1.31/src/sync/mpsc/queue.rs:129:13:
+assertion failed: (*tail).value.is_none()
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic
+   3: <futures::sync::mpsc::Receiver<awstream::AsDatum> as core::ops::drop::Drop>::drop
+   4: core::ptr::drop_glue::<awstream::queue::ReceiverCtl>
+   5: core::ptr::drop_glue::<futures_cpupool::MySender<futures::future::catch_unwind::CatchUnwind<core::panic::unwind_safe::AssertUnwindSafe<futures::future::map_err::MapErr<futures::future::map::Map<futures::sink::send_all::SendAll<awstream::socket::Socket, futures::stream::map_err::MapErr<awstream::queue::ReceiverCtl, awstream::client::run::{closure#0}>>, awstream::client::run::{closure#1}>, awstream::client::run::{closure#2}>>>, double free or corruption (!prev)
+core::result::Result<core::result::Result<(), ()>, alloc::boxed::Box<dyn core

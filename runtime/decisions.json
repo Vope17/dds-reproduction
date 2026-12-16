@@ -1,0 +1,69 @@
+{
+  "confirmed": "2026-11-03",
+  "target": "Figure 9(a-c), object detection, DDS vs AWStream",
+  "phases": [
+    "GT/MPEG/DDS functional run",
+    "AWStream comparison",
+    "larger original datasets"
+  ],
+  "manager": "uv",
+  "original_model_and_method_first": true,
+  "gpu": "Host GPU confirmed usable by user; sandbox visibility is not a driver fault",
+  "deadline": null,
+  "paid_cloud": false,
+  "data": "Author trafficcam_1 PNGs first; report unavailability before any substitution",
+  "weights": "Search alternate trusted source; report before using an unverified replacement",
+  "extension": "client enhancement only after baseline reproduction",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "implementation_started": "2026-11-03",
+  "last_updated": "2026-11-06",
+  "data_download_verified": true,
+  "uv_environment_created": true,
+  "tensorflow_import_verified": "1.14.0",
+  "runtime_libraries": {
+    "cuda": "10.0.130",
+    "cudnn": "7.6.5",
+    "cudnn_differs_from_tf_test_matrix_7_4": true
+  },
+  "gpu_smoke_verified": true,
+  "gpu_smoke_scope": "TF1.14 GPU matmul and conv2d passed on RTX3080; full graph validation recorded separately",
+  "model_choice_clarification": "2026-11-04: user clarified reproduction means using pretrained model and following author experimental steps. Use fixed official FasterRCNN-ResNet101 checkpoint, validate DDS tensors; byte-identical author model is not a prerequisite.",
+  "fixed_pretrained_model_adopted": true,
+  "first_protocol_trial": "15 original frames on CPU passed GT/MPEG/DDS",
+  "full_model_gpu_status": "TF1.14 failed; TF2.10.1 same graph passed with NVIDIA_TF32_OVERRIDE=0; see TF210_TRIAL.md",
+  "new_gpu_runtime_decision": "2026-11-04 user explicitly approved testing newer environment",
+  "new_gpu_runtime_target": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "model": "same frozen graph; no retraining",
+    "NVIDIA_TF32_OVERRIDE": "0"
+  },
+  "new_gpu_runtime_verified": true,
+  "new_gpu_protocol_trial": "15 original frames on GPU passed GT/MPEG/DDS; exact bytes and rounded examine.py F1 equal to TF1.14 CPU",
+  "full306_gpu_protocol_verified": true,
+  "full306_record": "full306_run_record.json",
+  "quality_profile": "Two canonical Traffic, one600-frame Dashcam and13 replacement Drone profiles validated,24 configs each; native AWStream comparison recorded separately.",
+  "second_author_sample": "trafficcam_2: 60 canonical PNGs, GT/MPEG/DDS and 24 quality configurations validated",
+  "independent_repeat": "306 frames: all four output SHA256s identical in a fresh run",
+  "original_source_reacquisition": "7HaJArMDKgI first600 seconds/600 native4K frames: protocol and24 configurations validated; remaining eight of the frozen nine city-drive author URLs are being acquired. Original final clip mapping unverified.",
+  "original_source_gaps": "Unavailable original URLs, a currently live source with missing historical recording, and incomplete Drone sequence mapping; user informed, no unrelated replacement",
+  "replacement_video_authorization": {
+    "date": "2026-11-05",
+    "user_answer": "允許替代影片，另標為變更資料的復現",
+    "policy": "Prefer retrievable original sources; replace unavailable sources with documented same-genre public videos. Fix sources, clip boundaries, sampling and evaluation before outcome-based selection; label results as changed-data reproduction."
+  },
+  "replacement_drone": "13 fixed VisDrone VID test-dev sequences,219 stride24 frames, protocol and24configurations each validated; task adapter follows author persons COCO[1,2,4] and documents empty-metric policy.",
+  "replacement_traffic": "Five fixed CDnet input sequences,1247 frames, CRC and frame hashes validated; GPU protocol and profiles running after Drone batch completed.",
+  "awstream_native_scope": "Original native controller and six other core files byte-identical; real receiver size/config trace replay with fixed60s warmup, full-clip offline profiles, accelerated15-frame segment clock and futures opt-level0 compatibility setting. This does not recover DDS authors unpublished final selection or reproduce physical network conditions.",
+  "main_comparison": {
+    "status": "user_confirmed",
+    "recorded_utc": "2026-11-05T16:48:55.186530+00:00",
+    "user_answer": "採用全部 24 組品質曲線，另列達到 DDS F1 的最省流量靜態基準；明確標為替代比較，達不到者記缺值（建議）",
+    "baseline": "Minimum measured media bytes among all24 fixed full-frame configurations whose exact unrounded F1 is at least the per-clip DDS F1; null if unattained or DDS target undefined",
+    "scope": "User-authorized replacement main comparison; do not call it the original AWStream Figure9 selection. Retain every clip and all24 curves. Native AWStream trace replay remains supplementary.",
+    "tie_break": "Minimum bytes, then highest F1, then deterministic resolution/QP/method order",
+    "no_interpolation": true
+  }
+}

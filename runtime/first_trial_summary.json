@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-04",
+  "status": "CPU protocol smoke passed, GPU full graph not yet valid",
+  "device": "CPU",
+  "sample": "author trafficcam_1 frames 0..14 (15 frames), subset of 306 downloaded originals",
+  "model": "official faster_rcnn_resnet101_coco_2018_01_28",
+  "graph_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "evaluation": "upstream examine.py, vehicle, IoU 0.3, GT conf 0.3, prediction conf 0.5, maximum box area 0.04",
+  "results": [
+    {
+      "method": "trafficcam_1_first15_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 146945,
+      "F1_from_author_examine": 0.87
+    },
+    {
+      "method": "trafficcam_1_first15_mpeg_0.8_26",
+      "total_bytes": 397116,
+      "F1_from_author_examine": 0.906
+    },
+    {
+      "method": "trafficcam_1_first15_mpeg_0.8_36",
+      "total_bytes": 97466,
+      "F1_from_author_examine": 0.856
+    }
+  ],
+  "limitations": [
+    "Not full Figure 9 reproduction",
+    "MPEG is not AWStream",
+    "No latency or GPU benchmark claim",
+    "Different F1 thresholds from inline play_video.py stats",
+    "FFmpeg 9 vsync CLI compatibility adapter used; upstream algorithm code unchanged"
+  ]
+}

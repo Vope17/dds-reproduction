@@ -1,0 +1,168 @@
+2026-11-05 15:49:21.801 INFO:awstream::client: conected to server: 127.0.0.1:58065
+2026-11-05 15:49:21.835 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:21.840 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:21.869 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:21.874 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:21.901 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:21.902 INFO:awstream::controller: queued: 31 kbytes, rate: 2533.5 kbps, latency: 100.0 ms
+2026-11-05 15:49:21.907 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:21.934 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:21.939 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:21.967 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:21.972 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.000 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.002 INFO:awstream::controller: queued: 31 kbytes, rate: 5067.0 kbps, latency: 50.0 ms
+2026-11-05 15:49:22.002 INFO:awstream::adaptation: state: Startup, signal: QueueCongest(4560.336, 50.0), max?: true
+2026-11-05 15:49:22.002 INFO:awstream::adaptation: state: Startup, action: NoOp
+2026-11-05 15:49:22.006 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.033 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.038 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.066 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.071 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.099 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.102 INFO:awstream::controller: queued: 31 kbytes, rate: 6333.8 kbps, latency: 40.0 ms
+2026-11-05 15:49:22.102 INFO:awstream::adaptation: state: Startup, signal: QueueCongest(5700.42, 40.0), max?: true
+2026-11-05 15:49:22.102 INFO:awstream::adaptation: state: Startup, action: NoOp
+2026-11-05 15:49:22.104 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.132 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.137 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.165 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.170 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.198 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.202 INFO:awstream::controller: queued: 31 kbytes, rate: 6967.2 kbps, latency: 36.4 ms
+2026-11-05 15:49:22.202 INFO:awstream::adaptation: state: Startup, signal: QueueCongest(6270.462, 36.36363636363636), max?: true
+2026-11-05 15:49:22.202 INFO:awstream::adaptation: state: Startup, action: NoOp
+2026-11-05 15:49:22.203 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.231 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.236 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.264 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.270 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.297 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.302 INFO:awstream::controller: queued: 31 kbytes, rate: 7283.9 kbps, latency: 34.8 ms
+2026-11-05 15:49:22.302 INFO:awstream::adaptation: state: Startup, signal: QueueCongest(6555.483, 34.78260869565217), max?: true
+2026-11-05 15:49:22.302 INFO:awstream::adaptation: state: Startup, action: NoOp
+2026-11-05 15:49:22.303 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.330 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.335 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.366 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.391 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.396 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.402 INFO:awstream::controller: queued: 31 kbytes, rate: 7442.2 kbps, latency: 34.0 ms
+2026-11-05 15:49:22.402 INFO:awstream::adaptation: state: Startup, signal: QueueCongest(6697.9935000000005, 34.04255319148936), max?: true
+2026-11-05 15:49:22.402 INFO:awstream::adaptation: state: Degrade, action: AdjustConfig(6697.9935000000005)
+2026-11-05 15:49:22.402 INFO:awstream::client: adjust config, level: None, rate: 6697.9935000000005
+2026-11-05 15:49:22.403 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.431 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.454 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.464 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.477 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.495 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.502 INFO:awstream::controller: queued: 31 kbytes, rate: 7521.4 kbps, latency: 33.7 ms
+2026-11-05 15:49:22.502 INFO:awstream::adaptation: state: Degrade, signal: QueueCongest(6769.24875, 33.68421052631579), max?: true
+2026-11-05 15:49:22.502 INFO:awstream::adaptation: state: Degrade, action: AdjustConfig(6769.24875)
+2026-11-05 15:49:22.502 INFO:awstream::client: adjust config, level: None, rate: 6769.24875
+2026-11-05 15:49:22.507 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.530 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.549 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.562 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.569 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.595 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.602 INFO:awstream::controller: queued: 31 kbytes, rate: 7561.0 kbps, latency: 33.5 ms
+2026-11-05 15:49:22.602 INFO:awstream::adaptation: state: Degrade, signal: QueueCongest(6804.876375, 33.50785340314136), max?: true
+2026-11-05 15:49:22.602 INFO:awstream::adaptation: state: Degrade, action: AdjustConfig(6804.876375)
+2026-11-05 15:49:22.602 INFO:awstream::client: adjust config, level: None, rate: 6804.876375
+2026-11-05 15:49:22.619 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.628 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.637 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.662 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.677 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.695 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.702 INFO:awstream::controller: queued: 31 kbytes, rate: 7580.8 kbps, latency: 33.4 ms
+2026-11-05 15:49:22.702 INFO:awstream::adaptation: state: Degrade, signal: QueueCongest(6822.6901875, 33.42036553524804), max?: true
+2026-11-05 15:49:22.702 INFO:awstream::adaptation: state: Degrade, action: AdjustConfig(6822.6901875)
+2026-11-05 15:49:22.702 INFO:awstream::client: adjust config, level: None, rate: 6822.6901875
+2026-11-05 15:49:22.702 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.727 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.737 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.761 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.779 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.792 INFO:awstream::socket: complete sending item with size 58
+2026-11-05 15:49:22.793 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.800 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.802 INFO:awstream::controller: queued: 0 kbytes, rate: 8859.7 kbps, latency: 0.0 ms
+2026-11-05 15:49:22.826 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.845 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.858 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.866 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.892 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.902 INFO:awstream::controller: queued: 31 kbytes, rate: 6963.4 kbps, latency: 36.4 ms
+2026-11-05 15:49:22.902 INFO:awstream::adaptation: state: Degrade, signal: QueueCongest(6267.052546875, 36.38341920616226), max?: true
+2026-11-05 15:49:22.902 INFO:awstream::adaptation: state: Degrade, action: AdjustConfig(6267.052546875)
+2026-11-05 15:49:22.902 INFO:awstream::client: adjust config, level: None, rate: 6267.052546875
+2026-11-05 15:49:22.903 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.926 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.937 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.958 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:22.969 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:22.992 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.002 INFO:awstream::controller: queued: 31 kbytes, rate: 7282.0 kbps, latency: 34.8 ms
+2026-11-05 15:49:23.002 INFO:awstream::adaptation: state: Degrade, signal: QueueCongest(6553.7782734375005, 34.791656123636855), max?: true
+2026-11-05 15:49:23.002 INFO:awstream::adaptation: state: Degrade, action: AdjustConfig(6553.7782734375005)
+2026-11-05 15:49:23.002 INFO:awstream::client: adjust config, level: None, rate: 6553.7782734375005
+2026-11-05 15:49:23.007 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.024 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.034 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.058 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.079 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.089 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.094 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.102 INFO:awstream::controller: queued: 0 kbytes, rate: 8708.0 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.122 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.126 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.155 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.159 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.188 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.193 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.202 INFO:awstream::controller: queued: 0 kbytes, rate: 8154.3 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.221 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.226 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.254 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.258 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.287 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.292 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.302 INFO:awstream::controller: queued: 0 kbytes, rate: 7877.4 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.320 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.324 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.353 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.357 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.386 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.390 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.402 INFO:awstream::controller: queued: 0 kbytes, rate: 7739.0 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.419 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.424 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.452 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.457 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.485 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.490 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.502 INFO:awstream::controller: queued: 0 kbytes, rate: 7669.8 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.518 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.523 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.551 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.556 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.584 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.589 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.602 INFO:awstream::controller: queued: 0 kbytes, rate: 7635.2 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.617 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.621 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.650 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.654 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.683 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.688 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.702 INFO:awstream::controller: queued: 0 kbytes, rate: 7617.9 kbps, latency: 0.0 ms
+2026-11-05 15:49:23.716 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.721 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.749 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.754 INFO:awstream::socket: complete sending item with size 31669
+2026-11-05 15:49:23.782 INFO:awstream::socket: complete sending item with size 58
+2026-11-05 15:49:23.782 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:49:23.787 INFO:awstream::socket: complete sending item with size 31669

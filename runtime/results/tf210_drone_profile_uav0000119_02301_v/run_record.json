@@ -1,0 +1,521 @@
+{
+  "started_utc": "2026-11-05T15:21:59.502711+00:00",
+  "status": "validated",
+  "trial": "tf210_drone_profile_uav0000119_02301_v",
+  "frames": 8,
+  "source_video": "replacement_drone_uav0000119_02301_v_stride24",
+  "argv": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_recorded_trial.py",
+    "--trial",
+    "tf210_drone_profile_uav0000119_02301_v",
+    "--frames",
+    "8",
+    "--source-video",
+    "replacement_drone_uav0000119_02301_v_stride24",
+    "--data-root",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+    "--target-label",
+    "persons",
+    "--profile-from",
+    "tf210_drone_uav0000119_02301_v",
+    "--timeout-seconds",
+    "7200"
+  ],
+  "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "target_label": "persons",
+  "target_coco_ids": [
+    1,
+    2,
+    4
+  ],
+  "python_executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-glibc2.44",
+  "tensorflow": "2.10.1",
+  "runtime_library_manifest": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "packages": [
+      {
+        "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "verified_published_digest": {
+          "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+        },
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+        "bytes": 661187277
+      },
+      {
+        "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "verified_published_digest": {
+          "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+        },
+        "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+        "bytes": 665609758
+      }
+    ]
+  },
+  "precision_environment": {
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "requirements_lock_sha256": "92c26c32b2b1a74bb04e3928316a66e26a185ae5dee86d001993327ace52892e",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "upstream_tracked_diff": "",
+  "steps": [
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/prepare_cpu_trial.py",
+        "--trial",
+        "tf210_drone_profile_uav0000119_02301_v",
+        "--frames",
+        "8",
+        "--source-video",
+        "replacement_drone_uav0000119_02301_v_stride24",
+        "--target-label",
+        "persons",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime",
+      "log": "prepare.log",
+      "started_utc": "2026-11-05T15:21:59.650752+00:00",
+      "ended_utc": "2026-11-05T15:21:59.708027+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "timeout",
+        "7200s",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "entrance.py"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_drone_profile_uav0000119_02301_v/workspace",
+      "log": "protocol.log",
+      "started_utc": "2026-11-05T15:21:59.745754+00:00",
+      "ended_utc": "2026-11-05T15:25:32.681879+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "examine.py",
+        "replacement_drone_uav0000119_02301_v_stride24_first8",
+        "results",
+        "stats"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/results/tf210_drone_profile_uav0000119_02301_v/workspace",
+      "log": "evaluation.txt",
+      "started_utc": "2026-11-05T15:25:32.682196+00:00",
+      "ended_utc": "2026-11-05T15:25:32.878593+00:00",
+      "returncode": 0
+    }
+  ],
+  "scope": "Derived source dataset; original/replacement provenance is recorded in trial_manifest.json; not canonical author PNGs or the full Figure 9",
+  "recorder_sha256": "89eda80ce71ca0afb5863f2a79ba40254b44095a00926f6fea065fe535cb467b",
+  "preparation_script_sha256": "08cfbec3ce56a9452d8da87e85e50225dc43fa8106e864d10942b09c38fed565",
+  "derived_data_root": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/author-data",
+  "source_provenance_sha256": "8496cb1cbbfe1848c05e87e0deeb632524427e9bd64077a6b8c3c1d01360fa0f",
+  "task_adapter_sha256": "2e8169adffe9eecd6a795696dea71b4a43f6c289801bdc63b2eeda5c0793bd0c",
+  "reused_from": {
+    "trial": "tf210_drone_uav0000119_02301_v",
+    "run_record_sha256": "16f44bc9c5ee9ce4e044b1534ec480ea3d8f78f0da81a48108ef62adb6276c75",
+    "outputs": [
+      {
+        "method": "replacement_drone_uav0000119_02301_v_stride24_first8_gt",
+        "total_bytes": 564857,
+        "base_bytes": 564857,
+        "second_phase_bytes": 0,
+        "frame_count": 8,
+        "first_frame": 0,
+        "last_frame": 7,
+        "output_sha256": "9b946a9a56be2f54ef20813f438a3bd9f6dbdafc55694469065a0c0d304e9e53",
+        "result_rows": 876
+      },
+      {
+        "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_36",
+        "total_bytes": 102024,
+        "base_bytes": 102024,
+        "second_phase_bytes": 0,
+        "frame_count": 8,
+        "first_frame": 0,
+        "last_frame": 7,
+        "output_sha256": "d5f2bd0d5722752baa281e25985d26a8cb4ac854560ba9e9f5268cc241745db2",
+        "result_rows": 758,
+        "F1_from_author_examine": 0.483
+      },
+      {
+        "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_26",
+        "total_bytes": 335457,
+        "base_bytes": 335457,
+        "second_phase_bytes": 0,
+        "frame_count": 8,
+        "first_frame": 0,
+        "last_frame": 7,
+        "output_sha256": "761a296c9fe9fb4650bc182870a30aa0b8bbfecc7971301eec6774265c96f17e",
+        "result_rows": 843,
+        "F1_from_author_examine": 0.722
+      },
+      {
+        "method": "replacement_drone_uav0000119_02301_v_stride24_first8_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+        "total_bytes": 195708,
+        "base_bytes": 102024,
+        "second_phase_bytes": 93684,
+        "frame_count": 8,
+        "first_frame": 0,
+        "last_frame": 7,
+        "output_sha256": "cd29cbb26cad757a165771160ed3d36ea137421f26bab80ef7f03e4331663924",
+        "result_rows": 129,
+        "F1_from_author_examine": 0.625
+      }
+    ]
+  },
+  "profile_scope": "DDS paper section 5.1 resolution/QP grid in stable-network MPEG mode; configuration profile only, not the full AWStream runtime or a verified author selection policy",
+  "profile_grid": {
+    "method": "mpeg",
+    "low_resolution": [
+      0.8,
+      0.7,
+      0.5
+    ],
+    "low_qp": [
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ]
+  },
+  "configuration_sha256": "9af9a325e326bb77ff54a6b7177b0898348ab49a2825cb8a1cbb0104bf1732aa",
+  "data_manifest_sha256": "70c395e232ffda4ec68b949ba33639329e2f2a6d53c1f35d72f8bcf9cae44366",
+  "ffmpeg_adapter_sha256": "06369a1ebbed1e549c658908b28b2461f6d6d1ba3388397802084b3e730890c8",
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu_devices_created": 22,
+  "dds_second_phase_used": true,
+  "dds_requested_regions_in_new_log": 0,
+  "measurements": [
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_gt",
+      "total_bytes": 564857,
+      "base_bytes": 564857,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "9b946a9a56be2f54ef20813f438a3bd9f6dbdafc55694469065a0c0d304e9e53",
+      "result_rows": 876
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_36",
+      "total_bytes": 102024,
+      "base_bytes": 102024,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "d5f2bd0d5722752baa281e25985d26a8cb4ac854560ba9e9f5268cc241745db2",
+      "result_rows": 758,
+      "F1_from_author_examine": 0.483
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_26",
+      "total_bytes": 335457,
+      "base_bytes": 335457,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "761a296c9fe9fb4650bc182870a30aa0b8bbfecc7971301eec6774265c96f17e",
+      "result_rows": 843,
+      "F1_from_author_examine": 0.722
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 195708,
+      "base_bytes": 102024,
+      "second_phase_bytes": 93684,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "cd29cbb26cad757a165771160ed3d36ea137421f26bab80ef7f03e4331663924",
+      "result_rows": 129,
+      "F1_from_author_examine": 0.625
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_26",
+      "total_bytes": 270987,
+      "base_bytes": 270987,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "97b999bf107c98c5e335f12783feee99abe44b9e893afacd58b5b28fc93563f0",
+      "result_rows": 839,
+      "F1_from_author_examine": 0.649
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_26",
+      "total_bytes": 187837,
+      "base_bytes": 187837,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "c738231c8ed588cefb4ba043f0725ae76bbba61fc9f86f9383301a4ccc4b395a",
+      "result_rows": 809,
+      "F1_from_author_examine": 0.629
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_28",
+      "total_bytes": 264512,
+      "base_bytes": 264512,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "7876fe3e3058bb599463aee0e109d340c403be50bd079094a50e6e142c9c6dfc",
+      "result_rows": 825,
+      "F1_from_author_examine": 0.606
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_28",
+      "total_bytes": 213574,
+      "base_bytes": 213574,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "e6ddea521d17a3874edbaa93ffb74d30975fb29a38bf4c434904e964af8f8dce",
+      "result_rows": 811,
+      "F1_from_author_examine": 0.667
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_28",
+      "total_bytes": 149204,
+      "base_bytes": 149204,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "c0df8ad02806d964338c469acaace81c2d40c1331831c6708def01e1f2f790bb",
+      "result_rows": 767,
+      "F1_from_author_examine": 0.606
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_30",
+      "total_bytes": 209348,
+      "base_bytes": 209348,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "e4566308528f36caa727b1728a156b08f56401f0ab310211525b6941e749cea7",
+      "result_rows": 830,
+      "F1_from_author_examine": 0.743
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_30",
+      "total_bytes": 168735,
+      "base_bytes": 168735,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "e446144862f5c4a5d56422050fb507c1d92972daeeff3fb19d5ba538eceae12c",
+      "result_rows": 817,
+      "F1_from_author_examine": 0.706
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_30",
+      "total_bytes": 117868,
+      "base_bytes": 117868,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "a56666a12c1038afbafff534105b178cb3ff76d2cbd4de29747e4abd57c7adf5",
+      "result_rows": 763,
+      "F1_from_author_examine": 0.649
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_32",
+      "total_bytes": 164757,
+      "base_bytes": 164757,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "53c6078750f51884ab2c4453de546a5075f7df158b1584843e1e83f364c677be",
+      "result_rows": 817,
+      "F1_from_author_examine": 0.789
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_32",
+      "total_bytes": 132857,
+      "base_bytes": 132857,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "4e3beb3aa7bc15306b18d805ee14ae63e40ef4d4c94fcaf19469c9c9865edeb2",
+      "result_rows": 787,
+      "F1_from_author_examine": 0.703
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_32",
+      "total_bytes": 92127,
+      "base_bytes": 92127,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "9f73fd6ab47795ecd6b9946626ed49fd1231cfd94305542e5fa999313f161139",
+      "result_rows": 722,
+      "F1_from_author_examine": 0.414
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_34",
+      "total_bytes": 129514,
+      "base_bytes": 129514,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "290b2a55075af96e4ff1e6e10e7bf94e5a489a437dfafba1c1c6d6c69f5643c8",
+      "result_rows": 778,
+      "F1_from_author_examine": 0.667
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_34",
+      "total_bytes": 103864,
+      "base_bytes": 103864,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "159374966015d2dcc8e5be56775fac6294f07d03ef423d88ff651df2a07525e9",
+      "result_rows": 759,
+      "F1_from_author_examine": 0.606
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_34",
+      "total_bytes": 71770,
+      "base_bytes": 71770,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "54ebc9993c335eea63a1949b14f33119ea4553640f4c18703083c4688bb94f8e",
+      "result_rows": 687,
+      "F1_from_author_examine": 0.562
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_36",
+      "total_bytes": 82372,
+      "base_bytes": 82372,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "67bb84368cf5250839dae3c73a5ddfc9ff948e9859cf6d57f7dffa326c684f1a",
+      "result_rows": 735,
+      "F1_from_author_examine": 0.485
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_36",
+      "total_bytes": 55709,
+      "base_bytes": 55709,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "f3d85f875545087f4ed291a9a4926479f90bfa5d7545221afd70a00187dbea7d",
+      "result_rows": 664,
+      "F1_from_author_examine": 0.516
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_38",
+      "total_bytes": 79393,
+      "base_bytes": 79393,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "8610e200626d5a2094cf3aff6de436e89fa113f280cd3b88802bc63564fe456d",
+      "result_rows": 738,
+      "F1_from_author_examine": 0.24
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_38",
+      "total_bytes": 63786,
+      "base_bytes": 63786,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "b72e0c1855ddd3290f447332ce1225e4f1332f5fb31d38480c0f28ea0fbc356b",
+      "result_rows": 686,
+      "F1_from_author_examine": 0.424
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_38",
+      "total_bytes": 42556,
+      "base_bytes": 42556,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "cf1507de57fae9e13ba6ceef0b15125b792da010fb7fe29dd8f0a060ba032829",
+      "result_rows": 614,
+      "F1_from_author_examine": 0.345
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.8_40",
+      "total_bytes": 63542,
+      "base_bytes": 63542,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "929629e792c2de08f81e377db9cec95ee5fc28005da00bb58a31c977d1352b2a",
+      "result_rows": 721,
+      "F1_from_author_examine": 0.364
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.7_40",
+      "total_bytes": 51255,
+      "base_bytes": 51255,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "d239f2612ea26c2389dd80e36c14774a4335e1ba6259424ba11dddc4205cb01a",
+      "result_rows": 652,
+      "F1_from_author_examine": 0.357
+    },
+    {
+      "method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_40",
+      "total_bytes": 33909,
+      "base_bytes": 33909,
+      "second_phase_bytes": 0,
+      "frame_count": 8,
+      "first_frame": 0,
+      "last_frame": 7,
+      "output_sha256": "4abc43c9818c1ab3cc2a75e2fb7c846cad64f930889ad128c730c2fbe98c9f61",
+      "result_rows": 554,
+      "F1_from_author_examine": 0.303
+    }
+  ],
+  "evaluation": "author examine.py: persons, IoU .3, GT conf .3, prediction conf .5, max area .04",
+  "protocol_log_sha256": "c74e10df5db60c187de64eaaf28db55cace54f37580f792030e661cf2578b519",
+  "evaluation_sha256": "a58126f88c7a411ec511522eb681433443353f88eb72b0c45834c4139c443de6",
+  "ended_utc": "2026-11-05T15:25:32.901506+00:00"
+}

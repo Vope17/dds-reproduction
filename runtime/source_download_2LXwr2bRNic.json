@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-11-05T16:40:15.466107+00:00",
+  "status": "download_validated",
+  "source_url": "https://www.youtube.com/watch?v=2LXwr2bRNic",
+  "source_readme_sha256": "db2c28826cac3c39a8327531e872c01c9194ad1944f02510a41bd443d56692e0",
+  "scope": "Original author-listed video, up to first 600 seconds, best available video; no frame sampling or dataset-alias assignment yet",
+  "command": [
+    "timeout",
+    "1800s",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-data/bin/python",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/yt-dlp",
+    "--ignore-config",
+    "--no-cache-dir",
+    "--no-playlist",
+    "--socket-timeout",
+    "20",
+    "--retries",
+    "2",
+    "--extractor-retries",
+    "1",
+    "--js-runtimes",
+    "node",
+    "--abort-on-unavailable-fragments",
+    "--write-info-json",
+    "--match-filters",
+    "!is_live",
+    "--download-sections",
+    "*0-600",
+    "-f",
+    "bestvideo/best",
+    "-o",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/2LXwr2bRNic/%(id)s.%(ext)s",
+    "--print",
+    "after_move:filepath",
+    "https://www.youtube.com/watch?v=2LXwr2bRNic"
+  ],
+  "python": "3.14.9 (main, Nov  2 2026, 12:21:11) [GCC 16.2.1 20260810]",
+  "yt_dlp_version": "2026.10.26",
+  "yt_dlp_sha256": "e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3",
+  "returncode": 0,
+  "output": "downloads/author_videos/2LXwr2bRNic/2LXwr2bRNic.mp4",
+  "bytes": 240868858,
+  "sha256": "39c48467cb7437c405312eb1fb2c669bdf722e809a4735fbbdd6bb86290e4d60",
+  "ffprobe_command": [
+    "ffprobe",
+    "-v",
+    "error",
+    "-select_streams",
+    "v:0",
+    "-show_entries",
+    "stream=codec_name,width,height,r_frame_rate:format=duration,size",
+    "-of",
+    "json",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/2LXwr2bRNic/2LXwr2bRNic.mp4"
+  ],
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "format": {
+      "duration": "600.066133",
+      "size": "240868858"
+    }
+  },
+  "expected_clip_duration": 600,
+  "source_metadata_sha256": "b24e4b9be763bb121339d93fb99b1680c9df84470ef597afa0103c5c524109f6",
+  "source_metadata": {
+    "id": "2LXwr2bRNic",
+    "title": "Driving Through (M\u00fcnchen) Munich Germany",
+    "duration": 2612,
+    "upload_date": "20131124",
+    "is_live": false,
+    "was_live": false,
+    "live_status": "not_live"
+  },
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ended_utc": "2026-11-05T16:45:03.694502+00:00"
+}

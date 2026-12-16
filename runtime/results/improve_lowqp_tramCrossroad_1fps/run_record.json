@@ -1,0 +1,28 @@
+{
+ "sequence": "tramCrossroad_1fps",
+ "genre": "Traffic",
+ "video": "replacement_traffic_cdnet_tramCrossroad_1fps_first600",
+ "trial": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/improve_lowqp_tramCrossroad_1fps",
+ "code_from": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_cdnet_tramCrossroad_1fps",
+ "configuration_sha256": "973ddf0203ec5ba6371de8b741cc05fec0b662a13d5bf7a896d4b2836311b686",
+ "low_qps": [
+  38,
+  40
+ ],
+ "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+ "started_utc": "2026-12-01T16:35:14.124732+00:00",
+ "exit_code": 0,
+ "ended_utc": "2026-12-01T16:37:50.597349+00:00",
+ "log_sha256": "309cec24baaddcec8fc1a436219d604e3dadbb4b728d8071ece272b3ced19ab0",
+ "outputs": {
+  "38": {
+   "name": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "3bfa19f835182330cb945142ab9fff4bfb767cbaf7d24ff94facca4af9a3ca47"
+  },
+  "40": {
+   "name": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "37c84b42d28ff378dd049fd70aaf855369e27a5c37b283069439c0c304b9840f"
+  }
+ },
+ "status": "ok"
+}

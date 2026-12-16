@@ -1,0 +1,36 @@
+{
+  "target_label": "vehicle",
+  "coco_ids": [
+    3,
+    6,
+    7,
+    8
+  ],
+  "scope": "Change task label only; preserve model, ROI logic and matching. Guard undefined divisions: F1 is null when both reference and prediction have no qualifying targets.",
+  "files": [
+    {
+      "source": "backend/server.py",
+      "source_sha256": "4d7711f764710d242ac9bc8b10d48cb888e1967f00882403fabc9b83f6fe3fc1",
+      "adapted_sha256": "cdd341e28fb7a36f804bd1ecac7b3f32c4b649a62310554da5716da362a30a46",
+      "patch": "--- upstream/backend/server.py\n+++ trial/backend/server.py\n@@ -26,7 +26,7 @@\n         self.nframes = nframes\n         self.last_requested_regions = None\n \n-        self.logger.info(\"Server started\")\n+        self.logger.info(\"Server started (target=vehicle; source=%s)\", __file__)\n \n     def reset_state(self, nframes):\n         self.curr_fid = 0\n"
+    },
+    {
+      "source": "dds_utils.py",
+      "source_sha256": "c76efd4745235b98e1c4418c888c5ec92f8767df3638b62589bd5cc3b31c7cf7",
+      "adapted_sha256": "92ae159853b1cbb8294800185d70fe8d88bfd66674dd5bad9a049430f0a93bcc",
+      "patch": "--- upstream/dds_utils.py\n+++ trial/dds_utils.py\n@@ -818,9 +818,9 @@\n     fn = sum(fn_list)\n     count = sum(count_list)\n     return (tp, fp, fn, count,\n-            round(tp/(tp+fp), 3),\n-            round(tp/(tp+fn), 3),\n-            round((2.0*tp/(2.0*tp+fp+fn)), 3))\n+            (round(tp/(tp+fp), 3) if (tp+fp) else 0.0),\n+            (round(tp/(tp+fn), 3) if (tp+fn) else 0.0),\n+            (round((2.0*tp/(2.0*tp+fp+fn)), 3) if (2.0*tp+fp+fn) else None))\n \n \n def write_stats_txt(fname, vid_name, config, f1, stats,\n"
+    },
+    {
+      "source": "workspace/examine.py",
+      "source_sha256": "157bd94314a0a73ea9e5902d3aeac481d5659ebb1d58ef8998e64c10d2fe5f29",
+      "adapted_sha256": "54616f16fd2c5fc42f56eec908e3f55aa3fbac987e305d3c64a757f7d1f6dfd6",
+      "patch": "--- upstream/workspace/examine.py\n+++ trial/workspace/examine.py\n@@ -154,7 +154,7 @@\n \tfp = sum(fp_list)\n \tfn = sum(fn_list)\n \tcount = sum(count_list)\n-\treturn tp, fp, fn, count, round(tp/(tp+fp),3), round(tp/(tp+fn),3), round((2.0*tp/(2.0*tp+fp+fn)),3)\n+\treturn tp, fp, fn, count, (round(tp/(tp+fp),3) if (tp+fp) else 0.0), (round(tp/(tp+fn),3) if (tp+fn) else 0.0), (round((2.0*tp/(2.0*tp+fp+fn)),3) if (2.0*tp+fp+fn) else None)\n \n fname_to_size = parse_stats(stats_file)\n MAX_FID = -1\n"
+    },
+    {
+      "source": "play_video.py",
+      "source_sha256": "3d1b10e2d93f07687478b5340e24d849189a81f976d6b2465aa1c42bb3c8b665",
+      "adapted_sha256": "3d1b10e2d93f07687478b5340e24d849189a81f976d6b2465aa1c42bb3c8b665",
+      "patch": ""
+    }
+  ]
+}

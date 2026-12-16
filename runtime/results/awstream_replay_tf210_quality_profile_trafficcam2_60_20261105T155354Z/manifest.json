@@ -1,0 +1,333 @@
+{
+  "status": "validated",
+  "profile_trial": "tf210_quality_profile_trafficcam2_60",
+  "frames": 60,
+  "profile_run_record_sha256": "b05fee089e7d0b9fac73add5c158f56092f6859579dc9fe52239e2b967beffef",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "15bac7229c7ba10aee7d9cf004d7cc2e18c0de9ca5e559e0eb667d5d6795c98b",
+  "batch_size": 15,
+  "segment_intervals": [
+    [
+      0,
+      15
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      30,
+      45
+    ],
+    [
+      45,
+      60
+    ]
+  ],
+  "segment_count": 4,
+  "target_label": "vehicle",
+  "native_tick_ms": 33,
+  "replay_protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "evaluator_sha256": "157bd94314a0a73ea9e5902d3aeac481d5659ebb1d58ef8998e64c10d2fe5f29",
+  "log_sources": {
+    "results/tf210_quality_profile_trafficcam2_60/protocol.log": "08665acee1f26aa20573799e921cfb5336a37da545036230147f22db71573e3e",
+    "results/tf210_gpu_trafficcam2_all60/protocol.log": "e652a7819c8fc7687285e0956e2c6ccf9256438cea84a4cb5fbde3a820a28d8c"
+  },
+  "frontier": [
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_40",
+      "total_bytes": 119075,
+      "base_bytes": 119075,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "53245c26cc02ba62cd742ddc21586a48a82de50f32de6aed66bb51d7797c8e2f",
+      "result_rows": 7048,
+      "F1_from_author_examine": 0.8,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.7995090016366612,
+      "profile_accuracy": 0.7995090016366612,
+      "segment_bytes": [
+        30440,
+        30249,
+        29643,
+        28743
+      ],
+      "segment_counts": [
+        [
+          226,
+          10,
+          109
+        ],
+        [
+          258,
+          4,
+          114
+        ],
+        [
+          241,
+          5,
+          130
+        ],
+        [
+          252,
+          3,
+          115
+        ]
+      ]
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_38",
+      "total_bytes": 152734,
+      "base_bytes": 152734,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "3ee5a5d0148c3f70819983cf1b14fd7c8b9b084c1c5fe2a49a7f131341ba5248",
+      "result_rows": 7073,
+      "F1_from_author_examine": 0.82,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.8203883495145631,
+      "profile_accuracy": 0.8203883495145631,
+      "segment_bytes": [
+        38976,
+        38615,
+        38265,
+        36878
+      ],
+      "segment_counts": [
+        [
+          235,
+          4,
+          101
+        ],
+        [
+          281,
+          4,
+          90
+        ],
+        [
+          253,
+          1,
+          115
+        ],
+        [
+          245,
+          5,
+          124
+        ]
+      ]
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_40",
+      "total_bytes": 171724,
+      "base_bytes": 171724,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "6ce662b52fe51d925d3612e2ce1f1c7322de29ecd09da3e8365bb5c958512153",
+      "result_rows": 7167,
+      "F1_from_author_examine": 0.829,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 896,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.8288577154308617,
+      "profile_accuracy": 0.8288577154308617,
+      "segment_bytes": [
+        43512,
+        43869,
+        42660,
+        41683
+      ],
+      "segment_counts": [
+        [
+          263,
+          9,
+          73
+        ],
+        [
+          272,
+          1,
+          101
+        ],
+        [
+          236,
+          1,
+          132
+        ],
+        [
+          263,
+          1,
+          109
+        ]
+      ]
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_38",
+      "total_bytes": 212517,
+      "base_bytes": 212517,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "e78122e5cd4b446ca2a939b9b9682245b6024e064f166ce0bb377d377b54345a",
+      "result_rows": 7249,
+      "F1_from_author_examine": 0.847,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 896,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.8471615720524017,
+      "profile_accuracy": 0.8471615720524017,
+      "segment_bytes": [
+        53749,
+        54162,
+        53027,
+        51579
+      ],
+      "segment_counts": [
+        [
+          248,
+          2,
+          86
+        ],
+        [
+          289,
+          6,
+          84
+        ],
+        [
+          258,
+          2,
+          112
+        ],
+        [
+          272,
+          5,
+          88
+        ]
+      ]
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_34",
+      "total_bytes": 341012,
+      "base_bytes": 341012,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "fc22a00eafb3fddaf676c3ffec3346c2d9e39945d5aebeaa17ff80293cfc1be1",
+      "result_rows": 7349,
+      "F1_from_author_examine": 0.861,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 896,
+        "skip": 0,
+        "quant": 34
+      },
+      "exact_F1": 0.861132660977502,
+      "profile_accuracy": 0.861132660977502,
+      "segment_bytes": [
+        86374,
+        86618,
+        85667,
+        82353
+      ],
+      "segment_counts": [
+        [
+          274,
+          13,
+          61
+        ],
+        [
+          305,
+          5,
+          68
+        ],
+        [
+          261,
+          2,
+          110
+        ],
+        [
+          270,
+          6,
+          93
+        ]
+      ]
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_32",
+      "total_bytes": 521103,
+      "base_bytes": 521103,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "a2b8fcc507de9515feb1fe7a8fd3fc0a1c65185329448fcd173388a306331792",
+      "result_rows": 7359,
+      "F1_from_author_examine": 0.861,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 1024,
+        "skip": 0,
+        "quant": 32
+      },
+      "exact_F1": 0.8614551083591331,
+      "profile_accuracy": 0.8614551083591331,
+      "segment_bytes": [
+        132137,
+        131622,
+        131290,
+        126054
+      ],
+      "segment_counts": [
+        [
+          260,
+          1,
+          76
+        ],
+        [
+          285,
+          4,
+          88
+        ],
+        [
+          273,
+          1,
+          102
+        ],
+        [
+          295,
+          9,
+          77
+        ]
+      ]
+    }
+  ],
+  "all_configuration_count": 24,
+  "csv_sha256": {
+    "profile.csv": "cd9d92264ed0ae2b987b9602685ada63621d47c03e49928ec59431fd29180fce",
+    "source.csv": "d68383d3f88407269a05b930305cdf05bc4e642f40db11bed4f69fe6cd2774cd",
+    "stat.csv": "10275f7c45b4a4e599d925fdf33b244d607fcb2fb46dcb688319366d5785517c"
+  },
+  "empty_accuracy_policy": "Undefined accuracy is retained as null; native unused profile accuracy field uses 0 only for control ordering, not a reported perfect F1."
+}

@@ -1,0 +1,803 @@
+{
+  "status": "validated_all_29_basic_protocol_settings",
+  "started_utc": "2026-11-06T17:51:04.193752+00:00",
+  "checked_utc": "2026-11-06T17:51:04.544540+00:00",
+  "command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/audit_protocol_settings.py"
+  ],
+  "python_version": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "counts": {
+    "Traffic": 7,
+    "Dashcam": 9,
+    "Drone": 13
+  },
+  "rows": [
+    {
+      "genre": "Traffic",
+      "sequence": "trafficcam_1",
+      "frames": 306,
+      "target_label": "vehicle",
+      "run_record_sha256": "441d26be5e4139d306171c3ae97679073b565e6ade7581469b1940bd15c41a96",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_gpu_all306",
+      "reuse_chain": [
+        "tf210_gpu_all306"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Traffic",
+      "sequence": "trafficcam_2",
+      "frames": 60,
+      "target_label": "vehicle",
+      "run_record_sha256": "859203f2a96baf9a114b9386f0e4dc18ad04807f584868475b71ff70a59e3252",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_gpu_trafficcam2_all60",
+      "reuse_chain": [
+        "tf210_gpu_trafficcam2_all60"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Traffic",
+      "sequence": "highway",
+      "frames": 71,
+      "target_label": "vehicle",
+      "run_record_sha256": "c2a6e362dd3619cbde19ab826fab5d4b139909e27468e5f2b21ee7c60821bee1",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_cdnet_highway",
+      "reuse_chain": [
+        "tf210_cdnet_highway"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Traffic",
+      "sequence": "traffic",
+      "frames": 66,
+      "target_label": "vehicle",
+      "run_record_sha256": "1fe67c4e4d7a9a5ce38ee51538fa980c2e85540e770a9e5fd34c994c63ceb313",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_cdnet_traffic",
+      "reuse_chain": [
+        "tf210_cdnet_traffic"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Traffic",
+      "sequence": "tramCrossroad_1fps",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "352012b6764836926e7e2509e72fd1acb33ded973e8de45a61a805f7aac2df9d",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_cdnet_tramCrossroad_1fps",
+      "reuse_chain": [
+        "tf210_cdnet_tramCrossroad_1fps"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Traffic",
+      "sequence": "tunnelExit_0_35fps",
+      "frames": 210,
+      "target_label": "vehicle",
+      "run_record_sha256": "8fd9cc4644ac6a128c16987aab837d12f260fcece28be305b4ae3594cc7427a3",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_cdnet_tunnelExit_0_35fps",
+      "reuse_chain": [
+        "tf210_cdnet_tunnelExit_0_35fps"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Traffic",
+      "sequence": "turnpike_0_5fps",
+      "frames": 300,
+      "target_label": "vehicle",
+      "run_record_sha256": "6e4c67c5f8bbe435a69ba23422d8c21706761c0b7235193fd602af5edc3d03c0",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_cdnet_turnpike_0_5fps",
+      "reuse_chain": [
+        "tf210_cdnet_turnpike_0_5fps"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000009_03358_v",
+      "frames": 10,
+      "target_label": "persons",
+      "run_record_sha256": "80f4cf3d7d3d27f69d3f70ccc82baf82585d53c24c3a2f546cf980dd6b5405a6",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000009_03358_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000009_03358_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000073_00600_v",
+      "frames": 14,
+      "target_label": "persons",
+      "run_record_sha256": "2376542e30c80b47d9d0d445e3ce3bbd3f91905d831031f3c3f05f9a873bfffc",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000073_00600_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000073_00600_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000073_04464_v",
+      "frames": 13,
+      "target_label": "persons",
+      "run_record_sha256": "2462e2d0977e4ae8be8e512356cc50ddf7693e5004f7b0f746628d3d68d4fc92",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000073_04464_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000073_04464_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000077_00720_v",
+      "frames": 33,
+      "target_label": "persons",
+      "run_record_sha256": "3ab53650959e0703075c463817ecb43705be720b8fbf199fd64aeb326022e15a",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000077_00720_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000077_00720_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000088_00290_v",
+      "frames": 13,
+      "target_label": "persons",
+      "run_record_sha256": "2dc0dddb07d63b5e5491f7f516e042ba6474ac8ecd4da420b2875092cea76c80",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000088_00290_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000088_00290_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000119_02301_v",
+      "frames": 8,
+      "target_label": "persons",
+      "run_record_sha256": "16f44bc9c5ee9ce4e044b1534ec480ea3d8f78f0da81a48108ef62adb6276c75",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000119_02301_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000119_02301_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000120_04775_v",
+      "frames": 42,
+      "target_label": "persons",
+      "run_record_sha256": "e069b6d0442febd07680b771ae11b07307560a8931ea6ca01a5cdb3f24bebf10",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000120_04775_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000120_04775_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000161_00000_v",
+      "frames": 13,
+      "target_label": "persons",
+      "run_record_sha256": "1a6e8182e166059a0f281f035d941ac3d2e83c70f7e91d702c9d1337e0ad1d21",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000161_00000_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000161_00000_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000188_00000_v",
+      "frames": 11,
+      "target_label": "persons",
+      "run_record_sha256": "bb1398d045660eca0f46dc718d749e8f14bd9f70e8b55d86d6e53e7865deb5ce",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000188_00000_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000188_00000_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000201_00000_v",
+      "frames": 29,
+      "target_label": "persons",
+      "run_record_sha256": "1e2b6f35b7662f8b996dd5f31d0bd33dffe68a12fbf9a05a00b9ab98d5270a18",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000201_00000_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000201_00000_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000249_00001_v",
+      "frames": 15,
+      "target_label": "persons",
+      "run_record_sha256": "9a4f222bb7433f94a62e5958caa4b94044bdbd31891fc964314e5abe8e8d879a",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000249_00001_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000249_00001_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000249_02688_v",
+      "frames": 11,
+      "target_label": "persons",
+      "run_record_sha256": "8eaf071c7f4d1e674ff91a3f807d8313148896376b91d26c908cbd7122e9a83d",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000249_02688_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000249_02688_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Drone",
+      "sequence": "uav0000297_00000_v",
+      "frames": 7,
+      "target_label": "persons",
+      "run_record_sha256": "e4dabedd6d06a8e86eb2220aa035f21d849005ac30028818d712e1c1e58456da",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_drone_uav0000297_00000_v",
+      "reuse_chain": [
+        "tf210_drone_uav0000297_00000_v"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "7HaJArMDKgI",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "dabe3ae5713fc94f3fb8ec9dc1485ba1b460f3c7c6bcff7316e31175d92a122a",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_7HaJArMDKgI_600",
+      "reuse_chain": [
+        "tf210_dashcam_7HaJArMDKgI_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "kOMWAnxKq58",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "4ad245792b632d5b7f531eef980d642ace5223c86204646ce1843e9875ce6ba3",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_kOMWAnxKq58_600",
+      "reuse_chain": [
+        "tf210_dashcam_kOMWAnxKq58_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "Cw0d-nqSNE8",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "bcdfb7da189da913e61fc05ab786a57bb6b487244de09d848300ee1f33a9f2a0",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_Cw0d-nqSNE8_600",
+      "reuse_chain": [
+        "tf210_dashcam_Cw0d-nqSNE8_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "fkps18H3SXY",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "ca00aad545da6904751cdc82019a814c1a9c3d01291ca1d5cd1f0751ae9f1a99",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_fkps18H3SXY_600",
+      "reuse_chain": [
+        "tf210_dashcam_fkps18H3SXY_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "7o5PYCeEo2I",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "f2d156aea7f0fd2c81bc492ae9e2f503422a3e99a417fc595f07129c11f05f5d",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_7o5PYCeEo2I_600",
+      "reuse_chain": [
+        "tf210_dashcam_7o5PYCeEo2I_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "6tyFAtgy4JA",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "a3379290a409679c7908903782658baad0e71c56c83c193db1df6a4d92c3b2c8",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_6tyFAtgy4JA_600",
+      "reuse_chain": [
+        "tf210_dashcam_6tyFAtgy4JA_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "LF22Ybb_pyQ",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "fa3c19fb2d3b0c9a62cef9241c4a6f2dc9238aba3e2ae33c097de02a9442d27f",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_LF22Ybb_pyQ_600",
+      "reuse_chain": [
+        "tf210_dashcam_LF22Ybb_pyQ_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "y1OCipyZefA",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "26885b6ed543f9dc2e50b14cbc6b658cd460a0e3af47cb1efa7bde9edc56985b",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_y1OCipyZefA_600",
+      "reuse_chain": [
+        "tf210_dashcam_y1OCipyZefA_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    },
+    {
+      "genre": "Dashcam",
+      "sequence": "2LXwr2bRNic",
+      "frames": 600,
+      "target_label": "vehicle",
+      "run_record_sha256": "45288b3380b20cbf41de44cd29847e290f678468912d9aca751039452dba9240",
+      "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+      "protocol_trial": "tf210_dashcam_2LXwr2bRNic_600",
+      "reuse_chain": [
+        "tf210_dashcam_2LXwr2bRNic_600"
+      ],
+      "fixed_DDS": {
+        "mode": "emulation",
+        "low_resolution": 0.8,
+        "high_resolution": 0.8,
+        "low_qp": 36,
+        "high_qp": 26,
+        "batch_size": 15,
+        "rpn_enlarge_ratio": 0.0,
+        "prune_score": 0.5,
+        "objfilter_iou": 0.3,
+        "size_obj": 0.01,
+        "enforce_iframes": true
+      },
+      "GT_resolution": 1.0,
+      "GT_qp": 24
+    }
+  ],
+  "generator_sha256": "96de9b7e006471e8f7f8161ab7329df72f52def7acaf3441d07a804feb3a9cdd",
+  "settings_helper_sha256": "6501f7f5e94930d5c3be04574aa31c61778cc739434c2c348db2a2d8f6d7fb80",
+  "scope": "All basic protocol settings, model, execution code/logs and four-method output hashes; independent of pending quality scans. Not a complete main comparison or a final input-frame rehash."
+}

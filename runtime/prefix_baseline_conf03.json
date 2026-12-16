@@ -1,0 +1,120 @@
+{
+ "pred_conf": 0.3,
+ "rules": "「只偷看開頭」靜態基準（prefix-profiled static baseline）分析。\n\n規則在看結果之前固定（2026-12-02，奇異果同意後由 Claude Code 撰寫）：\n1. 片段：static_comparison.csv 的 29 段中，只納入至少 5 個 15 張批次（>= 61 張）的片段。\n   Drone 13 段最多 42 張（<= 3 批），沒有足夠的測試段，整類排除。\n2. 切分：前 p 比例的批次當「開頭」(prefix)，其餘當「測試段」(test)。\n   主分析 p = 20%，敏感度 p = 10%、30%；開頭批次數 = max(1, round(p * 批次數))。\n3. 選設定：只看開頭。在 24 種靜態設定中，取開頭 F1 >= DDS 開頭 F1（未四捨五入）且\n   開頭 bytes 最少者；若都達不到，取開頭 F1 最高者（同分取 bytes 較少）。\n4. 評估：只在測試段比較 DDS 與所選設定的 bytes 與 F1；另列測試段的事後最省（理論上限）\n   與最高畫質 0.8/QP26 作參考。\n5. F1 用作者 examine.py 的逐影格匹配（GT conf .3、預測 conf .5、IoU .3、max area .04、\n   vehicle），逐影格 TP/FP/FN 加總後計算；bytes 來自作者 client log 的逐批大小。\n6. 自我檢查：全片加總必須重現 static_comparison_quality_points.csv 的 F1 與 bytes，否則停止。\n\n用法（專案根目錄）：python3 -I reproduction/奇異果_DDS/runtime/analyze_prefix_baseline.py\n",
+ "self_checks_passed": 375,
+ "summary": {
+  "20%/Traffic": {
+   "n": 6,
+   "mean_saving_vs_picked": -0.8637787810959007,
+   "median_saving_vs_picked": -0.6808484515519668,
+   "dds_fewer_bytes": 0,
+   "dds_F1_ge_picked": 4,
+   "mean_F1_DDS_minus_picked": -0.005130215735710708,
+   "picked_met_target": 5,
+   "oracle_n": 6,
+   "mean_saving_vs_oracle": -0.7029159721215481,
+   "mean_saving_vs_hq": 0.5089658479648382
+  },
+  "20%/Dashcam": {
+   "n": 9,
+   "mean_saving_vs_picked": -0.20712029586443706,
+   "median_saving_vs_picked": -0.19345099262449317,
+   "dds_fewer_bytes": 3,
+   "dds_F1_ge_picked": 5,
+   "mean_F1_DDS_minus_picked": 0.0020365015538366237,
+   "picked_met_target": 9,
+   "oracle_n": 9,
+   "mean_saving_vs_oracle": -0.07474698361861516,
+   "mean_saving_vs_hq": 0.5503371453787039
+  },
+  "20%/ALL": {
+   "n": 15,
+   "mean_saving_vs_picked": -0.4697836899570225,
+   "median_saving_vs_picked": -0.412837512330527,
+   "dds_fewer_bytes": 3,
+   "dds_F1_ge_picked": 9,
+   "mean_F1_DDS_minus_picked": -0.0008301853619823089,
+   "picked_met_target": 14,
+   "oracle_n": 15,
+   "mean_saving_vs_oracle": -0.3260145790197883,
+   "mean_saving_vs_hq": 0.5337886264131576
+  },
+  "10%/Traffic": {
+   "n": 6,
+   "mean_saving_vs_picked": -1.1003465492247726,
+   "median_saving_vs_picked": -1.3113873087428018,
+   "dds_fewer_bytes": 0,
+   "dds_F1_ge_picked": 4,
+   "mean_F1_DDS_minus_picked": 0.007695558882577798,
+   "picked_met_target": 5,
+   "oracle_n": 6,
+   "mean_saving_vs_oracle": -0.7040813051521776,
+   "mean_saving_vs_hq": 0.5085426229074013
+  },
+  "10%/Dashcam": {
+   "n": 9,
+   "mean_saving_vs_picked": -0.27463296797845954,
+   "median_saving_vs_picked": -0.21347857502653067,
+   "dds_fewer_bytes": 2,
+   "dds_F1_ge_picked": 6,
+   "mean_F1_DDS_minus_picked": 0.003762143489725231,
+   "picked_met_target": 9,
+   "oracle_n": 9,
+   "mean_saving_vs_oracle": -0.09150081671767403,
+   "mean_saving_vs_hq": 0.5507250998984052
+  },
+  "10%/ALL": {
+   "n": 15,
+   "mean_saving_vs_picked": -0.6049184004769848,
+   "median_saving_vs_picked": -0.4186781570035636,
+   "dds_fewer_bytes": 2,
+   "dds_F1_ge_picked": 10,
+   "mean_F1_DDS_minus_picked": 0.005335509646866258,
+   "picked_met_target": 14,
+   "oracle_n": 15,
+   "mean_saving_vs_oracle": -0.33653301209147546,
+   "mean_saving_vs_hq": 0.5338521091020036
+  },
+  "30%/Traffic": {
+   "n": 6,
+   "mean_saving_vs_picked": -0.5767392296604862,
+   "median_saving_vs_picked": -0.6500340141731934,
+   "dds_fewer_bytes": 0,
+   "dds_F1_ge_picked": 4,
+   "mean_F1_DDS_minus_picked": 0.014231423013060962,
+   "picked_met_target": 5,
+   "oracle_n": 6,
+   "mean_saving_vs_oracle": -0.7081446424321282,
+   "mean_saving_vs_hq": 0.5076106951923814
+  },
+  "30%/Dashcam": {
+   "n": 9,
+   "mean_saving_vs_picked": -0.16955376578828185,
+   "median_saving_vs_picked": -0.037248025501682935,
+   "dds_fewer_bytes": 3,
+   "dds_F1_ge_picked": 4,
+   "mean_F1_DDS_minus_picked": 0.0007301034693692538,
+   "picked_met_target": 9,
+   "oracle_n": 9,
+   "mean_saving_vs_oracle": -0.09906888734946932,
+   "mean_saving_vs_hq": 0.5510968394920718
+  },
+  "30%/ALL": {
+   "n": 15,
+   "mean_saving_vs_picked": -0.33242795133716363,
+   "median_saving_vs_picked": -0.38899325569998355,
+   "dds_fewer_bytes": 3,
+   "dds_F1_ge_picked": 8,
+   "mean_F1_DDS_minus_picked": 0.006130631286845937,
+   "picked_met_target": 14,
+   "oracle_n": 15,
+   "mean_saving_vs_oracle": -0.34269918938253285,
+   "mean_saving_vs_hq": 0.5337023817721956
+  }
+ },
+ "inputs": {
+  "static_comparison.csv": "e52550243abeceaebc2dd691b17e76c795b50c74f712925bfb29c22fb2ba8731",
+  "static_comparison_quality_points.csv": "bf5ea2f740a305dc2c61b126f74ea9c0a0939ee52e8c95a4a021610342189482"
+ },
+ "script_sha256": "82621d652d284b8b39aafc69468b7f4eaa3c738e4c53bb6e78c321fcd8be282a"
+}

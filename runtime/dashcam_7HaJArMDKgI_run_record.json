@@ -1,0 +1,168 @@
+{
+  "started_utc": "2026-11-05T04:20:40.953861+00:00",
+  "status": "validated",
+  "trial": "tf210_dashcam_7HaJArMDKgI_600",
+  "frames": 600,
+  "source_video": "author_dashcam_7HaJArMDKgI_1fps",
+  "argv": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/run_recorded_trial.py",
+    "--trial",
+    "tf210_dashcam_7HaJArMDKgI_600",
+    "--frames",
+    "600",
+    "--source-video",
+    "author_dashcam_7HaJArMDKgI_1fps",
+    "--data-root",
+    "reproduction/奇異果_DDS/runtime/author-data"
+  ],
+  "python": "3.10.21 (main, Sep  1 2026, 14:16:49) [Clang 22.1.3 ]",
+  "python_executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-glibc2.44",
+  "tensorflow": "2.10.1",
+  "runtime_library_manifest": {
+    "python": "3.10.21",
+    "tensorflow": "2.10.1",
+    "cuda": "11.2.2",
+    "cudnn": "8.1.0.77",
+    "packages": [
+      {
+        "file": "cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudatoolkit-11.2.2-hc23eb0c_13.conda",
+        "verified_published_digest": {
+          "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f"
+        },
+        "sha256": "c1f87f8b7c05abc56902ebe165fb8d6ca2302b866347097eba04e8728a91bd3f",
+        "bytes": 661187277
+      },
+      {
+        "file": "cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "source": "https://conda.anaconda.org/conda-forge/linux-64/cudnn-8.1.0.77-h90431f1_0.tar.bz2",
+        "verified_published_digest": {
+          "md5": "7b8da042080da30d6d1c00d2924d3f7c"
+        },
+        "sha256": "c94d2ab3521bb22a57f55c19590fbd703b25fc20d0e1be866137de5c3e785d83",
+        "bytes": 665609758
+      }
+    ]
+  },
+  "precision_environment": {
+    "NVIDIA_TF32_OVERRIDE": "0",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "requirements_lock_sha256": "92c26c32b2b1a74bb04e3928316a66e26a185ae5dee86d001993327ace52892e",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "upstream_commit": "1bf6dae64f65b91606321ae7b60c1ce7abb849a1",
+  "upstream_tracked_diff": "",
+  "steps": [
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/prepare_cpu_trial.py",
+        "--trial",
+        "tf210_dashcam_7HaJArMDKgI_600",
+        "--frames",
+        "600",
+        "--source-video",
+        "author_dashcam_7HaJArMDKgI_1fps",
+        "--data-root",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/author-data"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime",
+      "log": "prepare.log",
+      "started_utc": "2026-11-05T04:20:41.078847+00:00",
+      "ended_utc": "2026-11-05T04:20:42.789305+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "timeout",
+        "1800s",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/bin/python",
+        "entrance.py"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_7HaJArMDKgI_600/workspace",
+      "log": "protocol.log",
+      "started_utc": "2026-11-05T04:20:42.854213+00:00",
+      "ended_utc": "2026-11-05T04:45:07.250127+00:00",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.venv-tf210/bin/python",
+        "examine.py",
+        "author_dashcam_7HaJArMDKgI_1fps_first600",
+        "results",
+        "stats"
+      ],
+      "cwd": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_7HaJArMDKgI_600/workspace",
+      "log": "evaluation.txt",
+      "started_utc": "2026-11-05T04:45:07.250528+00:00",
+      "ended_utc": "2026-11-05T04:45:07.869600+00:00",
+      "returncode": 0
+    }
+  ],
+  "scope": "Re-extracted original author-listed source; not canonical author-provided PNGs or full Figure 9",
+  "recorder_sha256": "2e0ce3cdfdc54dd98da274add6ee6e85051aec2b34138b5707329ffc11550e61",
+  "preparation_script_sha256": "90469d4d644458c5ceb671b079900761ac8491ca4bdcc9db7d58618430742c71",
+  "derived_data_root": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/author-data",
+  "source_provenance_sha256": "bc9ad30bd4aeb618bc75f2400e1d65cba83fd5f60a387c2f8afd7d0c836f713d",
+  "configuration_sha256": "52fd3de175b5fdbc8378fbad6f00ccb6f5af078c34bb2a3ee33477be9ed38cd3",
+  "data_manifest_sha256": "82199560be7a7d64494df2141ba310bc16463a427ff23590821a58a27b7dc13a",
+  "ffmpeg_adapter_sha256": "06369a1ebbed1e549c658908b28b2461f6d6d1ba3388397802084b3e730890c8",
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu_devices_created": 4,
+  "measurements": [
+    {
+      "method": "author_dashcam_7HaJArMDKgI_1fps_first600_gt",
+      "total_bytes": 173018443,
+      "base_bytes": 173018443,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "4e7f5592b7759ddf307bd949c1800ba263d70ab1aef8623d8158f54632dac9f6",
+      "result_rows": 55850
+    },
+    {
+      "method": "author_dashcam_7HaJArMDKgI_1fps_first600_mpeg_0.8_36",
+      "total_bytes": 38083304,
+      "base_bytes": 38083304,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "568f117650c7264fcda983530b27fc11f53a998cc9515b9b620496e4e020f4b8",
+      "result_rows": 55708,
+      "F1_from_author_examine": 0.851
+    },
+    {
+      "method": "author_dashcam_7HaJArMDKgI_1fps_first600_mpeg_0.8_26",
+      "total_bytes": 108967609,
+      "base_bytes": 108967609,
+      "second_phase_bytes": 0,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "53d715fba79e0112213ca6fc542d146c72292874e979cc0ad03f41f33a633d79",
+      "result_rows": 55970,
+      "F1_from_author_examine": 0.863
+    },
+    {
+      "method": "author_dashcam_7HaJArMDKgI_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 49185562,
+      "base_bytes": 38083304,
+      "second_phase_bytes": 11102258,
+      "frame_count": 600,
+      "first_frame": 0,
+      "last_frame": 599,
+      "output_sha256": "bc1022881175892e5d84888276af7a895bbbff635c2ceef27704d90cf846b6f7",
+      "result_rows": 7930,
+      "F1_from_author_examine": 0.875
+    }
+  ],
+  "evaluation": "author examine.py: vehicle, IoU .3, GT conf .3, prediction conf .5, max area .04",
+  "protocol_log_sha256": "4c532f132ff50b55983114038b989c978300b78dc793e5289a3170f905477e42",
+  "evaluation_sha256": "42921c776c1806703b5af4d20e1b15793b7f39882ef095437b76b07a44cf4206",
+  "ended_utc": "2026-11-05T04:45:08.169969+00:00"
+}

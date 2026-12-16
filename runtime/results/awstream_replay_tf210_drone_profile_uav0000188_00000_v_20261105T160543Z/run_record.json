@@ -1,0 +1,79 @@
+{
+  "started_utc": "2026-11-05T16:05:43.465618+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_drone_profile_uav0000188_00000_v",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "de019d80dd9ee7393d78e9968f16da2848d05adbe6416e05dff642f04cd280e7",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "e46f7e9f3f821b0457828a7c5747534a24112a7eab98a9c62f9ae8e72f05f148",
+  "target_label": "persons",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 50221,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1191052,
+  "client_pid": 1191054,
+  "warmup_started_utc": "2026-11-05T16:05:43.526571+00:00",
+  "warmup_ended_utc": "2026-11-05T16:06:43.534654+00:00",
+  "measurement_log_start_byte": 165971,
+  "measurement": {
+    "frames": 11,
+    "segments": 1,
+    "TP": 0,
+    "FP": 4,
+    "FN": 18,
+    "F1": 0.0,
+    "media_bytes": 21353,
+    "data_wire_bytes": 21427,
+    "selected_levels": [
+      0
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T16:06:43.575364+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T16:06:43.580266+00:00",
+  "receiver_events": [
+    {
+      "level": 0,
+      "segment_id": 1,
+      "payload_bytes": 21353,
+      "wire_bytes": 21427,
+      "receiver_log_line": "2026-11-05 16:06:43.542 received data, level: 0, frame: 1, payload: 21353, wire: 21427",
+      "method": "replacement_drone_uav0000188_00000_v_stride24_first11_mpeg_0.5_40",
+      "configuration": {
+        "width": 480,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        0,
+        11
+      ],
+      "TP_FP_FN": [
+        0,
+        4,
+        18
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "ed55b07ca342c52dec53e2bc6413e0493476ad22b334f93f2d8b375652fbd1e7",
+    "client.log": "4fe161493f1e4bd7a726312877deaccb60eb8bb05ae613249f46761ea685e82c"
+  }
+}

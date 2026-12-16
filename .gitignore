@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+node_modules/
+runtime/.*.lock
+# Raw per-setting detection outputs are too large; regenerate with the scripts.
+runtime/results/**/*_[0-9][0-9]

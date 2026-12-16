@@ -1,0 +1,28 @@
+{
+ "sequence": "2LXwr2bRNic",
+ "genre": "Dashcam",
+ "video": "author_dashcam_2LXwr2bRNic_1fps_first600",
+ "trial": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/improve_lowqp_2LXwr2bRNic",
+ "code_from": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_2LXwr2bRNic_600",
+ "configuration_sha256": "e15e7fed3b7d9a5a9c2a75f72c0cb9a1394f5e3f0aee3759d0d92170e7949038",
+ "low_qps": [
+  38,
+  40
+ ],
+ "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+ "started_utc": "2026-12-01T18:01:19.654221+00:00",
+ "exit_code": 0,
+ "ended_utc": "2026-12-01T18:06:26.840264+00:00",
+ "log_sha256": "934ff4692eeafb8516160e9a1dd255c79f570604680d7044e4f435917a6b5718",
+ "outputs": {
+  "38": {
+   "name": "author_dashcam_2LXwr2bRNic_1fps_first600_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "e0082da4f0b56b799119d6b363364409d205cf4d72113bf8e8bee807f25a21f8"
+  },
+  "40": {
+   "name": "author_dashcam_2LXwr2bRNic_1fps_first600_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "f7c55d6d2b3c0ec400543d6864441c5f26d704e24f5783f19d0cc1818da27d59"
+  }
+ },
+ "status": "ok"
+}

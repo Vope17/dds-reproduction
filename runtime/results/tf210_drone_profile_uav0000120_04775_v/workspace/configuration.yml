@@ -1,0 +1,47 @@
+data_dir: "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679C\
+  _DDS/runtime/results/tf210_drone_profile_uav0000120_04775_v/dataset"
+default:
+  batch_size: 15
+  boundary: 0.2
+  debug_mode: false
+  enforce_iframes: true
+  estimate_banwidth: false
+  ground_truth: false
+  high_qp: -1
+  high_resolution: -1
+  high_results_path: None
+  high_threshold: 0.8
+  hname: false
+  intersection_threshold: 1.0
+  low_images_path: None
+  low_results_path: None
+  low_threshold: 0.3
+  max_object_size: 0.3
+  min_object_size: 0
+  mode: emulation
+  objfilter_iou: 1.1
+  overwrite: false
+  prune_score: 1.1
+  rpn_enlarge_ratio: 0
+  simulate: false
+  size_obj: 1.1
+  suppression_threshold: 0.5
+  tracker_length: 4
+  tracking_threshold: 0.3
+  verbosity: info
+  video_name: replacement_drone_uav0000120_04775_v_stride24_first42
+instances:
+- low_qp:
+  - 26
+  - 28
+  - 30
+  - 32
+  - 34
+  - 36
+  - 38
+  - 40
+  low_resolution:
+  - 0.8
+  - 0.7
+  - 0.5
+  method: mpeg

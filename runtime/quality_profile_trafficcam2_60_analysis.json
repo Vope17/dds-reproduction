@@ -1,0 +1,819 @@
+{
+  "scope": "Single author trafficcam_2 sample, 60 frames; static quality profile, not full AWStream",
+  "run_record_sha256": "b05fee089e7d0b9fac73add5c158f56092f6859579dc9fe52239e2b967beffef",
+  "author_eval_sha256": "157bd94314a0a73ea9e5902d3aeac481d5659ebb1d58ef8998e64c10d2fe5f29",
+  "evaluator": "Four unchanged author evaluation functions; confidence sensitivity is separately labeled",
+  "shared_evaluation": {
+    "class": "vehicle",
+    "iou": 0.3,
+    "gt_confidence": 0.3,
+    "max_area": 0.04
+  },
+  "reference_diagnostics": {
+    "eligible_GT_boxes": 1452,
+    "frames_with_eligible_GT": 60,
+    "GT_boxes_before_area_filter": 1512,
+    "area_filter_removed_fraction": 0.03968253968253965,
+    "definition": "Per-frame GT detections of the task class at confidence >=.3; eligible counts apply the unchanged max-area .04. No clip exclusion or metric change."
+  },
+  "undefined_metric_policy": "F1 is null for zero denominator; rows remain in CSV. No undefined point is ranked or plotted as perfect accuracy.",
+  "main_prediction_confidence": 0.5,
+  "sensitivity_prediction_confidence": 0.3,
+  "normalization_bytes": 1569466,
+  "measurements": [
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_36",
+      "total_bytes": 329849,
+      "base_bytes": 329849,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "343b367291425d89990b12ecb55c5d3129ac5c2a752ccc2e7eff4786f3a2dbeb",
+      "result_rows": 7348,
+      "F1_from_author_examine": 0.83,
+      "normalized_bytes": 0.2101663878032401,
+      "evaluation_pred_0.5": {
+        "tp": 1043,
+        "fp": 19,
+        "fn": 408,
+        "F1_exact": 0.83008356545961,
+        "F1_author_rounded": 0.83
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1333,
+        "fp": 73,
+        "fn": 114,
+        "F1_exact": 0.9344549596915528,
+        "F1_author_rounded": 0.934
+      },
+      "resolution": 0.8,
+      "qp": 36
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_26",
+      "total_bytes": 1064277,
+      "base_bytes": 1064277,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "5be05bb532b6708a79305199e59238697fa6460606f898572c3c8cda02f0e32f",
+      "result_rows": 7432,
+      "F1_from_author_examine": 0.858,
+      "normalized_bytes": 0.6781140846631912,
+      "evaluation_pred_0.5": {
+        "tp": 1091,
+        "fp": 8,
+        "fn": 353,
+        "F1_exact": 0.858041683051514,
+        "F1_author_rounded": 0.858
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1400,
+        "fp": 97,
+        "fn": 50,
+        "F1_exact": 0.9501187648456056,
+        "F1_author_rounded": 0.95
+      },
+      "resolution": 0.8,
+      "qp": 26
+    },
+    {
+      "method": "trafficcam_2_first60_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "total_bytes": 576249,
+      "base_bytes": 329849,
+      "second_phase_bytes": 246400,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "22286fad319d07c54f71bd2f7ec3204f508fa508fbb0ea910b11c7db56adeccb",
+      "result_rows": 1904,
+      "F1_from_author_examine": 0.859,
+      "normalized_bytes": 0.3671624616270757,
+      "evaluation_pred_0.5": {
+        "tp": 1109,
+        "fp": 28,
+        "fn": 335,
+        "F1_exact": 0.8593568384347152,
+        "F1_author_rounded": 0.859
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1355,
+        "fp": 114,
+        "fn": 93,
+        "F1_exact": 0.9290366815221117,
+        "F1_author_rounded": 0.929
+      }
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_26",
+      "total_bytes": 867288,
+      "base_bytes": 867288,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "83256f9c1add79b791fb0028c9b8bb79c689c7680c7de0d60691de355385de12",
+      "result_rows": 7391,
+      "F1_from_author_examine": 0.842,
+      "normalized_bytes": 0.5526006934842806,
+      "evaluation_pred_0.5": {
+        "tp": 1072,
+        "fp": 24,
+        "fn": 379,
+        "F1_exact": 0.8417746368276403,
+        "F1_author_rounded": 0.842
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1348,
+        "fp": 62,
+        "fn": 92,
+        "F1_exact": 0.9459649122807018,
+        "F1_author_rounded": 0.946
+      },
+      "resolution": 0.7,
+      "qp": 26
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_26",
+      "total_bytes": 648648,
+      "base_bytes": 648648,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "197d4dd782505e1f2ea1f3eb992302e9ec2d3a6107bfe01dbe6829baa79a95f4",
+      "result_rows": 7198,
+      "F1_from_author_examine": 0.826,
+      "normalized_bytes": 0.41329216434124727,
+      "evaluation_pred_0.5": {
+        "tp": 1026,
+        "fp": 9,
+        "fn": 423,
+        "F1_exact": 0.8260869565217391,
+        "F1_author_rounded": 0.826
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1303,
+        "fp": 36,
+        "fn": 133,
+        "F1_exact": 0.939099099099099,
+        "F1_author_rounded": 0.939
+      },
+      "resolution": 0.5,
+      "qp": 26
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_28",
+      "total_bytes": 841540,
+      "base_bytes": 841540,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "a15683223e9b23ab96b45a59b5edb64ff650072ce177806de1ca259adfdcfa1e",
+      "result_rows": 7433,
+      "F1_from_author_examine": 0.86,
+      "normalized_bytes": 0.5361951134972023,
+      "evaluation_pred_0.5": {
+        "tp": 1102,
+        "fp": 10,
+        "fn": 348,
+        "F1_exact": 0.8602654176424668,
+        "F1_author_rounded": 0.86
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1405,
+        "fp": 82,
+        "fn": 54,
+        "F1_exact": 0.9538357094365241,
+        "F1_author_rounded": 0.954
+      },
+      "resolution": 0.8,
+      "qp": 28
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_28",
+      "total_bytes": 687410,
+      "base_bytes": 687410,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "da3d812f69560b6e6893429ac9180453afe2c57bb3ce6a664a34f93825889e11",
+      "result_rows": 7400,
+      "F1_from_author_examine": 0.848,
+      "normalized_bytes": 0.4379897366365375,
+      "evaluation_pred_0.5": {
+        "tp": 1088,
+        "fp": 27,
+        "fn": 364,
+        "F1_exact": 0.847682119205298,
+        "F1_author_rounded": 0.848
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1352,
+        "fp": 63,
+        "fn": 89,
+        "F1_exact": 0.9467787114845938,
+        "F1_author_rounded": 0.947
+      },
+      "resolution": 0.7,
+      "qp": 28
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_28",
+      "total_bytes": 520294,
+      "base_bytes": 520294,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "73c7680482180bf2c86a57cc29ea11db241ac2ef8b4a4b2144532719ef427cc9",
+      "result_rows": 7172,
+      "F1_from_author_examine": 0.832,
+      "normalized_bytes": 0.3315102079305955,
+      "evaluation_pred_0.5": {
+        "tp": 1034,
+        "fp": 4,
+        "fn": 414,
+        "F1_exact": 0.831858407079646,
+        "F1_author_rounded": 0.832
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1318,
+        "fp": 37,
+        "fn": 125,
+        "F1_exact": 0.9421015010721944,
+        "F1_author_rounded": 0.942
+      },
+      "resolution": 0.5,
+      "qp": 28
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_30",
+      "total_bytes": 663988,
+      "base_bytes": 663988,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "7af3eda63c8980e95d3efad5dd4d1bd507a887e75b2313d859e06e07f1540c08",
+      "result_rows": 7458,
+      "F1_from_author_examine": 0.85,
+      "normalized_bytes": 0.4230661893918059,
+      "evaluation_pred_0.5": {
+        "tp": 1075,
+        "fp": 13,
+        "fn": 367,
+        "F1_exact": 0.849802371541502,
+        "F1_author_rounded": 0.85
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1403,
+        "fp": 99,
+        "fn": 57,
+        "F1_exact": 0.9473328831870358,
+        "F1_author_rounded": 0.947
+      },
+      "resolution": 0.8,
+      "qp": 30
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_30",
+      "total_bytes": 544135,
+      "base_bytes": 544135,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "e3ea9ee53a2a6b8e94b1390dff74ee537ca01db3401e1a0de87bca4e9ddc67fd",
+      "result_rows": 7371,
+      "F1_from_author_examine": 0.848,
+      "normalized_bytes": 0.3467007249599545,
+      "evaluation_pred_0.5": {
+        "tp": 1090,
+        "fp": 30,
+        "fn": 361,
+        "F1_exact": 0.8479190976273824,
+        "F1_author_rounded": 0.848
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1339,
+        "fp": 68,
+        "fn": 94,
+        "F1_exact": 0.9429577464788732,
+        "F1_author_rounded": 0.943
+      },
+      "resolution": 0.7,
+      "qp": 30
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_30",
+      "total_bytes": 413169,
+      "base_bytes": 413169,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "67902cd2f658beb4eb62bc931a0f660e272eecc3b41be970ceeeb0cb623f5766",
+      "result_rows": 7123,
+      "F1_from_author_examine": 0.82,
+      "normalized_bytes": 0.2632545082212676,
+      "evaluation_pred_0.5": {
+        "tp": 1014,
+        "fp": 11,
+        "fn": 433,
+        "F1_exact": 0.8203883495145631,
+        "F1_author_rounded": 0.82
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1271,
+        "fp": 31,
+        "fn": 163,
+        "F1_exact": 0.929093567251462,
+        "F1_author_rounded": 0.929
+      },
+      "resolution": 0.5,
+      "qp": 30
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_32",
+      "total_bytes": 521103,
+      "base_bytes": 521103,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "a2b8fcc507de9515feb1fe7a8fd3fc0a1c65185329448fcd173388a306331792",
+      "result_rows": 7359,
+      "F1_from_author_examine": 0.861,
+      "normalized_bytes": 0.33202566987752524,
+      "evaluation_pred_0.5": {
+        "tp": 1113,
+        "fp": 15,
+        "fn": 343,
+        "F1_exact": 0.8614551083591331,
+        "F1_author_rounded": 0.861
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1392,
+        "fp": 77,
+        "fn": 71,
+        "F1_exact": 0.9495225102319236,
+        "F1_author_rounded": 0.95
+      },
+      "resolution": 0.8,
+      "qp": 32
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_32",
+      "total_bytes": 427675,
+      "base_bytes": 427675,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "62fa9c68943ad95fa675aee9a907cb96632215c144f7711ef8ebd752b1afd712",
+      "result_rows": 7327,
+      "F1_from_author_examine": 0.846,
+      "normalized_bytes": 0.2724971423401335,
+      "evaluation_pred_0.5": {
+        "tp": 1087,
+        "fp": 34,
+        "fn": 361,
+        "F1_exact": 0.8462436745815493,
+        "F1_author_rounded": 0.846
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1335,
+        "fp": 58,
+        "fn": 105,
+        "F1_exact": 0.9424638192728556,
+        "F1_author_rounded": 0.942
+      },
+      "resolution": 0.7,
+      "qp": 32
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_32",
+      "total_bytes": 324098,
+      "base_bytes": 324098,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "8da4aef4ec480ed09b6f07929c2b3b4b5de0df9a7ac33077174ccb2a5fc9d446",
+      "result_rows": 7102,
+      "F1_from_author_examine": 0.833,
+      "normalized_bytes": 0.20650208414836638,
+      "evaluation_pred_0.5": {
+        "tp": 1043,
+        "fp": 10,
+        "fn": 408,
+        "F1_exact": 0.8330670926517572,
+        "F1_author_rounded": 0.833
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1273,
+        "fp": 41,
+        "fn": 171,
+        "F1_exact": 0.9231327048585932,
+        "F1_author_rounded": 0.923
+      },
+      "resolution": 0.5,
+      "qp": 32
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_34",
+      "total_bytes": 414843,
+      "base_bytes": 414843,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "f5ad69290d0c67018ac1eb36586cd2e22c6c1037580221a0addf4ce79cb02e24",
+      "result_rows": 7368,
+      "F1_from_author_examine": 0.85,
+      "normalized_bytes": 0.2643211130409961,
+      "evaluation_pred_0.5": {
+        "tp": 1069,
+        "fp": 10,
+        "fn": 368,
+        "F1_exact": 0.8497615262321144,
+        "F1_author_rounded": 0.85
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1351,
+        "fp": 69,
+        "fn": 95,
+        "F1_exact": 0.9427773900907188,
+        "F1_author_rounded": 0.943
+      },
+      "resolution": 0.8,
+      "qp": 34
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_34",
+      "total_bytes": 341012,
+      "base_bytes": 341012,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "fc22a00eafb3fddaf676c3ffec3346c2d9e39945d5aebeaa17ff80293cfc1be1",
+      "result_rows": 7349,
+      "F1_from_author_examine": 0.861,
+      "normalized_bytes": 0.2172789980796016,
+      "evaluation_pred_0.5": {
+        "tp": 1110,
+        "fp": 26,
+        "fn": 332,
+        "F1_exact": 0.861132660977502,
+        "F1_author_rounded": 0.861
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1333,
+        "fp": 58,
+        "fn": 115,
+        "F1_exact": 0.9390630503698485,
+        "F1_author_rounded": 0.939
+      },
+      "resolution": 0.7,
+      "qp": 34
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_34",
+      "total_bytes": 254806,
+      "base_bytes": 254806,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "85aa04e7e03bddff0f88f498d28492ba7d98b87904efe35b9ea22528f555a0dc",
+      "result_rows": 7082,
+      "F1_from_author_examine": 0.826,
+      "normalized_bytes": 0.16235203566053677,
+      "evaluation_pred_0.5": {
+        "tp": 1030,
+        "fp": 13,
+        "fn": 422,
+        "F1_exact": 0.8256513026052105,
+        "F1_author_rounded": 0.826
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1278,
+        "fp": 37,
+        "fn": 177,
+        "F1_exact": 0.9227436823104693,
+        "F1_author_rounded": 0.923
+      },
+      "resolution": 0.5,
+      "qp": 34
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_36",
+      "total_bytes": 270900,
+      "base_bytes": 270900,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "1618d0257082a0e2b34f590e09a20d51b4b88d9d36875749c3b1bdee4cc2f24c",
+      "result_rows": 7314,
+      "F1_from_author_examine": 0.838,
+      "normalized_bytes": 0.17260647889154654,
+      "evaluation_pred_0.5": {
+        "tp": 1055,
+        "fp": 27,
+        "fn": 381,
+        "F1_exact": 0.8379666401906275,
+        "F1_author_rounded": 0.838
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1324,
+        "fp": 60,
+        "fn": 134,
+        "F1_exact": 0.9317382125263899,
+        "F1_author_rounded": 0.932
+      },
+      "resolution": 0.7,
+      "qp": 36
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_36",
+      "total_bytes": 199155,
+      "base_bytes": 199155,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "c621ac92ed1070231cc1f70560c05cddda243dfca969c5cba367d9cb52b00f0a",
+      "result_rows": 7034,
+      "F1_from_author_examine": 0.826,
+      "normalized_bytes": 0.1268934784187743,
+      "evaluation_pred_0.5": {
+        "tp": 1030,
+        "fp": 23,
+        "fn": 411,
+        "F1_exact": 0.8259823576583801,
+        "F1_author_rounded": 0.826
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1250,
+        "fp": 57,
+        "fn": 186,
+        "F1_exact": 0.911410864017499,
+        "F1_author_rounded": 0.911
+      },
+      "resolution": 0.5,
+      "qp": 36
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_38",
+      "total_bytes": 259707,
+      "base_bytes": 259707,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "8580b699bd7c8a62404e58cdbfea0b15078cb02f8a3bd4c4d22df365276f97c9",
+      "result_rows": 7306,
+      "F1_from_author_examine": 0.819,
+      "normalized_bytes": 0.16547475383346946,
+      "evaluation_pred_0.5": {
+        "tp": 1015,
+        "fp": 19,
+        "fn": 430,
+        "F1_exact": 0.8188785800726099,
+        "F1_author_rounded": 0.819
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1310,
+        "fp": 85,
+        "fn": 131,
+        "F1_exact": 0.923836389280677,
+        "F1_author_rounded": 0.924
+      },
+      "resolution": 0.8,
+      "qp": 38
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_38",
+      "total_bytes": 212517,
+      "base_bytes": 212517,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "e78122e5cd4b446ca2a939b9b9682245b6024e064f166ce0bb377d377b54345a",
+      "result_rows": 7249,
+      "F1_from_author_examine": 0.847,
+      "normalized_bytes": 0.13540720219488667,
+      "evaluation_pred_0.5": {
+        "tp": 1067,
+        "fp": 15,
+        "fn": 370,
+        "F1_exact": 0.8471615720524017,
+        "F1_author_rounded": 0.847
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1307,
+        "fp": 61,
+        "fn": 139,
+        "F1_exact": 0.9289267945984364,
+        "F1_author_rounded": 0.929
+      },
+      "resolution": 0.7,
+      "qp": 38
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_38",
+      "total_bytes": 152734,
+      "base_bytes": 152734,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "3ee5a5d0148c3f70819983cf1b14fd7c8b9b084c1c5fe2a49a7f131341ba5248",
+      "result_rows": 7073,
+      "F1_from_author_examine": 0.82,
+      "normalized_bytes": 0.09731590235150045,
+      "evaluation_pred_0.5": {
+        "tp": 1014,
+        "fp": 14,
+        "fn": 430,
+        "F1_exact": 0.8203883495145631,
+        "F1_author_rounded": 0.82
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1246,
+        "fp": 56,
+        "fn": 203,
+        "F1_exact": 0.905852417302799,
+        "F1_author_rounded": 0.906
+      },
+      "resolution": 0.5,
+      "qp": 38
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.8_40",
+      "total_bytes": 208004,
+      "base_bytes": 208004,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "4cf5394677110295380621c87d4717782d83b707d762ce8d88928685a338e6cc",
+      "result_rows": 7294,
+      "F1_from_author_examine": 0.816,
+      "normalized_bytes": 0.13253170186547528,
+      "evaluation_pred_0.5": {
+        "tp": 1027,
+        "fp": 40,
+        "fn": 422,
+        "F1_exact": 0.8163751987281399,
+        "F1_author_rounded": 0.816
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1328,
+        "fp": 98,
+        "fn": 132,
+        "F1_exact": 0.9203049203049203,
+        "F1_author_rounded": 0.92
+      },
+      "resolution": 0.8,
+      "qp": 40
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.7_40",
+      "total_bytes": 171724,
+      "base_bytes": 171724,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "6ce662b52fe51d925d3612e2ce1f1c7322de29ecd09da3e8365bb5c958512153",
+      "result_rows": 7167,
+      "F1_from_author_examine": 0.829,
+      "normalized_bytes": 0.10941555917745271,
+      "evaluation_pred_0.5": {
+        "tp": 1034,
+        "fp": 12,
+        "fn": 415,
+        "F1_exact": 0.8288577154308617,
+        "F1_author_rounded": 0.829
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1280,
+        "fp": 46,
+        "fn": 165,
+        "F1_exact": 0.9238542042583905,
+        "F1_author_rounded": 0.924
+      },
+      "resolution": 0.7,
+      "qp": 40
+    },
+    {
+      "method": "trafficcam_2_first60_mpeg_0.5_40",
+      "total_bytes": 119075,
+      "base_bytes": 119075,
+      "second_phase_bytes": 0,
+      "frame_count": 60,
+      "first_frame": 0,
+      "last_frame": 59,
+      "output_sha256": "53245c26cc02ba62cd742ddc21586a48a82de50f32de6aed66bb51d7797c8e2f",
+      "result_rows": 7048,
+      "F1_from_author_examine": 0.8,
+      "normalized_bytes": 0.07586975442602771,
+      "evaluation_pred_0.5": {
+        "tp": 977,
+        "fp": 22,
+        "fn": 468,
+        "F1_exact": 0.7995090016366612,
+        "F1_author_rounded": 0.8
+      },
+      "evaluation_pred_0.3": {
+        "tp": 1252,
+        "fp": 78,
+        "fn": 209,
+        "F1_exact": 0.8971694733070584,
+        "F1_author_rounded": 0.897
+      },
+      "resolution": 0.5,
+      "qp": 40
+    }
+  ],
+  "pareto_rule": "Exclude if another measured configuration has strictly lower bytes and strictly higher F1; matches official AWStream profiling source",
+  "pareto_methods": [
+    "trafficcam_2_first60_mpeg_0.5_40",
+    "trafficcam_2_first60_mpeg_0.5_38",
+    "trafficcam_2_first60_mpeg_0.7_40",
+    "trafficcam_2_first60_mpeg_0.7_38",
+    "trafficcam_2_first60_mpeg_0.7_34",
+    "trafficcam_2_first60_mpeg_0.8_32"
+  ],
+  "minimum_static_bytes_with_F1_at_least_DDS": {
+    "method": "trafficcam_2_first60_mpeg_0.7_34",
+    "total_bytes": 341012,
+    "base_bytes": 341012,
+    "second_phase_bytes": 0,
+    "frame_count": 60,
+    "first_frame": 0,
+    "last_frame": 59,
+    "output_sha256": "fc22a00eafb3fddaf676c3ffec3346c2d9e39945d5aebeaa17ff80293cfc1be1",
+    "result_rows": 7349,
+    "F1_from_author_examine": 0.861,
+    "normalized_bytes": 0.2172789980796016,
+    "evaluation_pred_0.5": {
+      "tp": 1110,
+      "fp": 26,
+      "fn": 332,
+      "F1_exact": 0.861132660977502,
+      "F1_author_rounded": 0.861
+    },
+    "evaluation_pred_0.3": {
+      "tp": 1333,
+      "fp": 58,
+      "fn": 115,
+      "F1_exact": 0.9390630503698485,
+      "F1_author_rounded": 0.939
+    },
+    "resolution": 0.7,
+    "qp": 34
+  },
+  "best_static_quality_with_bytes_at_most_DDS": {
+    "method": "trafficcam_2_first60_mpeg_0.8_32",
+    "total_bytes": 521103,
+    "base_bytes": 521103,
+    "second_phase_bytes": 0,
+    "frame_count": 60,
+    "first_frame": 0,
+    "last_frame": 59,
+    "output_sha256": "a2b8fcc507de9515feb1fe7a8fd3fc0a1c65185329448fcd173388a306331792",
+    "result_rows": 7359,
+    "F1_from_author_examine": 0.861,
+    "normalized_bytes": 0.33202566987752524,
+    "evaluation_pred_0.5": {
+      "tp": 1113,
+      "fp": 15,
+      "fn": 343,
+      "F1_exact": 0.8614551083591331,
+      "F1_author_rounded": 0.861
+    },
+    "evaluation_pred_0.3": {
+      "tp": 1392,
+      "fp": 77,
+      "fn": 71,
+      "F1_exact": 0.9495225102319236,
+      "F1_author_rounded": 0.95
+    },
+    "resolution": 0.8,
+    "qp": 32
+  },
+  "awstream_source_commit": "c6be66fa176572e19c4be2b252a9bd5d1a3326c6",
+  "matplotlib": "3.10.7",
+  "generator_sha256": "ae7385ce19d6003f59b2e2a3423a129b74a25629942b7d17bbdc6d7f6774c394",
+  "report_requirements_lock_sha256": "2f71bc9dd88a43feb9fd3bdbac01da20d3882f315bac2cbeb0cdb739d0b08ee8"
+}

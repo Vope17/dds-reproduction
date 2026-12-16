@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/author_dashcam_6tyFAtgy4JA_1fps_first600_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,162701913,0,162701913,600,mpeg
+results/author_dashcam_6tyFAtgy4JA_1fps_first600_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,2510,47,668,0.875,37325134,0,37325134,600,mpeg
+results/author_dashcam_6tyFAtgy4JA_1fps_first600_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,2581,14,605,0.893,104440783,0,104440783,600,mpeg
+results/author_dashcam_6tyFAtgy4JA_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,2614,58,555,0.895,37325134,10911662,48236796,600,emulation

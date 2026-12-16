@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-11-06T18:05:25.030988+00:00",
+  "jobs": [
+    {
+      "name": "gpu_pipeline",
+      "record_status": "measurements_and_supplementary_artifacts_finished",
+      "matching_processes": [],
+      "verified_live": false,
+      "phase": "paired_artifact_audit"
+    },
+    {
+      "name": "main_report",
+      "record_status": "validated_complete_main_comparison",
+      "matching_processes": [],
+      "verified_live": false
+    },
+    {
+      "name": "main_report_revision",
+      "record_status": "fresh_final_report_ready_for_visual_review",
+      "matching_processes": [],
+      "verified_live": false
+    }
+  ],
+  "scope": "Run with host process visibility. Liveness uses actual /proc process identity and state, not status/lock files alone."
+}

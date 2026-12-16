@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/replacement_traffic_cdnet_turnpike_0_5fps_first300_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,1266338,0,1266338,300,mpeg
+results/replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,631,36,575,0.674,304390,0,304390,300,mpeg
+results/replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,1017,45,189,0.897,798175,0,798175,300,mpeg
+results/replacement_traffic_cdnet_turnpike_0_5fps_first300_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,702,55,504,0.715,304390,254209,558599,300,emulation

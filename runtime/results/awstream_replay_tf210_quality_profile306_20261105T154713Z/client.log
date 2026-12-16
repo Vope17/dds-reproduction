@@ -1,0 +1,11 @@
+2026-11-05 15:47:13.983 INFO:awstream::client: conected to server: 127.0.0.1:35783
+2026-11-05 15:47:14.017 INFO:awstream::source: add new, level: 0, frame: 1, size: 31595
+2026-11-05 15:47:14.017 INFO:awstream::socket: complete sending item with size 31669
+
+thread 'main' (1094032) panicked at /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-cpupool-0.1.8/src/lib.rs:304:33:
+cannot poll CpuFuture twice: Canceled
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread '<unnamed>' (1094036) panicked at /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-0.1.31/src/sync/mpsc/queue.rs:129:13:
+assertion failed: (*tail).value.is_none()
+free(): unaligned chunk detected in tcache 2

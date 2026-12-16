@@ -1,0 +1,12 @@
+{
+  "tolerance": 0.0001,
+  "cpu_valid_vehicles": 12,
+  "gpu_valid_vehicles": 12,
+  "cpu_rpn_regions": 52,
+  "gpu_rpn_regions": 52,
+  "max_box_abs_difference": 3.5762786865234375e-07,
+  "max_score_abs_difference": 1.8477439880371094e-06,
+  "gpu_conv_ops_observed": 14327,
+  "scope": "One fixed author frame and checkpoint, not all-video equivalence.",
+  "ok": true
+}

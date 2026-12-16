@@ -1,0 +1,16 @@
+#!/usr/bin/env python
+"""Translate removed -vsync 0 to FFmpeg 9's per-stream passthrough mode."""
+import os
+import sys
+
+args = sys.argv[1:]
+converted = []
+i = 0
+while i < len(args):
+    if args[i:i + 2] == ['-vsync', '0']:
+        converted.extend(['-fps_mode', 'passthrough'])
+        i += 2
+    else:
+        converted.append(args[i])
+        i += 1
+os.execv('/usr/bin/ffmpeg', ['/usr/bin/ffmpeg'] + converted)

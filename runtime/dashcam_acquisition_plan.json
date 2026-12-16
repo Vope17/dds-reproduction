@@ -1,0 +1,20 @@
+{
+  "fixed_utc": "2026-11-05T15:53:07.249490+00:00",
+  "source_readme_sha256": "db2c28826cac3c39a8327531e872c01c9194ad1944f02510a41bd443d56692e0",
+  "video_ids": [
+    "7HaJArMDKgI",
+    "kOMWAnxKq58",
+    "Cw0d-nqSNE8",
+    "fkps18H3SXY",
+    "7o5PYCeEo2I",
+    "6tyFAtgy4JA",
+    "LF22Ybb_pyQ",
+    "y1OCipyZefA",
+    "2LXwr2bRNic"
+  ],
+  "selection_rule": "All nine unfiltered city drive around / dashcam rows in the original DDS README, in listed order. These are source candidates; the paper's exact final nine-clip mapping is unverified. No model-outcome selection.",
+  "clip_rule": "First 600 seconds, highest available native video quality, reject current live; extract 600 original-dimension RGB PNG at 1 FPS. Preserve codec, version, source/video/frame hashes.",
+  "provenance_label": "Reacquired author-listed sources in 2026; changed-data reproduction, not canonical author PNG or verified original capture/clip mapping",
+  "existing_first_clip": "7HaJArMDKgI already measured; reuse only after input/output hash checks; remaining eight not inferred at time of this plan.",
+  "timestamp_correction": "Initial generated timestamp was 2026-11-05T15:54:00+00:00, later than the actual file creation and run start; corrected from file mtime. Selection, clip rule and IDs unchanged. The original run refers to its archived plan.json hash."
+}

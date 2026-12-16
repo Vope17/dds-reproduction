@@ -1,0 +1,64 @@
+{
+  "status": "fresh_final_report_ready_for_visual_review",
+  "started_utc": "2026-11-06T10:27:37.953094+00:00",
+  "pid": 3585164,
+  "python_version": "3.14.9 (main, Nov  2 2026, 12:21:11) [GCC 16.2.1 20260810]",
+  "generator_sha256": "a426672b8817cde66039c886b35e9a9158ed356e16b2dd142e7fc88c280d8dd2",
+  "new_report_generator_sha256": "369a68c569972df54559fffd70c87b03e9a5744e68ceda8324c41f7da0cbb0d9",
+  "requirements_report_lock_sha256": "2f71bc9dd88a43feb9fd3bdbac01da20d3882f315bac2cbeb0cdb739d0b08ee8",
+  "original_waiter_pid": 2879391,
+  "original_waiter_started_utc": "2026-11-06T07:13:19.952096+00:00",
+  "original_loaded_source_sha256": "85fe25fc5aa6366294e41628f5ec034e14a5bfdf58585191372aa5177e3dbc7f",
+  "steps": [
+    {
+      "name": "fresh_main_export",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-report/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/finalize_static_comparison.py",
+        "--export"
+      ],
+      "started_utc": "2026-11-06T16:51:48.604928+00:00",
+      "returncode": 0,
+      "ended_utc": "2026-11-06T16:52:45.875224+00:00",
+      "log_sha256": "d099706a2c569742f5f146ec7feafa8902407f4d16c1e1e2ede28328c4fadd33"
+    },
+    {
+      "name": "full_settings_audit",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/audit_trial_settings.py",
+        "--require-complete"
+      ],
+      "started_utc": "2026-11-06T16:52:45.876302+00:00",
+      "returncode": 0,
+      "ended_utc": "2026-11-06T16:52:46.439934+00:00",
+      "log_sha256": "2099e7375992dbca03dc39c7f83ba6822897853f46134102997fe4c766f64dc3"
+    }
+  ],
+  "scope": "Reporting revision only. No inference, input selection, metric or baseline changes. Manual final visual review remains required.",
+  "initial_export_sha256": {
+    "static_comparison.json": "ebe4bdf0a17fc66f8a08cde0f085f6da34b9eae87c8122eadf361fa4cf1dbdfb",
+    "static_comparison.csv": "e52550243abeceaebc2dd691b17e76c795b50c74f712925bfb29c22fb2ba8731",
+    "static_comparison.png": "cdc9731a0b9aa3ba27ebcb1f9274bc56ec362d595c9353a699fa10ffaac3f7eb",
+    "static_comparison.pdf": "5871016095440c83d635c02bfd0e79d71a461bb01a5eb17b8a1380c4cb7c483c",
+    "static_comparison.svg": "b4b58fc939d0bf1d25b6743fc752e34a2744bd6f6cd3887b852cb553f3be2ff3",
+    "static_comparison_quality_points.csv": "bf5ea2f740a305dc2c61b126f74ea9c0a0939ee52e8c95a4a021610342189482",
+    "STATIC_COMPARISON_REPORT.md": "4cf4f8b71df4b1aa70fd1aaa7473ed7403fc24cde351df070f6962097d58d12e",
+    "static_profile_audit.json": "912089cec96c62bd20f833d7573858753ba491c4b4219f95ae94ed705aa73cb9"
+  },
+  "initial_export_note": "The original waiter retained its launch-time source; its self-reported generator field read the later on-disk file. The archived launch record and source identify the actual original code.",
+  "numerical_results_unchanged": true,
+  "final_artifact_sha256": {
+    "static_comparison.json": "25d36ab3f1b8ac2f690c0972670c968e80943c15e2b9c4c52fb6c73767f9decc",
+    "static_comparison.csv": "e52550243abeceaebc2dd691b17e76c795b50c74f712925bfb29c22fb2ba8731",
+    "static_comparison.png": "eee9e45fab639553c656615ff3efc397f17c054950639cbaea22a1b41479bd88",
+    "static_comparison.pdf": "ea17f6c33ef37d94c1c6fbf346710350dc2aa5a21cf618485e08c88e7b18120a",
+    "static_comparison.svg": "2c0e8ce8c5eec7523fb9f631c7c190e854a0f3188567f7c5a90f15d372dde1bd",
+    "static_comparison_quality_points.csv": "bf5ea2f740a305dc2c61b126f74ea9c0a0939ee52e8c95a4a021610342189482",
+    "STATIC_COMPARISON_REPORT.md": "4cf4f8b71df4b1aa70fd1aaa7473ed7403fc24cde351df070f6962097d58d12e",
+    "static_profile_audit.json": "f633fdb763f03e251b36e75b23d072180c2f5aca180cc8f266d551bad90eb131"
+  },
+  "final_settings_audit_sha256": "c4b82f5a6529f2d500a30a1ba85b602b0d49825f981a1b49e2fbc4cd841479e9",
+  "manual_visual_review": "pending",
+  "ended_utc": "2026-11-06T16:52:46.441701+00:00"
+}

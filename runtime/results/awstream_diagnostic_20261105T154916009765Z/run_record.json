@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "scope": "Synthetic diagnostic, not model measurements",
+  "payload_bytes": 1000,
+  "build_profile": "release",
+  "duration_seconds": 2,
+  "build_record_sha256": "c5cedc799f84c6802581b663529b2a27131e8faa6822e393d356a14795722460",
+  "binary_sha256": {
+    "server": "fb97a9a09114f318ad5d2ff5c3f09d8b9fef74b8f170aedcc40c424e6e6932ca",
+    "client": "8526e820f4b5d66b8cdc43a5e99a72ada578c4b8366f403cf7c9a19a8dad6a8f"
+  },
+  "error": "RuntimeError('Runtime crashed during diagnostic')",
+  "server_returncode": -15,
+  "client_returncode": -6,
+  "ended_utc": "2026-11-05T15:49:16.221332+00:00"
+}

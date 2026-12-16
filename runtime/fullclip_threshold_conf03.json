@@ -1,0 +1,30 @@
+{
+ "pred_conf": 0.3,
+ "summary": {
+  "Traffic": {
+   "n": 7,
+   "mean_dds_F1": 0.696221569473456,
+   "oracle_attained": 7,
+   "oracle_dds_fewer": 0,
+   "oracle_mean_saving": -0.765263239187545,
+   "equal_budget_mean_F1_diff": -0.04606020011990429,
+   "equal_budget_dds_more_accurate": 0,
+   "hq_mean_saving": 0.5021982840767837,
+   "hq_mean_F1_diff": -0.07390032874109995,
+   "hq_dds_F1_ge": 1
+  },
+  "Dashcam": {
+   "n": 9,
+   "mean_dds_F1": 0.9274572188524057,
+   "oracle_attained": 9,
+   "oracle_dds_fewer": 2,
+   "oracle_mean_saving": -0.08911509886202917,
+   "equal_budget_mean_F1_diff": -0.0014343766086803373,
+   "equal_budget_dds_more_accurate": 2,
+   "hq_mean_saving": 0.5508387832736638,
+   "hq_mean_F1_diff": -0.027860640279279727,
+   "hq_dds_F1_ge": 0
+  }
+ },
+ "script_sha256": "f74f3f4aed2310f5e2e857cab33a1b7f63dd5d0632a663cae8a67894e43f8a3a"
+}

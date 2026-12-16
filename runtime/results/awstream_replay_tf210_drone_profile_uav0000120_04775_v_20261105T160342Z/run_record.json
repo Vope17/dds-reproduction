@@ -1,0 +1,123 @@
+{
+  "started_utc": "2026-11-05T16:03:42.651452+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_drone_profile_uav0000120_04775_v",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "91a6d969a70b2a2adf641c8db5197f3c31b759176624237b2c5ea2220f92f73a",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "84e11281a171bba2254461f2ef0259e7b558d6c72381714554e24b40f5ed0e09",
+  "target_label": "persons",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 41817,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1175471,
+  "client_pid": 1175473,
+  "warmup_started_utc": "2026-11-05T16:03:42.711921+00:00",
+  "warmup_ended_utc": "2026-11-05T16:04:42.773349+00:00",
+  "measurement_log_start_byte": 168318,
+  "measurement": {
+    "frames": 42,
+    "segments": 3,
+    "TP": 58,
+    "FP": 30,
+    "FN": 382,
+    "F1": 0.2196969696969697,
+    "media_bytes": 157353,
+    "data_wire_bytes": 157575,
+    "selected_levels": [
+      1
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T16:04:42.936482+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T16:04:42.939249+00:00",
+  "receiver_events": [
+    {
+      "level": 1,
+      "segment_id": 1,
+      "payload_bytes": 44858,
+      "wire_bytes": 44932,
+      "receiver_log_line": "2026-11-05 16:04:42.848 received data, level: 1, frame: 1, payload: 44858, wire: 44932",
+      "method": "replacement_drone_uav0000120_04775_v_stride24_first42_mpeg_0.5_38",
+      "configuration": {
+        "width": 680,
+        "skip": 0,
+        "quant": 38
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        19,
+        10,
+        154
+      ]
+    },
+    {
+      "level": 1,
+      "segment_id": 2,
+      "payload_bytes": 57657,
+      "wire_bytes": 57731,
+      "receiver_log_line": "2026-11-05 16:04:42.881 received data, level: 1, frame: 2, payload: 57657, wire: 57731",
+      "method": "replacement_drone_uav0000120_04775_v_stride24_first42_mpeg_0.5_38",
+      "configuration": {
+        "width": 680,
+        "skip": 0,
+        "quant": 38
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        17,
+        14,
+        148
+      ]
+    },
+    {
+      "level": 1,
+      "segment_id": 3,
+      "payload_bytes": 54838,
+      "wire_bytes": 54912,
+      "receiver_log_line": "2026-11-05 16:04:42.915 received data, level: 1, frame: 3, payload: 54838, wire: 54912",
+      "method": "replacement_drone_uav0000120_04775_v_stride24_first42_mpeg_0.5_38",
+      "configuration": {
+        "width": 680,
+        "skip": 0,
+        "quant": 38
+      },
+      "original_frame_interval": [
+        30,
+        42
+      ],
+      "TP_FP_FN": [
+        22,
+        6,
+        80
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "bb6a18a9a7f5c143e6c411964b2785e9ecf6103de40125901c43a8898657bd98",
+    "client.log": "22ebca0122f1a44f8dcaeae55fcc373f5192a49a5601167e1125180a1e9e5df0"
+  }
+}

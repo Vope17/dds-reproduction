@@ -1,0 +1,33 @@
+{
+ "sequence": "trafficcam_1",
+ "genre": "Traffic",
+ "video": "trafficcam_1_first306",
+ "trial": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/improve_lowqp_trafficcam_1",
+ "code_from": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_gpu_all306",
+ "configuration_sha256": "d2323c330458d0a55ebdaad5a7da77cddcc9c5b365b205c741c81165e1e98c75",
+ "low_qps": [
+  36,
+  38,
+  40
+ ],
+ "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+ "started_utc": "2026-12-01T16:32:04.885785+00:00",
+ "exit_code": 0,
+ "ended_utc": "2026-12-01T16:35:13.955830+00:00",
+ "log_sha256": "7bd19ca42109d33bf2b7537dcc670df4169b7f3e09eb1b463b4bc5893ae74953",
+ "outputs": {
+  "36": {
+   "name": "trafficcam_1_first306_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "d83661018981983832755a29fdebf6b98368bad4feb153fe6d9f3ee38dc11ad4"
+  },
+  "38": {
+   "name": "trafficcam_1_first306_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "ae62006b50a764b76e3f3c8766da143d3ef70505314339e5e09f78935c3a3262"
+  },
+  "40": {
+   "name": "trafficcam_1_first306_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "af6e2dd553efc402edc5487cc0802603c0a8c6c32c2f8e56cf2644c76575062e"
+  }
+ },
+ "status": "ok"
+}

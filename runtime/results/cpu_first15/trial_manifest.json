@@ -1,0 +1,76 @@
+{
+  "purpose": "CPU-only protocol smoke trial, not paper GPU latency results",
+  "source": "author trafficcam_1 frames 0..14, not a replacement dataset",
+  "frames": [
+    {
+      "frame": "0000000000.png",
+      "sha256": "16cfa60276b236183bc6e4f748051dc6ec09fd91b8438560841e3a17d412db5d"
+    },
+    {
+      "frame": "0000000001.png",
+      "sha256": "80deee576b64f5b97c9e0365b8c4c27664d9b6eeee177d4cf5ee01b514efc91e"
+    },
+    {
+      "frame": "0000000002.png",
+      "sha256": "43cdc1a11ffaaea8c688effb0d36ef0ff4db7a2d4345a247a6a2a18c8e11d3ae"
+    },
+    {
+      "frame": "0000000003.png",
+      "sha256": "d898b798d02bd77a1dee6a3a94368641effb83fc58b2f8f45f9f579d0f545aaa"
+    },
+    {
+      "frame": "0000000004.png",
+      "sha256": "47ca167f8285ae3be33a900064b382adc0c4c143c1d76e5d09f48eb7c9b06a07"
+    },
+    {
+      "frame": "0000000005.png",
+      "sha256": "e904d1327560a019f6b6c988a9c448675f0dbd088fc763ac30d785140c51d453"
+    },
+    {
+      "frame": "0000000006.png",
+      "sha256": "c6fd8b05a8ef370f334fefb87efd8e580331d2b687c9db1a4c34ad455d87e122"
+    },
+    {
+      "frame": "0000000007.png",
+      "sha256": "c05e511c0c96ca931215f54ca6be85ab038085b781c069ce262ba81b040040fb"
+    },
+    {
+      "frame": "0000000008.png",
+      "sha256": "7be0d9586eeca9dcbad2925d91da35843d58350feb2acd1fd21d0b4c3dc844fa"
+    },
+    {
+      "frame": "0000000009.png",
+      "sha256": "891b6e6be43866aa230387e51e77f4e00ac1fbb6a57f1031b3e8cd91ef4da499"
+    },
+    {
+      "frame": "0000000010.png",
+      "sha256": "21280508045dd6d159cd573f2a99aa8a441ef7064a5d92c1339afae1e90b8043"
+    },
+    {
+      "frame": "0000000011.png",
+      "sha256": "d10ab9d091a7abfcdfc097dba32af2ac9bcf9cca82db3b2964b36c4aff645c69"
+    },
+    {
+      "frame": "0000000012.png",
+      "sha256": "c3fca20577c39fe5e304b11f1dddc90de7158ed4914e75bb117fa1521b92e59b"
+    },
+    {
+      "frame": "0000000013.png",
+      "sha256": "692f70b6c81125e042802d54678ef1538466b4c8ffe783a6b16008249ab9f91f"
+    },
+    {
+      "frame": "0000000014.png",
+      "sha256": "804ddd4924ce94ce2894818dd20850b38a706f59192ab753641f076438c13800"
+    }
+  ],
+  "config_differences": [
+    "video name/data path",
+    "debug artifacts disabled"
+  ],
+  "methods": [
+    "gt",
+    "mpeg QP36",
+    "mpeg QP26",
+    "dds"
+  ]
+}

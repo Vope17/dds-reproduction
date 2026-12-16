@@ -1,0 +1,22 @@
+{
+  "checked": "2026-11-04",
+  "original_url": "http://people.cs.uchicago.edu/~kuntai/frozen_inference_graph.pb",
+  "original_status": "HTTP 403 reported by read-only source investigation; no author checksum obtained",
+  "candidate_name": "faster_rcnn_resnet101_coco_2018_01_28",
+  "candidate_index": "https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf1_detection_zoo.md",
+  "candidate_url": "https://storage.googleapis.com/download.tensorflow.org/models/object_detection/faster_rcnn_resnet101_coco_2018_01_28.tar.gz",
+  "candidate_head_status": 200,
+  "candidate_archive_bytes": 593445323,
+  "downloaded": true,
+  "equivalence_to_author_weights": "UNVERIFIED",
+  "policy": "Use fixed official pretrained checkpoint following user clarification; record version/hash, validate RPN outputs, and do not claim proven byte identity with unavailable author file.",
+  "paper_training_statement": {
+    "source": "https://kuntaidu.github.io/assets/doc/DDS.pdf#page=9",
+    "section": "5.1 Baselines continuation",
+    "finding": "DDS and baseline DNNs use pretrained models, without transfer learning on test-dataset samples. This does not identify the exact downloadable graph hash."
+  },
+  "archive_md5_verified": "16d426747bbd9d6a7d658a3460ac6935",
+  "archive_sha256": "ef3b36b3bc3c4057362a62e40b89dbdbef3dbb0c91f2f7df43967920d24821e5",
+  "graph_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "tensor_compatibility_verified": true
+}

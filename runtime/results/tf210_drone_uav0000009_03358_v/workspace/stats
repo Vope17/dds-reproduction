@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/replacement_drone_uav0000009_03358_v_stride24_first10_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,1097376,0,1097376,10,mpeg
+results/replacement_drone_uav0000009_03358_v_stride24_first10_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,11,1,28,0.431,171313,0,171313,10,mpeg
+results/replacement_drone_uav0000009_03358_v_stride24_first10_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,13,1,25,0.5,688591,0,688591,10,mpeg
+results/replacement_drone_uav0000009_03358_v_stride24_first10_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,17,2,21,0.596,171313,166373,337686,10,emulation

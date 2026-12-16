@@ -1,0 +1,44 @@
+{
+  "status": "validated",
+  "checked_utc": "2026-11-06T17:54:26.359157+00:00",
+  "same_four_outputs": [
+    {
+      "method": "trafficcam_1_first306_gt",
+      "output_sha256": "4b9e168a47057955bed917c1ba3f0cf8a5fbcb60b537f76b4ca459328ac838de",
+      "bytes": 17001767
+    },
+    {
+      "method": "trafficcam_1_first306_mpeg_0.8_36",
+      "output_sha256": "f4208e86e1258557e5d2123790c3be3f8b00d9b170df84929e813ef6de1a63b6",
+      "bytes": 2370388
+    },
+    {
+      "method": "trafficcam_1_first306_mpeg_0.8_26",
+      "output_sha256": "5ffe0c51fcab45ef29e0aaecfdeafa054235d14ebe8a870245946b2d876e48d1",
+      "bytes": 8653069
+    },
+    {
+      "method": "trafficcam_1_first306_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+      "output_sha256": "d83661018981983832755a29fdebf6b98368bad4feb153fe6d9f3ee38dc11ad4",
+      "bytes": 3475616
+    }
+  ],
+  "second_run_reused_outputs": false,
+  "CPU_GPU_fixed_frame_probe": {
+    "tolerance": 0.0001,
+    "cpu_valid_vehicles": 12,
+    "gpu_valid_vehicles": 12,
+    "cpu_rpn_regions": 52,
+    "gpu_rpn_regions": 52,
+    "max_box_abs_difference": 3.5762786865234375e-07,
+    "max_score_abs_difference": 1.8477439880371094e-06,
+    "gpu_conv_ops_observed": 14327,
+    "scope": "One fixed author frame and checkpoint, not all-video equivalence.",
+    "ok": true
+  },
+  "reference_sha256": "ea8d68dc4c361c8ebc54c7fe51745cec492b4457252c689b35e0767711ff3842",
+  "raw_record_sha256": {
+    "first": "441d26be5e4139d306171c3ae97679073b565e6ade7581469b1940bd15c41a96",
+    "second": "450376ed8ea022d039b033c9bf3dd233820fc3ce53d624f764df4d5274ba6502"
+  }
+}

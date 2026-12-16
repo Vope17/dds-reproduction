@@ -1,0 +1,8 @@
+tf210_dashcam_kOMWAnxKq58_600 validated
+/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_dashcam_batch_20261105T170112Z/run_record.json
+Traceback (most recent call last):
+  File "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/run_drone_batch.py", line 83, in <module>
+    run(dataset)
+  File "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/run_drone_batch.py", line 72, in run
+    raise RuntimeError('Drone trial failed: ' + name)
+RuntimeError: Drone trial failed: tf210_dashcam_Cw0d-nqSNE8_600

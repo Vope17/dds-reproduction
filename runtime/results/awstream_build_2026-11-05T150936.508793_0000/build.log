@@ -1,0 +1,450 @@
+warning: Cargo.toml: `package.edition` is unspecified, defaulting to `2015` while the latest is `2024`
+warning: `awstream` (manifest) generated 1 warning
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/acc.rs:294:33
+    |
+294 |                 (i, ::std::f64::NAN)
+    |                                 ^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated function `rand::sample`: renamed to seq::sample_iter
+ --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:6:12
+  |
+6 | use rand::{sample, thread_rng};
+  |            ^^^^^^
+
+warning: use of deprecated function `rand::sample`: renamed to seq::sample_iter
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:255:22
+    |
+255 |         let subset = sample(&mut rng, self.set.iter(), n)
+    |                      ^^^^^^
+
+warning: using `.clone()` on a double reference, which returns `&profile::Configuration<T>` instead of cloning the inner type
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:257:24
+    |
+257 |             .map(|i| *i.clone())
+    |                        ^^^^^^^^
+    |
+    = note: `#[warn(suspicious_double_ref_op)]` on by default
+
+warning: `evaluation` (lib) generated 4 warnings
+   Compiling awstream v0.1.0 (/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/runtime)
+warning: unused doc comment
+ --> src/errors.rs:3:1
+  |
+3 | /// Creates the Error, ErrorKind, ResultExt, and Result types
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+  |
+  = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+  = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary trailing semicolon
+   --> src/profile.rs:296:48
+    |
+296 |         assert_eq!(profile.init_config().v, 0);;
+    |                                                ^ help: remove this semicolon
+    |
+    = note: `#[warn(redundant_semicolons)]` (part of `#[warn(unused)]`) on by default
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+  --> src/socket.rs:72:9
+   |
+72 |         try!(self.encoder.encode(item, &mut self.buffer));
+   |         ^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+  --> src/socket.rs:65:13
+   |
+65 |             try!(self.poll_complete());
+   |             ^^^
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+   --> src/socket.rs:152:33
+    |
+152 |                     let frame = try!(self.decoder.decode_eof(&mut self.buffer));
+    |                                 ^^^
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+   --> src/socket.rs:158:38
+    |
+158 |                 if let Some(frame) = try!(self.decoder.decode(&mut self.buffer)) {
+    |                                      ^^^
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:77:49
+   |
+77 |         throughput.update(1000).expect(&errmsg);;
+   |                                                 ^ help: remove this semicolon
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:78:46
+   |
+78 |         latency_mon.update().expect(&errmsg);;
+   |                                              ^ help: remove this semicolon
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:96:59
+   |
+96 |             reporter.throughput.add(size).expect(&errmsg);;
+   |                                                           ^ help: remove this semicolon
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:212:14
+    |
+212 |             0...100 => 10.0 * ideal,
+    |              ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+    = note: `#[warn(ellipsis_inclusive_range_patterns)]` (part of `#[warn(rust_2021_compatibility)]`) on by default
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:213:16
+    |
+213 |             100...200 => 7.0 * ideal,
+    |                ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:214:16
+    |
+214 |             200...300 => 4.0 * ideal,
+    |                ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+
+warning: use of deprecated method `std::error::Error::description`: use the Display impl or to_string()
+  --> src/errors.rs:4:1
+   |
+ 4 | / error_chain!{
+ 5 | |     errors {
+ 6 | |         SourceData {
+ 7 | |             description("error in generating source data")
+...  |
+36 | | }
+   | |_^
+   |
+   = note: this warning originates in the macro `impl_error_chain_processed` which comes from the expansion of the macro `error_chain` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+  --> src/utils.rs:33:37
+   |
+33 |         assert!(init != ::std::f64::NAN);
+   |                                     ^^^
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+  --> src/utils.rs:43:39
+   |
+43 |         assert!(sample != ::std::f64::NAN);
+   |                                       ^^^
+
+warning: use of deprecated constant `std::f64::INFINITY`: replaced by the `INFINITY` associated constant on `f64`
+   --> src/server.rs:146:57
+    |
+146 |             net_latency: StreamingStat::new(::std::f64::INFINITY, 10),
+    |                                                         ^^^^^^^^
+
+warning: use of deprecated constant `std::f64::INFINITY`: replaced by the `INFINITY` associated constant on `f64`
+   --> src/server.rs:147:57
+    |
+147 |             app_latency: StreamingStat::new(::std::f64::INFINITY, 10),
+    |                                                         ^^^^^^^^
+
+warning: use of deprecated method `std::error::Error::cause`: replaced by Error::source, which can support downcasting
+  --> src/errors.rs:4:1
+   |
+ 4 | / error_chain!{
+ 5 | |     errors {
+ 6 | |         SourceData {
+ 7 | |             description("error in generating source data")
+...  |
+36 | | }
+   | |_^
+   |
+   = note: this warning originates in the macro `impl_error_chain_processed` which comes from the expansion of the macro `error_chain` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: use of deprecated method `std::error::Error::description`: use the Display impl or to_string()
+  --> src/errors.rs:42:56
+   |
+42 |         Self::from_kind(ErrorKind::SyncPoisonError(err.description().to_string()))
+   |                                                        ^^^^^^^^^^^
+
+warning: a method with this name may be added to the standard library in the future
+   --> src/socket.rs:172:43
+    |
+172 |             if 0 == try_ready!(self.inner.read_buf(&mut self.buffer)) {
+    |                                           ^^^^^^^^
+    |
+    = help: call with fully qualified syntax `tokio_io::AsyncRead::read_buf(...)` to keep using the current method
+    = warning: once this associated item is added to the standard library, the ambiguity may cause an error or change in behavior!
+    = note: for more information, see issue #48919 <https://github.com/rust-lang/rust/issues/48919>
+    = note: `#[warn(unstable_name_collisions)]` (part of `#[warn(future_incompatible)]`) on by default
+
+warning: use of deprecated method `tokio_io::AsyncRead::framed`: Use tokio_codec::Decoder::framed instead
+  --> src/server.rs:55:28
+   |
+55 |     let transport = socket.framed(AsCodec::default());
+   |                            ^^^^^^
+
+warning: use of deprecated method `bytes::BufMut::put_u64`: use put_u64_be or put_u64_le
+   --> src/lib.rs:353:13
+    |
+353 |         buf.put_u64::<BigEndian>(payload_size);
+    |             ^^^^^^^
+
+warning: multiple patterns overlap on their endpoints
+   --> src/server.rs:213:13
+    |
+212 |             0...100 => 10.0 * ideal,
+    |             ------- this range overlaps on `100_u64`...
+213 |             100...200 => 7.0 * ideal,
+    |             ^^^^^^^^^ ... with this range
+    |
+    = note: you likely meant to write mutually exclusive ranges
+    = note: `#[warn(overlapping_range_endpoints)]` on by default
+
+warning: multiple patterns overlap on their endpoints
+   --> src/server.rs:214:13
+    |
+213 |             100...200 => 7.0 * ideal,
+    |             --------- this range overlaps on `200_u64`...
+214 |             200...300 => 4.0 * ideal,
+    |             ^^^^^^^^^ ... with this range
+    |
+    = note: you likely meant to write mutually exclusive ranges
+
+warning: `awstream` (lib test) generated 24 warnings (run `cargo fix --lib -p awstream --tests` to apply 3 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.25s
+     Running unittests src/lib.rs (/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/target/debug/deps/awstream-9a13165bf20772dd)
+
+running 4 tests
+test profile::tests::test_profile_with_one_record ... ok
+test profile::tests::test_profile_stickiness ... ok
+test profile::tests::test_profile_simple_get ... ok
+test tests::encode_decode_works ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+warning: Cargo.toml: `package.edition` is unspecified, defaulting to `2015` while the latest is `2024`
+warning: `awstream` (manifest) generated 1 warning
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/acc.rs:294:33
+    |
+294 |                 (i, ::std::f64::NAN)
+    |                                 ^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated function `rand::sample`: renamed to seq::sample_iter
+ --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:6:12
+  |
+6 | use rand::{sample, thread_rng};
+  |            ^^^^^^
+
+warning: use of deprecated function `rand::sample`: renamed to seq::sample_iter
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:255:22
+    |
+255 |         let subset = sample(&mut rng, self.set.iter(), n)
+    |                      ^^^^^^
+
+warning: using `.clone()` on a double reference, which returns `&profile::Configuration<T>` instead of cloning the inner type
+   --> /home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/profiling/evaluation/src/profile.rs:257:24
+    |
+257 |             .map(|i| *i.clone())
+    |                        ^^^^^^^^
+    |
+    = note: `#[warn(suspicious_double_ref_op)]` on by default
+
+warning: `evaluation` (lib) generated 4 warnings
+   Compiling awstream v0.1.0 (/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/awstream-build/runtime)
+warning: unused doc comment
+ --> src/errors.rs:3:1
+  |
+3 | /// Creates the Error, ErrorKind, ResultExt, and Result types
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+  |
+  = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+  = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+  --> src/socket.rs:72:9
+   |
+72 |         try!(self.encoder.encode(item, &mut self.buffer));
+   |         ^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+  --> src/socket.rs:65:13
+   |
+65 |             try!(self.poll_complete());
+   |             ^^^
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+   --> src/socket.rs:152:33
+    |
+152 |                     let frame = try!(self.decoder.decode_eof(&mut self.buffer));
+    |                                 ^^^
+
+warning: use of deprecated macro `try`: use the `?` operator instead
+   --> src/socket.rs:158:38
+    |
+158 |                 if let Some(frame) = try!(self.decoder.decode(&mut self.buffer)) {
+    |                                      ^^^
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:77:49
+   |
+77 |         throughput.update(1000).expect(&errmsg);;
+   |                                                 ^ help: remove this semicolon
+   |
+   = note: `#[warn(redundant_semicolons)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:78:46
+   |
+78 |         latency_mon.update().expect(&errmsg);;
+   |                                              ^ help: remove this semicolon
+
+warning: unnecessary trailing semicolon
+  --> src/server.rs:96:59
+   |
+96 |             reporter.throughput.add(size).expect(&errmsg);;
+   |                                                           ^ help: remove this semicolon
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:212:14
+    |
+212 |             0...100 => 10.0 * ideal,
+    |              ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+    = note: `#[warn(ellipsis_inclusive_range_patterns)]` (part of `#[warn(rust_2021_compatibility)]`) on by default
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:213:16
+    |
+213 |             100...200 => 7.0 * ideal,
+    |                ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+
+warning: `...` range patterns are deprecated
+   --> src/server.rs:214:16
+    |
+214 |             200...300 => 4.0 * ideal,
+    |                ^^^ help: use `..=` for an inclusive range
+    |
+    = warning: this is accepted in the current edition (Rust 2015) but is a hard error in Rust 2021!
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html>
+
+warning: use of deprecated method `std::error::Error::description`: use the Display impl or to_string()
+  --> src/errors.rs:4:1
+   |
+ 4 | / error_chain!{
+ 5 | |     errors {
+ 6 | |         SourceData {
+ 7 | |             description("error in generating source data")
+...  |
+36 | | }
+   | |_^
+   |
+   = note: this warning originates in the macro `impl_error_chain_processed` which comes from the expansion of the macro `error_chain` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+  --> src/utils.rs:33:37
+   |
+33 |         assert!(init != ::std::f64::NAN);
+   |                                     ^^^
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+  --> src/utils.rs:43:39
+   |
+43 |         assert!(sample != ::std::f64::NAN);
+   |                                       ^^^
+
+warning: use of deprecated constant `std::f64::INFINITY`: replaced by the `INFINITY` associated constant on `f64`
+   --> src/server.rs:146:57
+    |
+146 |             net_latency: StreamingStat::new(::std::f64::INFINITY, 10),
+    |                                                         ^^^^^^^^
+
+warning: use of deprecated constant `std::f64::INFINITY`: replaced by the `INFINITY` associated constant on `f64`
+   --> src/server.rs:147:57
+    |
+147 |             app_latency: StreamingStat::new(::std::f64::INFINITY, 10),
+    |                                                         ^^^^^^^^
+
+warning: use of deprecated method `std::error::Error::cause`: replaced by Error::source, which can support downcasting
+  --> src/errors.rs:4:1
+   |
+ 4 | / error_chain!{
+ 5 | |     errors {
+ 6 | |         SourceData {
+ 7 | |             description("error in generating source data")
+...  |
+36 | | }
+   | |_^
+   |
+   = note: this warning originates in the macro `impl_error_chain_processed` which comes from the expansion of the macro `error_chain` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: use of deprecated method `std::error::Error::description`: use the Display impl or to_string()
+  --> src/errors.rs:42:56
+   |
+42 |         Self::from_kind(ErrorKind::SyncPoisonError(err.description().to_string()))
+   |                                                        ^^^^^^^^^^^
+
+warning: a method with this name may be added to the standard library in the future
+   --> src/socket.rs:172:43
+    |
+172 |             if 0 == try_ready!(self.inner.read_buf(&mut self.buffer)) {
+    |                                           ^^^^^^^^
+    |
+    = help: call with fully qualified syntax `tokio_io::AsyncRead::read_buf(...)` to keep using the current method
+    = warning: once this associated item is added to the standard library, the ambiguity may cause an error or change in behavior!
+    = note: for more information, see issue #48919 <https://github.com/rust-lang/rust/issues/48919>
+    = note: `#[warn(unstable_name_collisions)]` (part of `#[warn(future_incompatible)]`) on by default
+
+warning: use of deprecated method `tokio_io::AsyncRead::framed`: Use tokio_codec::Decoder::framed instead
+  --> src/server.rs:55:28
+   |
+55 |     let transport = socket.framed(AsCodec::default());
+   |                            ^^^^^^
+
+warning: use of deprecated method `bytes::BufMut::put_u64`: use put_u64_be or put_u64_le
+   --> src/lib.rs:353:13
+    |
+353 |         buf.put_u64::<BigEndian>(payload_size);
+    |             ^^^^^^^
+
+warning: multiple patterns overlap on their endpoints
+   --> src/server.rs:213:13
+    |
+212 |             0...100 => 10.0 * ideal,
+    |             ------- this range overlaps on `100_u64`...
+213 |             100...200 => 7.0 * ideal,
+    |             ^^^^^^^^^ ... with this range
+    |
+    = note: you likely meant to write mutually exclusive ranges
+    = note: `#[warn(overlapping_range_endpoints)]` on by default
+
+warning: multiple patterns overlap on their endpoints
+   --> src/server.rs:214:13
+    |
+213 |             100...200 => 7.0 * ideal,
+    |             --------- this range overlaps on `200_u64`...
+214 |             200...300 => 4.0 * ideal,
+    |             ^^^^^^^^^ ... with this range
+    |
+    = note: you likely meant to write mutually exclusive ranges
+
+warning: `awstream` (lib) generated 23 warnings (run `cargo fix --lib -p awstream` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.29s

@@ -1,0 +1,188 @@
+{
+  "status": "validated",
+  "started_utc": "2026-11-06T16:51:25.555290+00:00",
+  "plan_sha256": "a2d5d96907310fc22e33d9fa1d64c8bc33c2c2b4201fe8740c6521687bf2245d",
+  "steps": [
+    {
+      "profile_trial": "tf210_profile_dashcam_7HaJArMDKgI_600",
+      "status": "validated",
+      "input_manifest_sha256": "6e0d9f3daa15746632dee0d1cf268e572a64b9568d9e22cc4c3dbb944ed578e2",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_7HaJArMDKgI_600_20261105T155637Z/run_record.json",
+      "replay_record_sha256": "4aee2df0bb4f544110947e001265df0f0d9ad8a5056b9d46ce09345961f5bed0",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 3088,
+        "FP": 142,
+        "FN": 1185,
+        "F1": 0.8231374117019858,
+        "media_bytes": 13183689,
+        "data_wire_bytes": 13186649,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_kOMWAnxKq58_600",
+      "status": "validated",
+      "input_manifest_sha256": "5f67bc1d23db1e5f6e3c76cebbd71fa215fa38d9cfdae826f327e90bc94e1219",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_kOMWAnxKq58_600_20261106T165133Z/run_record.json",
+      "replay_record_sha256": "1c17447e20b95322fc43bb5405808c55a5487f898d6568862f7bcc38eecd06d1",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 3974,
+        "FP": 102,
+        "FN": 1437,
+        "F1": 0.8377780120164435,
+        "media_bytes": 11742152,
+        "data_wire_bytes": 11745112,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_Cw0d-nqSNE8_600",
+      "status": "validated",
+      "input_manifest_sha256": "effc5f716c220b1964d0400297f320e915a3d86881ef488d37f4ca692f00f13b",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_Cw0d-nqSNE8_600_20261106T165239Z/run_record.json",
+      "replay_record_sha256": "502051956760af016d0ec83a860a6d86138e9d1cfdfd2d253cc69771da78e53c",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 3369,
+        "FP": 128,
+        "FN": 1589,
+        "F1": 0.7969248965109402,
+        "media_bytes": 12220746,
+        "data_wire_bytes": 12223706,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_fkps18H3SXY_600",
+      "status": "validated",
+      "input_manifest_sha256": "5cdd3dbdce9aa27c00c768da4454e8f4da0c885e5fe90479fde37de542456c59",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_fkps18H3SXY_600_20261106T165343Z/run_record.json",
+      "replay_record_sha256": "9b7d5f9fb6522ff7854605b4f97a65da93f7d333b6856912865f1c404cd326ea",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 2996,
+        "FP": 94,
+        "FN": 1405,
+        "F1": 0.7998932051795488,
+        "media_bytes": 6750634,
+        "data_wire_bytes": 6753594,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_7o5PYCeEo2I_600",
+      "status": "validated",
+      "input_manifest_sha256": "88b7669f0a5a28cb5e8d744383bb4777719958a4947851d4b7066730c0462744",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_7o5PYCeEo2I_600_20261106T165447Z/run_record.json",
+      "replay_record_sha256": "df1d43bdeb12a529de7d943e3ef880ee41f3edc80746af07f4f535a173d3dcbe",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 1870,
+        "FP": 137,
+        "FN": 1742,
+        "F1": 0.6655988610072967,
+        "media_bytes": 3224708,
+        "data_wire_bytes": 3227668,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_6tyFAtgy4JA_600",
+      "status": "validated",
+      "input_manifest_sha256": "a0da3484ac87928e17051b40e34c6c6aa0c50b98f8c462a38ff8ec0a9c842b0d",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_6tyFAtgy4JA_600_20261106T165551Z/run_record.json",
+      "replay_record_sha256": "12906c98dc522fae31c2f7936850290075a6527b8a54316a42b023e555a21a19",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 2104,
+        "FP": 121,
+        "FN": 700,
+        "F1": 0.836746868164645,
+        "media_bytes": 13318117,
+        "data_wire_bytes": 13321077,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_LF22Ybb_pyQ_600",
+      "status": "validated",
+      "input_manifest_sha256": "5817735f41dd9729a36e149390c2049d42564c6f88a3f759547813e90a5795a8",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_LF22Ybb_pyQ_600_20261106T165655Z/run_record.json",
+      "replay_record_sha256": "fe851f8ddbc5ef421500b6a9b684ccf08e4bde07003df5243a8944582c814e85",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 1291,
+        "FP": 87,
+        "FN": 1448,
+        "F1": 0.6271556958950693,
+        "media_bytes": 2375625,
+        "data_wire_bytes": 2378585,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_y1OCipyZefA_600",
+      "status": "validated",
+      "input_manifest_sha256": "befb454488081d8667fc0d4dc49172e9bff16407c84d3a4621ee7e85afc4b32f",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_y1OCipyZefA_600_20261106T165759Z/run_record.json",
+      "replay_record_sha256": "4dc28fb4bf9f6e696e56d0101b1f3707f557a01488b6ae7f74ddec411036f7c4",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 1815,
+        "FP": 65,
+        "FN": 635,
+        "F1": 0.8383371824480369,
+        "media_bytes": 14771131,
+        "data_wire_bytes": 14774091,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_2LXwr2bRNic_600",
+      "status": "validated",
+      "input_manifest_sha256": "4b38ea6364359ae7fb940097d535cc37ccc667e28ec84d3a6e002c84a6b33eb7",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_2LXwr2bRNic_600_20261106T165903Z/run_record.json",
+      "replay_record_sha256": "bc9580727428d9008c20ab38a13330b355c5e6e11405ba325b5cde8c11bc201f",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 2321,
+        "FP": 75,
+        "FN": 1331,
+        "F1": 0.767526455026455,
+        "media_bytes": 4321371,
+        "data_wire_bytes": 4324331,
+        "selected_levels": [
+          0
+        ]
+      }
+    }
+  ],
+  "ended_utc": "2026-11-06T17:00:05.817239+00:00"
+}

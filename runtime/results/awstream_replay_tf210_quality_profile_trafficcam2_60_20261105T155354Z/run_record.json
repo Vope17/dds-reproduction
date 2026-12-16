@@ -1,0 +1,145 @@
+{
+  "started_utc": "2026-11-05T15:53:54.817852+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_quality_profile_trafficcam2_60",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "7e5a192f34c283c6c0d13cc37184fc84307022379cef75a7b4355b4e6ef2b41d",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "15bac7229c7ba10aee7d9cf004d7cc2e18c0de9ca5e559e0eb667d5d6795c98b",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 40229,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1113779,
+  "client_pid": 1113791,
+  "warmup_started_utc": "2026-11-05T15:53:54.880704+00:00",
+  "warmup_ended_utc": "2026-11-05T15:54:54.952326+00:00",
+  "measurement_log_start_byte": 166225,
+  "measurement": {
+    "frames": 60,
+    "segments": 4,
+    "TP": 977,
+    "FP": 22,
+    "FN": 468,
+    "F1": 0.7995090016366612,
+    "media_bytes": 119075,
+    "data_wire_bytes": 119371,
+    "selected_levels": [
+      0
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T15:54:55.114596+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T15:54:55.120200+00:00",
+  "receiver_events": [
+    {
+      "level": 0,
+      "segment_id": 1,
+      "payload_bytes": 30440,
+      "wire_bytes": 30514,
+      "receiver_log_line": "2026-11-05 15:54:54.992 received data, level: 0, frame: 1, payload: 30440, wire: 30514",
+      "method": "trafficcam_2_first60_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        226,
+        10,
+        109
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 2,
+      "payload_bytes": 30249,
+      "wire_bytes": 30323,
+      "receiver_log_line": "2026-11-05 15:54:55.024 received data, level: 0, frame: 2, payload: 30249, wire: 30323",
+      "method": "trafficcam_2_first60_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        258,
+        4,
+        114
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 3,
+      "payload_bytes": 29643,
+      "wire_bytes": 29717,
+      "receiver_log_line": "2026-11-05 15:54:55.058 received data, level: 0, frame: 3, payload: 29643, wire: 29717",
+      "method": "trafficcam_2_first60_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        30,
+        45
+      ],
+      "TP_FP_FN": [
+        241,
+        5,
+        130
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 4,
+      "payload_bytes": 28743,
+      "wire_bytes": 28817,
+      "receiver_log_line": "2026-11-05 15:54:55.090 received data, level: 0, frame: 4, payload: 28743, wire: 28817",
+      "method": "trafficcam_2_first60_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        45,
+        60
+      ],
+      "TP_FP_FN": [
+        252,
+        3,
+        115
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "7da622ba11b464cffa278795519c8b231a60764b97adf4e277583a7b01a2f5f5",
+    "client.log": "8d43b848bfad094a4429023d7c910bc9f4fb51f1a4bb6ae19c36679315f3c390"
+  }
+}

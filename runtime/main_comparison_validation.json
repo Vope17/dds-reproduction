@@ -1,0 +1,117 @@
+{
+  "status": "validated_against_existing_independent_analysis",
+  "recorded_utc": "2026-11-06T07:46:27.892148+00:00",
+  "preview_clips": 21,
+  "checked_clips": 21,
+  "missing_existing_analyses": [],
+  "rows": [
+    {
+      "sequence": "trafficcam_1",
+      "existing_analysis": "quality_profile306_analysis.json",
+      "selected_method": "trafficcam_1_first306_mpeg_0.8_26"
+    },
+    {
+      "sequence": "trafficcam_2",
+      "existing_analysis": "quality_profile_trafficcam2_60_analysis.json",
+      "selected_method": "trafficcam_2_first60_mpeg_0.7_34"
+    },
+    {
+      "sequence": "highway",
+      "existing_analysis": "cdnet_quality_highway_analysis.json",
+      "selected_method": "replacement_traffic_cdnet_highway_first71_mpeg_0.8_34"
+    },
+    {
+      "sequence": "traffic",
+      "existing_analysis": "cdnet_quality_traffic_analysis.json",
+      "selected_method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_40"
+    },
+    {
+      "sequence": "tramCrossroad_1fps",
+      "existing_analysis": "cdnet_quality_tramCrossroad_1fps_analysis.json",
+      "selected_method": "replacement_traffic_cdnet_tramCrossroad_1fps_first600_mpeg_0.8_30"
+    },
+    {
+      "sequence": "tunnelExit_0_35fps",
+      "existing_analysis": "cdnet_quality_tunnelExit_0_35fps_analysis.json",
+      "selected_method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_36"
+    },
+    {
+      "sequence": "turnpike_0_5fps",
+      "existing_analysis": "cdnet_quality_turnpike_0_5fps_analysis.json",
+      "selected_method": "replacement_traffic_cdnet_turnpike_0_5fps_first300_mpeg_0.8_34"
+    },
+    {
+      "sequence": "uav0000009_03358_v",
+      "existing_analysis": "drone_quality_uav0000009_03358_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000009_03358_v_stride24_first10_mpeg_0.7_26"
+    },
+    {
+      "sequence": "uav0000073_00600_v",
+      "existing_analysis": "drone_quality_uav0000073_00600_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000073_00600_v_stride24_first14_mpeg_0.7_26"
+    },
+    {
+      "sequence": "uav0000073_04464_v",
+      "existing_analysis": "drone_quality_uav0000073_04464_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000073_04464_v_stride24_first13_mpeg_0.8_28"
+    },
+    {
+      "sequence": "uav0000077_00720_v",
+      "existing_analysis": "drone_quality_uav0000077_00720_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000077_00720_v_stride24_first33_mpeg_0.7_36"
+    },
+    {
+      "sequence": "uav0000088_00290_v",
+      "existing_analysis": "drone_quality_uav0000088_00290_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000088_00290_v_stride24_first13_mpeg_0.8_34"
+    },
+    {
+      "sequence": "uav0000119_02301_v",
+      "existing_analysis": "drone_quality_uav0000119_02301_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000119_02301_v_stride24_first8_mpeg_0.5_30"
+    },
+    {
+      "sequence": "uav0000120_04775_v",
+      "existing_analysis": "drone_quality_uav0000120_04775_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000120_04775_v_stride24_first42_mpeg_0.5_28"
+    },
+    {
+      "sequence": "uav0000161_00000_v",
+      "existing_analysis": "drone_quality_uav0000161_00000_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000161_00000_v_stride24_first13_mpeg_0.7_32"
+    },
+    {
+      "sequence": "uav0000188_00000_v",
+      "existing_analysis": "drone_quality_uav0000188_00000_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000188_00000_v_stride24_first11_mpeg_0.5_34"
+    },
+    {
+      "sequence": "uav0000201_00000_v",
+      "existing_analysis": "drone_quality_uav0000201_00000_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000201_00000_v_stride24_first29_mpeg_0.7_32"
+    },
+    {
+      "sequence": "uav0000249_00001_v",
+      "existing_analysis": "drone_quality_uav0000249_00001_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000249_00001_v_stride24_first15_mpeg_0.5_36"
+    },
+    {
+      "sequence": "uav0000249_02688_v",
+      "existing_analysis": "drone_quality_uav0000249_02688_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000249_02688_v_stride24_first11_mpeg_0.5_36"
+    },
+    {
+      "sequence": "uav0000297_00000_v",
+      "existing_analysis": "drone_quality_uav0000297_00000_v_analysis.json",
+      "selected_method": "replacement_drone_uav0000297_00000_v_stride24_first7_mpeg_0.7_38"
+    },
+    {
+      "sequence": "7HaJArMDKgI",
+      "existing_analysis": "quality_profile_dashcam_7HaJArMDKgI_analysis.json",
+      "selected_method": null
+    }
+  ],
+  "unit_tests_observed": "21 passed including the real hyphenated-ID recorder CLI and frozen nine-source names",
+  "full_export_guard_observed": "Incomplete29clip scope rejected; no final main artifact exported",
+  "previous_checked_clips": 20
+}

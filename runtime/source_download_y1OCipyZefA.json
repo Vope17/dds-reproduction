@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-11-05T16:33:21.250810+00:00",
+  "status": "download_validated",
+  "source_url": "https://www.youtube.com/watch?v=y1OCipyZefA",
+  "source_readme_sha256": "db2c28826cac3c39a8327531e872c01c9194ad1944f02510a41bd443d56692e0",
+  "scope": "Original author-listed video, up to first 600 seconds, best available video; no frame sampling or dataset-alias assignment yet",
+  "command": [
+    "timeout",
+    "1800s",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-data/bin/python",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/yt-dlp",
+    "--ignore-config",
+    "--no-cache-dir",
+    "--no-playlist",
+    "--socket-timeout",
+    "20",
+    "--retries",
+    "2",
+    "--extractor-retries",
+    "1",
+    "--js-runtimes",
+    "node",
+    "--abort-on-unavailable-fragments",
+    "--write-info-json",
+    "--match-filters",
+    "!is_live",
+    "--download-sections",
+    "*0-600",
+    "-f",
+    "bestvideo/best",
+    "-o",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/y1OCipyZefA/%(id)s.%(ext)s",
+    "--print",
+    "after_move:filepath",
+    "https://www.youtube.com/watch?v=y1OCipyZefA"
+  ],
+  "python": "3.14.9 (main, Nov  2 2026, 12:21:11) [GCC 16.2.1 20260810]",
+  "yt_dlp_version": "2026.10.26",
+  "yt_dlp_sha256": "e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3",
+  "returncode": 0,
+  "output": "downloads/author_videos/y1OCipyZefA/y1OCipyZefA.mp4",
+  "bytes": 994046589,
+  "sha256": "d519f6ddf7c1ae33488b461ef78c0006a18aa72b600d6cca6f7eb152763cf15a",
+  "ffprobe_command": [
+    "ffprobe",
+    "-v",
+    "error",
+    "-select_streams",
+    "v:0",
+    "-show_entries",
+    "stream=codec_name,width,height,r_frame_rate:format=duration,size",
+    "-of",
+    "json",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/y1OCipyZefA/y1OCipyZefA.mp4"
+  ],
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "av1",
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "30/1"
+      }
+    ],
+    "format": {
+      "duration": "600.000000",
+      "size": "994046589"
+    }
+  },
+  "expected_clip_duration": 600,
+  "source_metadata_sha256": "8bf0efcc60e042599bebd1d336b10bf85c47f93179cbff3ccb53e9f4b4ecbc8a",
+  "source_metadata": {
+    "id": "y1OCipyZefA",
+    "title": "London 4K - Monday Morning - Driving Downtown UK",
+    "duration": 1540,
+    "upload_date": "20181130",
+    "is_live": false,
+    "was_live": false,
+    "live_status": "not_live"
+  },
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ended_utc": "2026-11-05T16:38:41.333781+00:00"
+}

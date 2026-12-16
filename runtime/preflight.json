@@ -1,0 +1,41 @@
+{
+  "python": "3.7.7",
+  "executable": "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv/bin/python",
+  "platform": "Linux-7.3.1-1-cachyos-x86_64-with-arch",
+  "model_present": false,
+  "frames": 306,
+  "modules": {
+    "numpy": {
+      "ok": true,
+      "version": "1.19.5"
+    },
+    "cv2": {
+      "ok": true,
+      "version": "4.5.5"
+    },
+    "yaml": {
+      "ok": true,
+      "version": "6.0.1"
+    },
+    "flask": {
+      "ok": true,
+      "version": "1.1.4"
+    },
+    "munch": {
+      "ok": true,
+      "version": "2.5.0"
+    },
+    "networkx": {
+      "ok": true,
+      "version": "2.6.3"
+    },
+    "requests": {
+      "ok": true,
+      "version": "2.31.0"
+    },
+    "tensorflow": {
+      "ok": true,
+      "version": "1.14.0"
+    }
+  }
+}

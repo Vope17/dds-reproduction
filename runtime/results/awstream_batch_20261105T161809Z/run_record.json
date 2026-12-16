@@ -1,0 +1,113 @@
+{
+  "status": "validated",
+  "started_utc": "2026-11-05T16:18:09.654012+00:00",
+  "plan_sha256": "2d4cf87bcdf24e84443f3515a1dfe9c6a978a5a90d8c32928d0ceb999da04ade",
+  "steps": [
+    {
+      "profile_trial": "tf210_cdnet_profile_highway",
+      "status": "validated",
+      "waiting_started_utc": "2026-11-05T16:18:09.654211+00:00",
+      "input_manifest_sha256": "174dc405156f0e3b18e74df395627562baddfa11d8c1d5624344bc08e1fc46a4",
+      "replay_record": "results/awstream_replay_tf210_cdnet_profile_highway_20261105T161407Z/run_record.json",
+      "replay_record_sha256": "dc582039c1a6c2a2ad2c71235ecea4ed43e9c244a7747677a555cfdbb1667785",
+      "measurement": {
+        "frames": 71,
+        "segments": 5,
+        "TP": 128,
+        "FP": 1,
+        "FN": 71,
+        "F1": 0.7804878048780488,
+        "media_bytes": 70973,
+        "data_wire_bytes": 71343,
+        "selected_levels": [
+          7
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_cdnet_profile_traffic",
+      "status": "validated",
+      "waiting_started_utc": "2026-11-05T16:18:09.765879+00:00",
+      "input_manifest_sha256": "c506422be5d3a1bab96e43ba6752f888a6581d50c3e6d2ad150d44ab458959aa",
+      "replay_record": "results/awstream_replay_tf210_cdnet_profile_traffic_20261105T161809Z/run_record.json",
+      "replay_record_sha256": "025f22398c1a30dcae8364eca51573568c6f685b36b2d96d730fae1eb91583ed",
+      "measurement": {
+        "frames": 66,
+        "segments": 5,
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "F1": 0.0,
+        "media_bytes": 40244,
+        "data_wire_bytes": 40614,
+        "selected_levels": [
+          8
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_cdnet_profile_tramCrossroad_1fps",
+      "status": "validated",
+      "waiting_started_utc": "2026-11-05T16:19:10.203351+00:00",
+      "input_manifest_sha256": "eb2d1ea5654c4195a09947172aeae2d7f2046686709c4b00d1294e8f0e4526af",
+      "replay_record": "results/awstream_replay_tf210_cdnet_profile_tramCrossroad_1fps_20261105T164005Z/run_record.json",
+      "replay_record_sha256": "b7d93dd3a2cd435acf5e571bacefb1319390316eb3c0bdc047ad5afc461da8d5",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 1811,
+        "FP": 280,
+        "FN": 2856,
+        "F1": 0.5359573838413731,
+        "media_bytes": 899072,
+        "data_wire_bytes": 902032,
+        "selected_levels": [
+          8
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_cdnet_profile_tunnelExit_0_35fps",
+      "status": "validated",
+      "waiting_started_utc": "2026-11-05T16:41:07.835813+00:00",
+      "input_manifest_sha256": "74218b4e00b582a589abfdcd06b439a45b96545d2a5c3e0e1dbf4d8e8d1370f8",
+      "replay_record": "results/awstream_replay_tf210_cdnet_profile_tunnelExit_0_35fps_20261105T165003Z/run_record.json",
+      "replay_record_sha256": "c55d2d69d9944561355ba7712bd255878cf06d7779532cfe27be0480fea13c14",
+      "measurement": {
+        "frames": 210,
+        "segments": 14,
+        "TP": 297,
+        "FP": 56,
+        "FN": 237,
+        "F1": 0.6696730552423901,
+        "media_bytes": 501920,
+        "data_wire_bytes": 502956,
+        "selected_levels": [
+          11
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_cdnet_profile_turnpike_0_5fps",
+      "status": "validated",
+      "waiting_started_utc": "2026-11-05T16:51:03.827773+00:00",
+      "input_manifest_sha256": "3495983b6410cf69dfcf59cb62bbab7d01963a1732e0506ad4535d4ee8c27da5",
+      "replay_record": "results/awstream_replay_tf210_cdnet_profile_turnpike_0_5fps_20261105T170114Z/run_record.json",
+      "replay_record_sha256": "480fd4279f1005a6a4617a77785df3f04619471fd417d6a0df890e22493f58b1",
+      "measurement": {
+        "frames": 300,
+        "segments": 20,
+        "TP": 861,
+        "FP": 44,
+        "FN": 288,
+        "F1": 0.8383641674780915,
+        "media_bytes": 537043,
+        "data_wire_bytes": 538523,
+        "selected_levels": [
+          13
+        ]
+      }
+    }
+  ],
+  "ended_utc": "2026-11-05T17:02:15.223984+00:00"
+}

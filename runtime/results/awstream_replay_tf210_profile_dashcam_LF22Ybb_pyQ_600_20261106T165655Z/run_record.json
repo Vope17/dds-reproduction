@@ -1,0 +1,937 @@
+{
+  "started_utc": "2026-11-06T16:56:55.010900+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_profile_dashcam_LF22Ybb_pyQ_600",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "5817735f41dd9729a36e149390c2049d42564c6f88a3f759547813e90a5795a8",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "15d10ab8e5bb3d59326e1155adf1696cc4a4b2cdfd8f1c2efbf08477e63abbcc",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 38055,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 939285,
+  "client_pid": 939287,
+  "warmup_started_utc": "2026-11-06T16:56:55.073599+00:00",
+  "warmup_ended_utc": "2026-11-06T16:57:55.148578+00:00",
+  "measurement_log_start_byte": 168711,
+  "measurement": {
+    "frames": 600,
+    "segments": 40,
+    "TP": 1291,
+    "FP": 87,
+    "FN": 1448,
+    "F1": 0.6271556958950693,
+    "media_bytes": 2375625,
+    "data_wire_bytes": 2378585,
+    "selected_levels": [
+      0
+    ]
+  },
+  "measurement_ended_utc": "2026-11-06T16:57:57.165550+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-06T16:57:57.170632+00:00",
+  "receiver_events": [
+    {
+      "level": 0,
+      "segment_id": 1,
+      "payload_bytes": 82097,
+      "wire_bytes": 82171,
+      "receiver_log_line": "2026-11-06 16:57:55.848 received data, level: 0, frame: 1, payload: 82097, wire: 82171",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        20,
+        1,
+        27
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 2,
+      "payload_bytes": 73422,
+      "wire_bytes": 73496,
+      "receiver_log_line": "2026-11-06 16:57:55.881 received data, level: 0, frame: 2, payload: 73422, wire: 73496",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        12,
+        2,
+        15
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 3,
+      "payload_bytes": 47221,
+      "wire_bytes": 47295,
+      "receiver_log_line": "2026-11-06 16:57:55.913 received data, level: 0, frame: 3, payload: 47221, wire: 47295",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        30,
+        45
+      ],
+      "TP_FP_FN": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 4,
+      "payload_bytes": 43192,
+      "wire_bytes": 43266,
+      "receiver_log_line": "2026-11-06 16:57:55.945 received data, level: 0, frame: 4, payload: 43192, wire: 43266",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        45,
+        60
+      ],
+      "TP_FP_FN": [
+        7,
+        4,
+        10
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 5,
+      "payload_bytes": 43328,
+      "wire_bytes": 43402,
+      "receiver_log_line": "2026-11-06 16:57:55.978 received data, level: 0, frame: 5, payload: 43328, wire: 43402",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        60,
+        75
+      ],
+      "TP_FP_FN": [
+        1,
+        1,
+        11
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 6,
+      "payload_bytes": 42612,
+      "wire_bytes": 42686,
+      "receiver_log_line": "2026-11-06 16:57:56.012 received data, level: 0, frame: 6, payload: 42612, wire: 42686",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        75,
+        90
+      ],
+      "TP_FP_FN": [
+        15,
+        3,
+        72
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 7,
+      "payload_bytes": 64110,
+      "wire_bytes": 64184,
+      "receiver_log_line": "2026-11-06 16:57:56.045 received data, level: 0, frame: 7, payload: 64110, wire: 64184",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        90,
+        105
+      ],
+      "TP_FP_FN": [
+        36,
+        4,
+        61
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 8,
+      "payload_bytes": 48119,
+      "wire_bytes": 48193,
+      "receiver_log_line": "2026-11-06 16:57:56.078 received data, level: 0, frame: 8, payload: 48119, wire: 48193",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        105,
+        120
+      ],
+      "TP_FP_FN": [
+        41,
+        2,
+        42
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 9,
+      "payload_bytes": 55298,
+      "wire_bytes": 55372,
+      "receiver_log_line": "2026-11-06 16:57:56.111 received data, level: 0, frame: 9, payload: 55298, wire: 55372",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        120,
+        135
+      ],
+      "TP_FP_FN": [
+        14,
+        1,
+        23
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 10,
+      "payload_bytes": 54791,
+      "wire_bytes": 54865,
+      "receiver_log_line": "2026-11-06 16:57:56.143 received data, level: 0, frame: 10, payload: 54791, wire: 54865",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        135,
+        150
+      ],
+      "TP_FP_FN": [
+        24,
+        4,
+        64
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 11,
+      "payload_bytes": 45287,
+      "wire_bytes": 45361,
+      "receiver_log_line": "2026-11-06 16:57:56.176 received data, level: 0, frame: 11, payload: 45287, wire: 45361",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        150,
+        165
+      ],
+      "TP_FP_FN": [
+        22,
+        5,
+        54
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 12,
+      "payload_bytes": 42633,
+      "wire_bytes": 42707,
+      "receiver_log_line": "2026-11-06 16:57:56.209 received data, level: 0, frame: 12, payload: 42633, wire: 42707",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        165,
+        180
+      ],
+      "TP_FP_FN": [
+        7,
+        1,
+        10
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 13,
+      "payload_bytes": 47937,
+      "wire_bytes": 48011,
+      "receiver_log_line": "2026-11-06 16:57:56.241 received data, level: 0, frame: 13, payload: 47937, wire: 48011",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        180,
+        195
+      ],
+      "TP_FP_FN": [
+        6,
+        0,
+        13
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 14,
+      "payload_bytes": 59810,
+      "wire_bytes": 59884,
+      "receiver_log_line": "2026-11-06 16:57:56.276 received data, level: 0, frame: 14, payload: 59810, wire: 59884",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        195,
+        210
+      ],
+      "TP_FP_FN": [
+        16,
+        2,
+        14
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 15,
+      "payload_bytes": 59061,
+      "wire_bytes": 59135,
+      "receiver_log_line": "2026-11-06 16:57:56.309 received data, level: 0, frame: 15, payload: 59061, wire: 59135",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        210,
+        225
+      ],
+      "TP_FP_FN": [
+        6,
+        1,
+        4
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 16,
+      "payload_bytes": 56433,
+      "wire_bytes": 56507,
+      "receiver_log_line": "2026-11-06 16:57:56.342 received data, level: 0, frame: 16, payload: 56433, wire: 56507",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        225,
+        240
+      ],
+      "TP_FP_FN": [
+        12,
+        1,
+        57
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 17,
+      "payload_bytes": 61758,
+      "wire_bytes": 61832,
+      "receiver_log_line": "2026-11-06 16:57:56.375 received data, level: 0, frame: 17, payload: 61758, wire: 61832",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        240,
+        255
+      ],
+      "TP_FP_FN": [
+        17,
+        8,
+        40
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 18,
+      "payload_bytes": 64502,
+      "wire_bytes": 64576,
+      "receiver_log_line": "2026-11-06 16:57:56.408 received data, level: 0, frame: 18, payload: 64502, wire: 64576",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        255,
+        270
+      ],
+      "TP_FP_FN": [
+        5,
+        1,
+        11
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 19,
+      "payload_bytes": 39257,
+      "wire_bytes": 39331,
+      "receiver_log_line": "2026-11-06 16:57:56.440 received data, level: 0, frame: 19, payload: 39257, wire: 39331",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        270,
+        285
+      ],
+      "TP_FP_FN": [
+        7,
+        1,
+        19
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 20,
+      "payload_bytes": 60543,
+      "wire_bytes": 60617,
+      "receiver_log_line": "2026-11-06 16:57:56.474 received data, level: 0, frame: 20, payload: 60543, wire: 60617",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        285,
+        300
+      ],
+      "TP_FP_FN": [
+        32,
+        4,
+        39
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 21,
+      "payload_bytes": 42069,
+      "wire_bytes": 42143,
+      "receiver_log_line": "2026-11-06 16:57:56.506 received data, level: 0, frame: 21, payload: 42069, wire: 42143",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        300,
+        315
+      ],
+      "TP_FP_FN": [
+        21,
+        0,
+        35
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 22,
+      "payload_bytes": 60187,
+      "wire_bytes": 60261,
+      "receiver_log_line": "2026-11-06 16:57:56.540 received data, level: 0, frame: 22, payload: 60187, wire: 60261",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        315,
+        330
+      ],
+      "TP_FP_FN": [
+        25,
+        2,
+        39
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 23,
+      "payload_bytes": 49253,
+      "wire_bytes": 49327,
+      "receiver_log_line": "2026-11-06 16:57:56.573 received data, level: 0, frame: 23, payload: 49253, wire: 49327",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        330,
+        345
+      ],
+      "TP_FP_FN": [
+        41,
+        3,
+        50
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 24,
+      "payload_bytes": 56381,
+      "wire_bytes": 56455,
+      "receiver_log_line": "2026-11-06 16:57:56.606 received data, level: 0, frame: 24, payload: 56381, wire: 56455",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        345,
+        360
+      ],
+      "TP_FP_FN": [
+        44,
+        0,
+        46
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 25,
+      "payload_bytes": 80608,
+      "wire_bytes": 80682,
+      "receiver_log_line": "2026-11-06 16:57:56.640 received data, level: 0, frame: 25, payload: 80608, wire: 80682",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        360,
+        375
+      ],
+      "TP_FP_FN": [
+        55,
+        1,
+        45
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 26,
+      "payload_bytes": 64835,
+      "wire_bytes": 64909,
+      "receiver_log_line": "2026-11-06 16:57:56.672 received data, level: 0, frame: 26, payload: 64835, wire: 64909",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        375,
+        390
+      ],
+      "TP_FP_FN": [
+        38,
+        1,
+        29
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 27,
+      "payload_bytes": 64582,
+      "wire_bytes": 64656,
+      "receiver_log_line": "2026-11-06 16:57:56.705 received data, level: 0, frame: 27, payload: 64582, wire: 64656",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        390,
+        405
+      ],
+      "TP_FP_FN": [
+        26,
+        2,
+        19
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 28,
+      "payload_bytes": 49507,
+      "wire_bytes": 49581,
+      "receiver_log_line": "2026-11-06 16:57:56.737 received data, level: 0, frame: 28, payload: 49507, wire: 49581",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        405,
+        420
+      ],
+      "TP_FP_FN": [
+        45,
+        1,
+        26
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 29,
+      "payload_bytes": 83645,
+      "wire_bytes": 83719,
+      "receiver_log_line": "2026-11-06 16:57:56.770 received data, level: 0, frame: 29, payload: 83645, wire: 83719",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        420,
+        435
+      ],
+      "TP_FP_FN": [
+        32,
+        0,
+        20
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 30,
+      "payload_bytes": 89169,
+      "wire_bytes": 89243,
+      "receiver_log_line": "2026-11-06 16:57:56.805 received data, level: 0, frame: 30, payload: 89169, wire: 89243",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        435,
+        450
+      ],
+      "TP_FP_FN": [
+        55,
+        2,
+        37
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 31,
+      "payload_bytes": 70736,
+      "wire_bytes": 70810,
+      "receiver_log_line": "2026-11-06 16:57:56.838 received data, level: 0, frame: 31, payload: 70736, wire: 70810",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        450,
+        465
+      ],
+      "TP_FP_FN": [
+        87,
+        2,
+        41
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 32,
+      "payload_bytes": 73783,
+      "wire_bytes": 73857,
+      "receiver_log_line": "2026-11-06 16:57:56.871 received data, level: 0, frame: 32, payload: 73783, wire: 73857",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        465,
+        480
+      ],
+      "TP_FP_FN": [
+        69,
+        4,
+        40
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 33,
+      "payload_bytes": 74068,
+      "wire_bytes": 74142,
+      "receiver_log_line": "2026-11-06 16:57:56.904 received data, level: 0, frame: 33, payload: 74068, wire: 74142",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        480,
+        495
+      ],
+      "TP_FP_FN": [
+        48,
+        3,
+        47
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 34,
+      "payload_bytes": 56857,
+      "wire_bytes": 56931,
+      "receiver_log_line": "2026-11-06 16:57:56.936 received data, level: 0, frame: 34, payload: 56857, wire: 56931",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        495,
+        510
+      ],
+      "TP_FP_FN": [
+        35,
+        0,
+        44
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 35,
+      "payload_bytes": 63766,
+      "wire_bytes": 63840,
+      "receiver_log_line": "2026-11-06 16:57:56.969 received data, level: 0, frame: 35, payload: 63766, wire: 63840",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        510,
+        525
+      ],
+      "TP_FP_FN": [
+        77,
+        5,
+        108
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 36,
+      "payload_bytes": 83355,
+      "wire_bytes": 83429,
+      "receiver_log_line": "2026-11-06 16:57:57.003 received data, level: 0, frame: 36, payload: 83355, wire: 83429",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        525,
+        540
+      ],
+      "TP_FP_FN": [
+        57,
+        2,
+        46
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 37,
+      "payload_bytes": 62607,
+      "wire_bytes": 62681,
+      "receiver_log_line": "2026-11-06 16:57:57.035 received data, level: 0, frame: 37, payload: 62607, wire: 62681",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        540,
+        555
+      ],
+      "TP_FP_FN": [
+        85,
+        3,
+        69
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 38,
+      "payload_bytes": 54260,
+      "wire_bytes": 54334,
+      "receiver_log_line": "2026-11-06 16:57:57.068 received data, level: 0, frame: 38, payload: 54260, wire: 54334",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        555,
+        570
+      ],
+      "TP_FP_FN": [
+        57,
+        2,
+        58
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 39,
+      "payload_bytes": 58344,
+      "wire_bytes": 58418,
+      "receiver_log_line": "2026-11-06 16:57:57.101 received data, level: 0, frame: 39, payload: 58344, wire: 58418",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        570,
+        585
+      ],
+      "TP_FP_FN": [
+        80,
+        6,
+        43
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 40,
+      "payload_bytes": 46202,
+      "wire_bytes": 46276,
+      "receiver_log_line": "2026-11-06 16:57:57.133 received data, level: 0, frame: 40, payload: 46202, wire: 46276",
+      "method": "author_dashcam_LF22Ybb_pyQ_1fps_first600_mpeg_0.5_40",
+      "configuration": {
+        "width": 640,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        585,
+        600
+      ],
+      "TP_FP_FN": [
+        9,
+        0,
+        12
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "c3c47f60634caeac11ca053d86488f30f789b535d7ab994c9a83d4be2a10563b",
+    "client.log": "9e8bc23c1575e4527af39b6b25d37ce765765b12d5c0651b0af389a9283536ff"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-11-06T09:11:08.406002+00:00",
+  "ended_utc": "2026-11-06T09:11:08.742155+00:00",
+  "command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-tf210/bin/python",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/audit_trial_settings.py",
+    "--require-complete"
+  ],
+  "returncode": 1,
+  "expected_returncode": 1,
+  "negative_completion_gate_passed": true,
+  "checked_profiles": 21,
+  "pending_profiles": [
+    "tf210_profile_dashcam_kOMWAnxKq58_600",
+    "tf210_profile_dashcam_Cw0d-nqSNE8_600",
+    "tf210_profile_dashcam_fkps18H3SXY_600",
+    "tf210_profile_dashcam_7o5PYCeEo2I_600",
+    "tf210_profile_dashcam_6tyFAtgy4JA_600",
+    "tf210_profile_dashcam_LF22Ybb_pyQ_600",
+    "tf210_profile_dashcam_y1OCipyZefA_600",
+    "tf210_profile_dashcam_2LXwr2bRNic_600"
+  ],
+  "audit_generator_sha256": "6501f7f5e94930d5c3be04574aa31c61778cc739434c2c348db2a2d8f6d7fb80",
+  "audit_report_sha256": "a7b52bee8646d96ace5ca667617a527c7dab2144a039f09bd0e714ebce26c5cd",
+  "stdout_sha256": "6033137f7c89f748cc58271d4ad47855a3a6fea3a1f5202451f3c605e2b3526f",
+  "stderr_sha256": "80823791b1a95f42571a9e5040901a11385d7340c23db3bdaec8d263580b064a",
+  "syntax_checked": [
+    "audit_trial_settings.py",
+    "finalize_comparison.py"
+  ],
+  "scope": "Read-only parameter/provenance audit rejects final completion while eight quality profiles remain; no new inference"
+}

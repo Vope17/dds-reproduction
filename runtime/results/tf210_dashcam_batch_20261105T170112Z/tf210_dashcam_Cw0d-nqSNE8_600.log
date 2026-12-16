@@ -1,0 +1,8 @@
+usage: run_recorded_trial.py [-h] --trial TRIAL --frames FRAMES
+                             [--source-video SOURCE_VIDEO]
+                             [--data-root DATA_ROOT]
+                             [--profile-from PROFILE_FROM]
+                             [--timeout-seconds TIMEOUT_SECONDS]
+                             [--target-label {vehicle,persons}]
+                             [--guard-empty-metrics]
+run_recorded_trial.py: error: trial must contain only letters, numbers and underscores

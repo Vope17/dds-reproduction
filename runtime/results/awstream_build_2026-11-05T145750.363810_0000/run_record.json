@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-11-05T14:57:50.363810+00:00",
+  "status": "tests_passed",
+  "original_repository": "https://github.com/awstream/awstream",
+  "original_commit": "c6be66fa176572e19c4be2b252a9bd5d1a3326c6",
+  "command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.rust/bin/cargo",
+    "test",
+    "--manifest-path",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/runtime/Cargo.toml",
+    "--jobs",
+    "2",
+    "--lib"
+  ],
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "isolation": "Local .rust compiler and .cargo cache; no host package or shell configuration changes",
+  "runtime_started": false,
+  "source_profile_sha256": "59ca7259078321ce081cbe1f9de5720d882b33c78458791ee34e9aaaddab9353",
+  "returncode": 0,
+  "cargo_lock_sha256": "bfc2ae857137bf565cb83a45b2b040fed3e07b01c653ed6b21f2c8a8bd0f2d4f",
+  "ended_utc": "2026-11-05T14:58:13.949454+00:00"
+}

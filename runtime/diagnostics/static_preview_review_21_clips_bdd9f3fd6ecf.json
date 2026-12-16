@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-11-06T09:18:42.875690+00:00",
+  "review_type": "Assistant visual inspection of the existing PNG, with CSV/JSON consistency checks",
+  "artifact_sha256": {
+    "static_comparison_preview.png": "eb88a151cdc3c1b924739bbd3318d7aba5540fdc5080f71128f2145961cb0526",
+    "static_comparison_preview.pdf": "ae31050f69068180f6e5b7e7f68f48b36c38fdcfbd78e40fb33b7b58882cc8d4",
+    "static_comparison_preview.csv": "fd6220a3696afd25d245aff702a043d55373325182283480934a1700983ca56b",
+    "static_comparison_preview.json": "bdd9f3fd6ecf8306dbdde77223709ea4440bac1f641b51686f377dac7c0a12ec"
+  },
+  "measured_clips": 21,
+  "curve_points": 504,
+  "observations": [
+    "Heading explicitly labels partial preview (21/29 clips).",
+    "Traffic/Drone matched counts agree with source JSON; the only measured Dashcam has no matched static target and is drawn as a hollow star.",
+    "Axes, legends and footer are readable, with no observed overlap or clipping.",
+    "Footer states full-clip hindsight and that this replacement comparison is not original AWStream Figure 9 or a 55% reproduction claim."
+  ],
+  "scope": "Partial preview only; the final 29-clip artifacts still require source/metric audit and a fresh visual review."
+}

@@ -1,0 +1,12 @@
+{
+  "fixed_utc": "2026-11-05T16:18:04.568390+00:00",
+  "catalog_sha256": "6e6eb604d54503910da0aa292319e93f643fb50cfcd454c7fde8f9738a178fae",
+  "profile_trials": [
+    "tf210_cdnet_profile_highway",
+    "tf210_cdnet_profile_traffic",
+    "tf210_cdnet_profile_tramCrossroad_1fps",
+    "tf210_cdnet_profile_tunnelExit_0_35fps",
+    "tf210_cdnet_profile_turnpike_0_5fps"
+  ],
+  "selection_rule": "All five fixed replacement Traffic sequences, no outcome filtering; wait for validated profiles from the currently running serial GPU producer"
+}

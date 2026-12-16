@@ -1,0 +1,365 @@
+{
+  "started_utc": "2026-11-05T16:50:03.193834+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_cdnet_profile_tunnelExit_0_35fps",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "74218b4e00b582a589abfdcd06b439a45b96545d2a5c3e0e1dbf4d8e8d1370f8",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "13f85030efe2499486de4b988e9b340af080b4a20459500c4c3beff2e176b0d6",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 56179,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1461290,
+  "client_pid": 1461292,
+  "warmup_started_utc": "2026-11-05T16:50:03.253533+00:00",
+  "warmup_ended_utc": "2026-11-05T16:51:03.315138+00:00",
+  "measurement_log_start_byte": 166889,
+  "measurement": {
+    "frames": 210,
+    "segments": 14,
+    "TP": 297,
+    "FP": 56,
+    "FN": 237,
+    "F1": 0.6696730552423901,
+    "media_bytes": 501920,
+    "data_wire_bytes": 502956,
+    "selected_levels": [
+      11
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T16:51:03.817757+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T16:51:03.820104+00:00",
+  "receiver_events": [
+    {
+      "level": 11,
+      "segment_id": 1,
+      "payload_bytes": 30094,
+      "wire_bytes": 30168,
+      "receiver_log_line": "2026-11-05 16:51:03.363 received data, level: 11, frame: 1, payload: 30094, wire: 30168",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        13,
+        2,
+        21
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 2,
+      "payload_bytes": 33790,
+      "wire_bytes": 33864,
+      "receiver_log_line": "2026-11-05 16:51:03.396 received data, level: 11, frame: 2, payload: 33790, wire: 33864",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        24,
+        7,
+        11
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 3,
+      "payload_bytes": 40470,
+      "wire_bytes": 40544,
+      "receiver_log_line": "2026-11-05 16:51:03.429 received data, level: 11, frame: 3, payload: 40470, wire: 40544",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        30,
+        45
+      ],
+      "TP_FP_FN": [
+        26,
+        1,
+        12
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 4,
+      "payload_bytes": 41086,
+      "wire_bytes": 41160,
+      "receiver_log_line": "2026-11-05 16:51:03.462 received data, level: 11, frame: 4, payload: 41086, wire: 41160",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        45,
+        60
+      ],
+      "TP_FP_FN": [
+        27,
+        2,
+        18
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 5,
+      "payload_bytes": 34750,
+      "wire_bytes": 34824,
+      "receiver_log_line": "2026-11-05 16:51:03.495 received data, level: 11, frame: 5, payload: 34750, wire: 34824",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        60,
+        75
+      ],
+      "TP_FP_FN": [
+        21,
+        4,
+        16
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 6,
+      "payload_bytes": 41317,
+      "wire_bytes": 41391,
+      "receiver_log_line": "2026-11-05 16:51:03.528 received data, level: 11, frame: 6, payload: 41317, wire: 41391",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        75,
+        90
+      ],
+      "TP_FP_FN": [
+        19,
+        2,
+        21
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 7,
+      "payload_bytes": 37695,
+      "wire_bytes": 37769,
+      "receiver_log_line": "2026-11-05 16:51:03.561 received data, level: 11, frame: 7, payload: 37695, wire: 37769",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        90,
+        105
+      ],
+      "TP_FP_FN": [
+        21,
+        10,
+        17
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 8,
+      "payload_bytes": 38344,
+      "wire_bytes": 38418,
+      "receiver_log_line": "2026-11-05 16:51:03.594 received data, level: 11, frame: 8, payload: 38344, wire: 38418",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        105,
+        120
+      ],
+      "TP_FP_FN": [
+        25,
+        5,
+        12
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 9,
+      "payload_bytes": 35341,
+      "wire_bytes": 35415,
+      "receiver_log_line": "2026-11-05 16:51:03.627 received data, level: 11, frame: 9, payload: 35341, wire: 35415",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        120,
+        135
+      ],
+      "TP_FP_FN": [
+        22,
+        7,
+        15
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 10,
+      "payload_bytes": 37507,
+      "wire_bytes": 37581,
+      "receiver_log_line": "2026-11-05 16:51:03.660 received data, level: 11, frame: 10, payload: 37507, wire: 37581",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        135,
+        150
+      ],
+      "TP_FP_FN": [
+        23,
+        0,
+        24
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 11,
+      "payload_bytes": 39949,
+      "wire_bytes": 40023,
+      "receiver_log_line": "2026-11-05 16:51:03.693 received data, level: 11, frame: 11, payload: 39949, wire: 40023",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        150,
+        165
+      ],
+      "TP_FP_FN": [
+        29,
+        7,
+        11
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 12,
+      "payload_bytes": 29710,
+      "wire_bytes": 29784,
+      "receiver_log_line": "2026-11-05 16:51:03.726 received data, level: 11, frame: 12, payload: 29710, wire: 29784",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        165,
+        180
+      ],
+      "TP_FP_FN": [
+        13,
+        0,
+        28
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 13,
+      "payload_bytes": 32794,
+      "wire_bytes": 32868,
+      "receiver_log_line": "2026-11-05 16:51:03.759 received data, level: 11, frame: 13, payload: 32794, wire: 32868",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        180,
+        195
+      ],
+      "TP_FP_FN": [
+        19,
+        8,
+        16
+      ]
+    },
+    {
+      "level": 11,
+      "segment_id": 14,
+      "payload_bytes": 29073,
+      "wire_bytes": 29147,
+      "receiver_log_line": "2026-11-05 16:51:03.792 received data, level: 11, frame: 14, payload: 29073, wire: 29147",
+      "method": "replacement_traffic_cdnet_tunnelExit_0_35fps_first210_mpeg_0.7_28",
+      "configuration": {
+        "width": 488,
+        "skip": 0,
+        "quant": 28
+      },
+      "original_frame_interval": [
+        195,
+        210
+      ],
+      "TP_FP_FN": [
+        15,
+        1,
+        15
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "39ec9a2c50f530116ff9f54e21c436bff03c4e8684700a04663b8c477d8b9bba",
+    "client.log": "d1d5b8ee4b02f38abb879eee912a82fb9bd0f7ffd74cb030ab26f950f63923bc"
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "sequence": "traffic",
+ "genre": "Traffic",
+ "video": "replacement_traffic_cdnet_traffic_first66",
+ "trial": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/improve_lowqp_traffic",
+ "code_from": "/home/vope/Projects/School/Seminar_115_1/reproduction/奇異果_DDS/runtime/results/tf210_cdnet_traffic",
+ "configuration_sha256": "cf7c72d50105ba6749de6ad679a5fe90e98914ea664b1460ac7724f8daf7c3f3",
+ "low_qps": [
+  38,
+  40
+ ],
+ "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+ "started_utc": "2026-12-01T16:29:03.812134+00:00",
+ "exit_code": 0,
+ "ended_utc": "2026-12-01T16:29:28.019449+00:00",
+ "log_sha256": "e83413aee136e4f5ac9e4c4f5aa64840478f6b46515a205b287ad4d0edb7a550",
+ "outputs": {
+  "38": {
+   "name": "replacement_traffic_cdnet_traffic_first66_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "565c69e69a5731c7a725cd0f128fcd02390e7bdb126932be2a14b580c036f6d7"
+  },
+  "40": {
+   "name": "replacement_traffic_cdnet_traffic_first66_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01",
+   "sha256": "3d1eecef804acbd5b93ce7bbb6e85890c621a28c9c2d605cf4663b34c674ead3"
+  }
+ },
+ "status": "ok"
+}

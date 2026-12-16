@@ -1,0 +1,16 @@
+{
+  "status": "validated",
+  "scope": "Synthetic diagnostic, not model measurements",
+  "payload_bytes": 31595,
+  "build_profile": "release",
+  "duration_seconds": 2,
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "received_events": 60,
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "ended_utc": "2026-11-05T15:50:35.449364+00:00"
+}

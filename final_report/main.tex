@@ -1,0 +1,320 @@
+% Seminar (I) Final Report -- DDS reproduction (Progress Check I draft)
+% Compile on Overleaf with pdfLaTeX. Switch \progresstrue back to \progressfalse
+% before the Final Report is submitted.
+\documentclass[conference]{IEEEtran}
+
+\usepackage{iftex}
+\ifPDFTeX\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular,
+    BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% ---------------------------------------------------------------
+% Progress-check switch
+\newif\ifprogress
+\progresstrue   % <- \progressfalse for the Final Report (2027/1/6)
+
+% Blue = value still to be filled in; gray italic = section planned later
+\newcommand{\fillin}[1]{\textcolor{blue}{#1}}
+\newcommand{\later}[1]{\textcolor{gray}{\textit{[#1]}}}
+
+\definecolor{boxline}{RGB}{217,119,6}
+\definecolor{boxfill}{RGB}{255,247,237}
+\newcommand{\progressbox}[4]{%
+  \noindent\fcolorbox{boxline}{boxfill}{%
+  \begin{minipage}{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}
+  \small
+  \textbf{Progress summary (#1)}\\
+  \textbf{Done:} #2\\
+  \textbf{Blocked by:} #3\\
+  \textbf{Next:} #4
+  \end{minipage}}\par\vspace{0.6em}}
+% ---------------------------------------------------------------
+
+\begin{document}
+
+\title{Reproducing and Improving DDS\\
+\large Server-Driven Video Streaming for Deep Learning Inference\\
+Seminar (I) Final Report\ifprogress{} --- Progress Check I\fi}
+
+\author{\IEEEauthorblockN{Jhih-Dong Syu (M11517003)}
+\IEEEauthorblockA{Department of Computer Science and Information Engineering\\
+National Yunlin University of Science and Technology\\
+Advisor: Tsung-Lu Michael Lee}}
+
+\maketitle
+
+\ifprogress
+\progressbox{Checkpoint I, 2026/12/16}
+{Environment built (TensorFlow 2.10, RTX 3080); the official code runs end
+to end on all 29 clips (7{,}232 frames); setup and deviation tables written
+(Sec.~III).}
+{The paper's AWStream baseline cannot be rebuilt exactly: the authors did
+not release how Fig.~9 picks AWStream's settings, and their model-weight link
+is dead (HTTP 403), so public weights and other baselines are used.}
+{Fill in the paper-vs-ours table (mean $\pm$ std over clips) and write the
+gap analysis (Progress II).}
+\fi
+
+\begin{abstract}
+\later{To be written after Progress III. Planned content: the claim we
+verify, our reproduction result on three video datasets, the main cause of
+the gap, and the effect of one improvement.}
+\end{abstract}
+
+\begin{IEEEkeywords}
+video analytics, video streaming, object detection, edge computing,
+reproducibility
+\end{IEEEkeywords}
+
+% ===============================================================
+\section{Introduction}
+
+Many video analytics systems send camera video over the network to a server
+that runs a deep neural network (DNN). Sending every frame in high quality
+costs a lot of bandwidth, while compressing the whole frame evenly can make
+small objects disappear. DDS~\cite{dds} lets the server decide which parts of
+the video need high quality: the camera first sends a low-quality video, the
+server runs the DNN on it and returns the regions it is unsure about, and the
+camera re-sends only those regions in high quality.
+
+The claim we verify is the main object-detection result of~\cite{dds}
+(Sec.~5.2 and Fig.~9(a)--(c)): compared with AWStream~\cite{awstream}, DDS
+\textbf{uses 55\% less bandwidth with the same or higher accuracy (F1)}.
+In~\cite{dds}, F1 is measured against the output of the same DNN on the
+original-quality video (confidence above 30\%), not against human labels.
+
+Our planned contributions are:
+\begin{itemize}
+\item a reproduction of the object-detection experiment on the three video
+  genres of~\cite{dds} (Traffic, Dashcam, Drone), with every deviation from
+  the original setup documented;
+\item an analysis of how the gap between our results and the reported 55\%
+  depends on data and on the choice of baseline;
+\item one improvement with a fair before/after comparison.
+\end{itemize}
+
+% Tables I and II are defined here so that they float to the first pages.
+\begin{table}[t]
+\caption{Reproduction environment (Progress I).}
+\label{tab:env}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\columnwidth}
+                >{\raggedright\arraybackslash}p{0.74\columnwidth}@{}}
+\toprule
+Item & Setting \\
+\midrule
+Code & github.com/KuntaiDu/dds~\cite{ddscode}, commit \texttt{1bf6dae};
+       tracked source not modified \\
+Model & Faster R-CNN ResNet-101, TensorFlow COCO release
+        2018-01-28~\cite{tfzoo}; frozen graph, no fine-tuning \\
+Data & Traffic 7 clips (1{,}613 frames), Dashcam 9 (5{,}400),
+       Drone 13 (219); 7{,}232 frames in total \\
+DDS setting & Low / high QP 36 / 26, resolution scale 0.8,
+              15-frame segments \\
+Reference & Same DNN on resolution 1.0, QP~24 video,
+            confidence $> 0.3$ \\
+Metrics & F1 by the author's \texttt{examine.py}; bytes / reference bytes \\
+GPU & NVIDIA RTX 3080 (10\,GB), TF32 disabled \\
+Software & Python 3.10.21, TensorFlow 2.10.1, CUDA 11.2.2,
+           cuDNN 8.1.0.77 (uv-managed, locked) \\
+Runs & Inference only (no training); two independent runs gave
+       bit-identical outputs \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\caption{Deviations from the original setup.}
+\label{tab:dev}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\textwidth}
+                >{\raggedright\arraybackslash}p{0.22\textwidth}
+                >{\raggedright\arraybackslash}p{0.27\textwidth}
+                >{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
+\toprule
+Item & Original~\cite{dds} & Ours & Reason / expected effect \\
+\midrule
+Model weights & Faster R-CNN ResNet-101 (authors' file) &
+  Same architecture, public TensorFlow COCO weights~\cite{tfzoo} &
+  Authors' download link returns HTTP 403; detections may differ slightly \\
+Framework / GPU & RTX 2080 Super; TensorFlow 1.14 in the authors'
+  environment file & TensorFlow 2.10.1, RTX 3080 &
+  TF 1.14 fails on the full GPU graph on RTX 3080; small numeric
+  differences possible \\
+Traffic data & 7 videos, 2331\,s, 24{,}789 objects (Table~1) &
+  2 author clips + 5 CDnet sequences~\cite{cdnet}, 1{,}613 frames &
+  Other videos not released; DDS gains depend on content (Sec.~5.3
+  of~\cite{dds}), so results may differ \\
+Dashcam data & 9 videos, 5361\,s, 24{,}691 objects &
+  Same 9 URLs re-downloaded; first 600\,s at 1\,FPS, 5{,}400 frames &
+  Original cut points not published; segment match not verified \\
+Drone data & 13 videos, 163\,s, 41{,}678 objects &
+  13 VisDrone-VID test-dev sequences~\cite{visdrone}, every 24th frame,
+  219 frames & Original clips not identified; few objects per clip
+  (16--445 boxes), so F1 is noisier \\
+Frame rate & Lowered to 1\,FPS & Dashcam 1\,FPS; Drone stride 24; native
+  FPS of some CDnet clips not verified & Sampling differs from 1\,FPS on
+  part of the Traffic and Drone data \\
+Network & Emulated stable network & No network; encoded bytes counted &
+  Bandwidth comparison unaffected; response delay not measured \\
+Baseline & AWStream~\cite{awstream}; selection of its settings for Fig.~9
+  not released & Static settings (resolution 0.8/0.7/0.5 $\times$ QP 26--40,
+  24 points) and a re-implementation of AWStream online
+  profiling~\cite{awstreamcode} & Exact baseline cannot be rebuilt; the
+  55\% figure may depend on which baseline is used \\
+Prediction threshold & \emph{Not reported} (reference threshold 0.3) &
+  0.5, as in the author's \texttt{examine.py}; 0.3 as a sensitivity check &
+  DDS's advantage may be sensitive to this choice \\
+Tasks & Detection, segmentation, face recognition &
+  Object detection only & Scope of this report; the 42\% and 36\% claims
+  are not tested \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% ===============================================================
+\section{Background and Original Method}
+
+DDS works on short segments of video (15 frames in the official code). Each
+segment is processed in two rounds:
+\begin{enumerate}
+\item \emph{Stream A (low quality).} The camera encodes the segment at a low
+  quality (QP~36, resolution scale 0.8) and sends it. The server runs the
+  detector and keeps the confident detections.
+\item \emph{Feedback regions.} From the region proposals of the detector,
+  the server keeps areas that probably contain an object but were not
+  detected confidently. Areas that overlap a confident detection (IoU above
+  30\%) or are too large are removed. The remaining boxes are sent back to
+  the camera.
+\item \emph{Stream B (high quality).} The camera re-encodes only the
+  feedback regions at high quality (QP~26) and sends them; the server runs
+  the detector again and merges the two sets of results.
+\end{enumerate}
+The price of DDS is extra server-side DNN inference, because part of each
+frame is analysed twice~\cite{dds}.
+
+\later{A redrawn workflow figure, with pointers to Sec.~3 and Fig.~6
+of~\cite{dds}, will be added in Progress II.}
+
+% ===============================================================
+\section{Reproduction Setup}
+
+
+Table~\ref{tab:env} lists our environment. We use the official
+implementation~\cite{ddscode} at commit
+\texttt{1bf6dae64f65b916}\allowbreak\texttt{06321ae7b60c1ce7abb849a1}.
+The tracked source files are not changed; a small adapter outside the
+repository sets the Drone object classes and handles clips where an F1
+denominator is zero. All runs, commands, versions and output hashes are
+recorded in our experiment log.
+
+\emph{Data.} Only two Traffic clips are still available from the authors (as frames).
+For Dashcam we re-downloaded the nine YouTube videos listed by the authors
+and use the first 600~s of each at 1~FPS. The remaining Traffic clips come
+from CDnet 2014~\cite{cdnet} and all Drone clips from VisDrone-VID
+test-dev~\cite{visdrone} (every 24th frame). All clips were fixed before any
+inference, and no clip was removed because of its results.
+
+\emph{Metrics.} As in~\cite{dds}, accuracy is the F1 score against the
+reference output of the same DNN on the original-quality video, and
+bandwidth is the encoded size normalized by the size of the
+reference video (resolution 1.0, QP~24). We count encoded bytes and do not send them over a
+network.
+
+\emph{Runs.} The pipeline does no training, so there is no random seed. To
+check repeatability, we ran the first 306 frames of the author clip
+\texttt{trafficcam\_1} twice in separate runs; all four output files had the
+same SHA-256 hash. We therefore report mean $\pm$ std \emph{across clips}
+instead of across seeds. As a sanity check, the same clip matches the example
+numbers in the authors' README (DDS 3{,}474\,KB vs.\ our 3{,}475\,KB, F1 0.901
+in both); details follow in Sec.~IV.
+
+\subsection{Deviations from the Original Paper}
+
+Table~\ref{tab:dev} lists every known difference from the setup in Sec.~5.1
+of~\cite{dds} and its expected effect. Settings that~\cite{dds} does not
+report are marked \emph{not reported} together with the value we use.
+
+
+% ===============================================================
+\section{Reproduction Results}
+\later{Progress II (12/23): paper vs.\ ours (mean $\pm$ std over clips), the
+verdict criterion fixed in advance, and the gap analysis.}
+
+% ===============================================================
+\section{Proposed Improvement}
+\later{Progress III (12/30): observation $\rightarrow$ hypothesis
+$\rightarrow$ one change, experiment design and first results.}
+
+% ===============================================================
+\section{Discussion and Limitations}
+\later{After Progress III.}
+
+% ===============================================================
+\section{Conclusion}
+\later{After Progress III.}
+
+% ===============================================================
+\section*{AI Tool Usage Statement}
+AI assistants (OpenAI Codex and Claude Code) were used to explain parts of
+the paper, to set up the software environment, to write and run the
+experiment and analysis scripts, and to draft this report. All numbers were
+checked against our own experiment logs by the author.
+
+\section*{Code and Data Availability}
+Our scripts, configuration files and experiment logs are kept in a private
+repository for now; a public repository will be released with the Final
+Report. Data sources are listed in Sec.~III.
+
+% ===============================================================
+\begin{thebibliography}{1}
+
+\bibitem{dds}
+K.~Du, A.~Pervaiz, X.~Yuan, A.~Chowdhery, Q.~Zhang, H.~Hoffmann, and
+J.~Jiang, ``Server-driven video streaming for deep learning inference,'' in
+\emph{Proc. ACM SIGCOMM}, 2020, pp. 557--570, doi:
+10.1145/3387514.3405887.
+
+\bibitem{ddscode}
+K.~Du \emph{et al.}, ``dds,'' GitHub repository, commit 1bf6dae. [Online].
+Available: \url{https://github.com/KuntaiDu/dds}
+
+\bibitem{awstream}
+B.~Zhang, X.~Jin, S.~Ratnasamy, J.~Wawrzynek, and E.~A. Lee, ``AWStream:
+Adaptive wide-area streaming analytics,'' in \emph{Proc. ACM SIGCOMM}, 2018,
+pp. 236--252, doi: 10.1145/3230543.3230554.
+
+\bibitem{awstreamcode}
+AWStream, ``awstream,'' GitHub repository, commit c6be66f. [Online].
+Available: \url{https://github.com/awstream/awstream}
+
+\bibitem{tfzoo}
+TensorFlow, ``faster\_rcnn\_resnet101\_coco (2018-01-28),'' in \emph{TensorFlow 1
+Detection Model Zoo}. [Online]. Available:
+\url{https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf1_detection_zoo.md}
+
+\bibitem{cdnet}
+ChangeDetection.net, ``CDnet 2014 dataset.'' [Online]. Available:
+\url{https://changedetection.vitalab.usherbrooke.ca/dataset2014/}
+
+\bibitem{visdrone}
+VisDrone, ``VisDrone-Dataset,'' GitHub repository. [Online]. Available:
+\url{https://github.com/VisDrone/VisDrone-Dataset}
+
+\end{thebibliography}
+
+\end{document}

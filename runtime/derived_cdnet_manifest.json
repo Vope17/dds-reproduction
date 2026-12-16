@@ -1,0 +1,113 @@
+{
+  "status": "validated",
+  "datasets": [
+    {
+      "name": "replacement_traffic_cdnet_highway",
+      "sequence_id": "highway",
+      "frames": 71,
+      "target_label": "vehicle",
+      "guard_empty_metrics": true,
+      "source_manifest_sha256": "5c0cc3247de369ca7f04a50da02cafb56fe2ce60311e193905298e1a14a8d060",
+      "dimensions": [
+        [
+          320,
+          240
+        ]
+      ]
+    },
+    {
+      "name": "replacement_traffic_cdnet_traffic",
+      "sequence_id": "traffic",
+      "frames": 66,
+      "target_label": "vehicle",
+      "guard_empty_metrics": true,
+      "source_manifest_sha256": "d78e591e0f6741231951077aae0ffabcc29b2323669923a6f08586a4b4fd7c29",
+      "dimensions": [
+        [
+          320,
+          240
+        ]
+      ]
+    },
+    {
+      "name": "replacement_traffic_cdnet_tramCrossroad_1fps",
+      "sequence_id": "tramCrossroad_1fps",
+      "frames": 600,
+      "target_label": "vehicle",
+      "guard_empty_metrics": true,
+      "source_manifest_sha256": "870a28c86c35b4fe2fdb328c12667299f655ab041c2316e7c474c6d91471a8c8",
+      "dimensions": [
+        [
+          640,
+          350
+        ]
+      ]
+    },
+    {
+      "name": "replacement_traffic_cdnet_tunnelExit_0_35fps",
+      "sequence_id": "tunnelExit_0_35fps",
+      "frames": 210,
+      "target_label": "vehicle",
+      "guard_empty_metrics": true,
+      "source_manifest_sha256": "66500090898a5a4dc750a82f7279252ee0e6690f34bb05633d5a936bde05521e",
+      "dimensions": [
+        [
+          700,
+          440
+        ]
+      ]
+    },
+    {
+      "name": "replacement_traffic_cdnet_turnpike_0_5fps",
+      "sequence_id": "turnpike_0_5fps",
+      "frames": 300,
+      "target_label": "vehicle",
+      "guard_empty_metrics": true,
+      "source_manifest_sha256": "5e8c50f8722258b5d7e1ed2c05d4a0518075945c5c07f6ee6cc2af97811b22b2",
+      "dimensions": [
+        [
+          320,
+          240
+        ]
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "file": "cdnet_highway.zip",
+      "bytes": 27834143,
+      "sha256": "44878b640a1c8c9e9a5fb5c447c596c7d21ccdf032dfc3f869313375fb1b210c",
+      "crc_ok": true,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/baseline/highway.zip"
+    },
+    {
+      "file": "cdnet_traffic.zip",
+      "bytes": 15306957,
+      "sha256": "c130706a68ec34e853e18af53113338ac6bfb6e0870790ae2b54e4e1895bf288",
+      "crc_ok": true,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/cameraJitter/traffic.zip"
+    },
+    {
+      "file": "cdnet_tramCrossroad_1fps.zip",
+      "bytes": 25559996,
+      "sha256": "d5c474bdf9264016401416a0076a7011a5bb2279d47e05b73481d2a5a4e225dc",
+      "crc_ok": true,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/lowFramerate/tramCrossroad_1fps.zip"
+    },
+    {
+      "file": "cdnet_tunnelExit_0_35fps.zip",
+      "bytes": 151632729,
+      "sha256": "3b93084fd9e8864adbd6274fac56f47fd283bd08bc0bdd697052595f83f8b70b",
+      "crc_ok": true,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/lowFramerate/tunnelExit_0_35fps.zip"
+    },
+    {
+      "file": "cdnet_turnpike_0_5fps.zip",
+      "bytes": 17346877,
+      "sha256": "19eb44e7ab963cf492ddbbcc2e299b85eebce62c2611989c13625505ba55dc53",
+      "crc_ok": true,
+      "url": "https://changedetection.vitalab.usherbrooke.ca/static/dataset/lowFramerate/turnpike_0_5fps.zip"
+    }
+  ],
+  "total_sampled_frames": 1247
+}

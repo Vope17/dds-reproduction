@@ -1,0 +1,41 @@
+{
+  "started_utc": "2026-11-05T15:47:49.369476+00:00",
+  "status": "failed",
+  "profile_trial": "tf210_quality_profile306",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "e7ca93a61fdf8e10369826f8c811447f13e68796b129a4b0980118e9a93bf6df",
+  "input_manifest_sha256": "1ee9aa448963f0b5f25a2a69aa5e59c6d089c4568f77e371f570f9b36a74c68e",
+  "build_record_sha256": "c5cedc799f84c6802581b663529b2a27131e8faa6822e393d356a14795722460",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "e0dc87ec5c8e19c95db22a06c430d6e5d8825938714ae728255f9afaadd8da75",
+  "target_label": "vehicle",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 47959,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "fb97a9a09114f318ad5d2ff5c3f09d8b9fef74b8f170aedcc40c424e6e6932ca",
+    "client": "8526e820f4b5d66b8cdc43a5e99a72ada578c4b8366f403cf7c9a19a8dad6a8f"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1095893,
+  "client_pid": 1095895,
+  "warmup_started_utc": "2026-11-05T15:47:49.429275+00:00",
+  "error": "RuntimeError('Native client/server stopped during fixed warmup')",
+  "server_returncode": -15,
+  "client_returncode": -6,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T15:47:49.630949+00:00",
+  "receiver_events": [],
+  "log_sha256": {
+    "server.log": "f44c9be3dc8352e6e2b7f64a8433fc12eebf41bb4fe753b1e0fdf0641ac048f4",
+    "client.log": "15f48b139787de5f6c18781038c992c47062b7065bede000b31f6f9a54350915"
+  }
+}

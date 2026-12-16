@@ -1,0 +1,35 @@
+{
+  "target_label": "persons",
+  "coco_ids": [
+    1,
+    2,
+    4
+  ],
+  "scope": "Change task label only; preserve model, ROI logic and matching. Guard undefined divisions: F1 is null when both reference and prediction have no qualifying targets.",
+  "files": [
+    {
+      "source": "backend/server.py",
+      "source_sha256": "4d7711f764710d242ac9bc8b10d48cb888e1967f00882403fabc9b83f6fe3fc1",
+      "adapted_sha256": "3535b8f30e75cf3d6a139113f4aacb3ac4b974bfa3e4c5e9655ccf02f9cb9a55",
+      "patch": "--- upstream/backend/server.py\n+++ trial/backend/server.py\n@@ -26,7 +26,7 @@\n         self.nframes = nframes\n         self.last_requested_regions = None\n \n-        self.logger.info(\"Server started\")\n+        self.logger.info(\"Server started (target=persons; source=%s)\", __file__)\n \n     def reset_state(self, nframes):\n         self.curr_fid = 0\n@@ -146,7 +146,7 @@\n         # Divide RPN results into detections and RPN regions\n         for single_result in batch_results.regions:\n             if (single_result.conf > self.config.prune_score and\n-                    single_result.label == \"vehicle\"):\n+                    single_result.label == \"persons\"):\n                 detections.add_single_result(\n                     single_result, self.config.intersection_threshold)\n             else:\n"
+    },
+    {
+      "source": "dds_utils.py",
+      "source_sha256": "c76efd4745235b98e1c4418c888c5ec92f8767df3638b62589bd5cc3b31c7cf7",
+      "adapted_sha256": "adbbfdb27d2554c1801e03fa29a3ff8794db47a1afdf4aeae266ee25afa6c611",
+      "patch": "--- upstream/dds_utils.py\n+++ trial/dds_utils.py\n@@ -733,7 +733,7 @@\n \n def filter_results(bboxes, gt_flag, gt_confid_thresh, mpeg_confid_thresh,\n                    max_area_thresh_gt, max_area_thresh_mpeg):\n-    relevant_classes = [\"vehicle\"]\n+    relevant_classes = [\"persons\"]\n     if gt_flag:\n         confid_thresh = gt_confid_thresh\n         max_area_thresh = max_area_thresh_gt\n@@ -818,9 +818,9 @@\n     fn = sum(fn_list)\n     count = sum(count_list)\n     return (tp, fp, fn, count,\n-            round(tp/(tp+fp), 3),\n-            round(tp/(tp+fn), 3),\n-            round((2.0*tp/(2.0*tp+fp+fn)), 3))\n+            (round(tp/(tp+fp), 3) if (tp+fp) else 0.0),\n+            (round(tp/(tp+fn), 3) if (tp+fn) else 0.0),\n+            (round((2.0*tp/(2.0*tp+fp+fn)), 3) if (2.0*tp+fp+fn) else None))\n \n \n def write_stats_txt(fname, vid_name, config, f1, stats,\n"
+    },
+    {
+      "source": "workspace/examine.py",
+      "source_sha256": "157bd94314a0a73ea9e5902d3aeac481d5659ebb1d58ef8998e64c10d2fe5f29",
+      "adapted_sha256": "03a714c0f550e82db5ec4d06ebc67a0a2b4c848171b62eb8e46d306bd126cc74",
+      "patch": "--- upstream/workspace/examine.py\n+++ trial/workspace/examine.py\n@@ -22,7 +22,7 @@\n max_area_thresh_mpeg_list = max_area_thresh_gt_list\n \n iou_thresh = 0.3\n-relevant_classes = 'vehicle'\n+relevant_classes = 'persons'\n \n def parse_stats(stats_path):\n \tfname_to_size = {}\n@@ -154,7 +154,7 @@\n \tfp = sum(fp_list)\n \tfn = sum(fn_list)\n \tcount = sum(count_list)\n-\treturn tp, fp, fn, count, round(tp/(tp+fp),3), round(tp/(tp+fn),3), round((2.0*tp/(2.0*tp+fp+fn)),3)\n+\treturn tp, fp, fn, count, (round(tp/(tp+fp),3) if (tp+fp) else 0.0), (round(tp/(tp+fn),3) if (tp+fn) else 0.0), (round((2.0*tp/(2.0*tp+fp+fn)),3) if (2.0*tp+fp+fn) else None)\n \n fname_to_size = parse_stats(stats_file)\n MAX_FID = -1\n"
+    },
+    {
+      "source": "play_video.py",
+      "source_sha256": "3d1b10e2d93f07687478b5340e24d849189a81f976d6b2465aa1c42bb3c8b665",
+      "adapted_sha256": "3d1b10e2d93f07687478b5340e24d849189a81f976d6b2465aa1c42bb3c8b665",
+      "patch": ""
+    }
+  ]
+}

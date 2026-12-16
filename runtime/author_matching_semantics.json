@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-11-06T10:21:33.319055+00:00",
+  "trial": "tf210_profile_dashcam_kOMWAnxKq58_600",
+  "method": "author_dashcam_kOMWAnxKq58_1fps_first600_mpeg_0.7_34",
+  "evaluator_sha256": "54616f16fd2c5fc42f56eec908e3f55aa3fbac987e305d3c64a757f7d1f6dfd6",
+  "run_record_sha256": "228009826cb838b6712cdd88d3577a52938be4d97c7506fda6aea3da8f3e9b9f",
+  "TP_matched_predictions": 4148,
+  "FP_predictions": 55,
+  "FN_unmatched_GT": 1269,
+  "matched_GT_count": 4188,
+  "eligible_GT": 5457,
+  "exact_author_F1": 0.8623700623700624,
+  "source_observation": "Author eval independently asks whether each prediction overlaps any GT and each GT overlaps any prediction; it does not enforce a one-to-one assignment.",
+  "scope": "Preserved author metric, not a change to the results. TP plus FN is not necessarily the eligible GT count."
+}

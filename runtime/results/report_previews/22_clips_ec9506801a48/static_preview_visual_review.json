@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-11-06T10:21:32.901092+00:00",
+  "review_type": "Assistant visual inspection of the revised PNG and new per-clip curve, with JSON consistency checks",
+  "measured_clips": 22,
+  "curve_points": 528,
+  "artifact_sha256": {
+    "static_comparison_preview.png": "90abd4d39a8c8e6e9b9018d0e4cdb9340d5964e430620daae32a034ba502f71c",
+    "static_comparison_preview.pdf": "9a004b6c2a95c169f6107d6fc679e8c4867f0fdcfc8090bea0d2ad317ecb56e2",
+    "static_comparison_preview.csv": "acf396177024576dd4e650f51a596e9eeb6d29acb5af603424aafe62d63c9abd",
+    "static_comparison_preview.json": "ec9506801a488b9d9fecb17edebb93e9a9da5d33b9e40b487b76aa83291a7275"
+  },
+  "observations": [
+    "Partial preview clearly labels 22/29 clips.",
+    "Both unattained Dashcam stars are fully inside the axes after right-padding correction.",
+    "Traffic/Drone pairs, two unmatched Dashcam clips, legends and replacement-comparison footer agree with JSON and are readable.",
+    "The second Dashcam curve displays all24 points and DDS above the best static F1; the target baseline remains null."
+  ],
+  "scope": "Partial preview only. Existing long-running waiter retains its original loaded source; a fresh final export and visual review are required after it ends."
+}

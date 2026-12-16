@@ -1,0 +1,123 @@
+{
+  "started_utc": "2026-11-05T16:00:41.345562+00:00",
+  "status": "validated",
+  "profile_trial": "tf210_drone_profile_uav0000077_00720_v",
+  "scope": "Changed-data native AWStream trace replay; offline full-clip profile, unlimited loopback, accelerated segment clock",
+  "protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "input_manifest_sha256": "1d8f035a35da8a7f3972b40b5fbf91268a367066067745b868019080c479a632",
+  "build_record_sha256": "1b0601e4f77174dc63550b4f20c4a9aba53eb54d341232fbf29a29627ec1ccf3",
+  "runner_sha256": "1fa67fe4d4103cec4b7770231e86b47a28cb78d44b29451ea257c1e3b3731fc1",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "4e1441ad28ceb96ea39374110bf61c166bec1e5bf1577984e3630e2435eacda6",
+  "target_label": "persons",
+  "warmup_seconds": 60,
+  "native_tick_ms": 33,
+  "loopback_port": 40443,
+  "server_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/server"
+  ],
+  "client_command": [
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/awstream-build/target/release/client"
+  ],
+  "binary_sha256": {
+    "server": "662c1e0cf9fae67986c590d0cb217911e239ce0cf92847ffc75da97ab83ced82",
+    "client": "53044158c0fdcebeb2fb957249e4b17e3b8a39e097795740732adc1d057faa0c"
+  },
+  "primary_bytes_definition": "Encoded MP4 media payload across one full cycle; excludes warmup, probes and control messages",
+  "wire_bytes_definition": "Data message framing plus payload only; excludes probes/control; not total network traffic",
+  "server_pid": 1151693,
+  "client_pid": 1151696,
+  "warmup_started_utc": "2026-11-05T16:00:41.405111+00:00",
+  "warmup_ended_utc": "2026-11-05T16:01:41.463827+00:00",
+  "measurement_log_start_byte": 167227,
+  "measurement": {
+    "frames": 33,
+    "segments": 3,
+    "TP": 3,
+    "FP": 4,
+    "FN": 36,
+    "F1": 0.13043478260869565,
+    "media_bytes": 145068,
+    "data_wire_bytes": 145290,
+    "selected_levels": [
+      0
+    ]
+  },
+  "measurement_ended_utc": "2026-11-05T16:01:41.644998+00:00",
+  "server_returncode": -15,
+  "client_returncode": -15,
+  "termination_expected": true,
+  "ended_utc": "2026-11-05T16:01:41.647371+00:00",
+  "receiver_events": [
+    {
+      "level": 0,
+      "segment_id": 1,
+      "payload_bytes": 74928,
+      "wire_bytes": 75002,
+      "receiver_log_line": "2026-11-05 16:01:41.543 received data, level: 0, frame: 1, payload: 74928, wire: 75002",
+      "method": "replacement_drone_uav0000077_00720_v_stride24_first33_mpeg_0.5_40",
+      "configuration": {
+        "width": 680,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        0,
+        15
+      ],
+      "TP_FP_FN": [
+        3,
+        1,
+        29
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 2,
+      "payload_bytes": 59621,
+      "wire_bytes": 59695,
+      "receiver_log_line": "2026-11-05 16:01:41.576 received data, level: 0, frame: 2, payload: 59621, wire: 59695",
+      "method": "replacement_drone_uav0000077_00720_v_stride24_first33_mpeg_0.5_40",
+      "configuration": {
+        "width": 680,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        15,
+        30
+      ],
+      "TP_FP_FN": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "level": 0,
+      "segment_id": 3,
+      "payload_bytes": 10519,
+      "wire_bytes": 10593,
+      "receiver_log_line": "2026-11-05 16:01:41.608 received data, level: 0, frame: 3, payload: 10519, wire: 10593",
+      "method": "replacement_drone_uav0000077_00720_v_stride24_first33_mpeg_0.5_40",
+      "configuration": {
+        "width": 680,
+        "skip": 0,
+        "quant": 40
+      },
+      "original_frame_interval": [
+        30,
+        33
+      ],
+      "TP_FP_FN": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "log_sha256": {
+    "server.log": "18b3f75ae40dfaa49f2c722b4d40369767e7aba06af7c3fa9b11c2c882359250",
+    "client.log": "5c0146ef599992d0aed8bdfeac9e42dde81970376b67a7181d561651603da585"
+  }
+}

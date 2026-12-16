@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-06T07:13:21.128378+00:00",
+  "status": "fixed_and_resumed",
+  "failure": "Original trial-name validator rejected the legal hyphen in author video ID Cw0d-nqSNE8 before creating the third inference trial.",
+  "failed_batch": "results/tf210_dashcam_batch_20261105T170112Z/run_record.json",
+  "failed_child_returncode": 2,
+  "completed_second_trial": "results/tf210_dashcam_kOMWAnxKq58_600/run_record.json",
+  "regression_command": ".venv-data/bin/python -m unittest discover -s runtime -p test_runtime_identifiers.py",
+  "red_observed": "Real recorder CLI rejected hyphenated ID instead of reaching frames=0 validation.",
+  "green_observed": "21 tests passed, including the real recorder CLI, all nine frozen catalog trial/report names, and rejection of traversal/shell characters.",
+  "fix": "Common runtime_identifiers validator permits ASCII letters, digits, underscores and hyphens. Author model and algorithms unchanged; old helper versions archived by SHA256.",
+  "retry_policy": "Original first/second validated outputs are hash-verified and reused; third trial did not previously exist. Failed batch and watcher records retained in their timestamped results directories.",
+  "third_full_protocol_validated": {
+    "record": "results/tf210_dashcam_Cw0d-nqSNE8_600/run_record.json",
+    "frames": 600,
+    "gpu_devices_created": 4,
+    "ended_utc": "2026-11-06T07:32:25.728684+00:00",
+    "all_three_steps_returncode_zero": true
+  }
+}

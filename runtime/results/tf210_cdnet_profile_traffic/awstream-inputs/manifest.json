@@ -1,0 +1,805 @@
+{
+  "status": "validated",
+  "profile_trial": "tf210_cdnet_profile_traffic",
+  "frames": 66,
+  "profile_run_record_sha256": "8370f47d397d4390de3efbd5e1f24f081f9c9d2a997507a877201122330eca60",
+  "model_sha256": "cfa9a1483faf30c7d073188a337721a1ed489998262f6adef0cbf6c5b7a72fb5",
+  "data_manifest_sha256": "76af5699bdaea5a9a2efbd914bff9be9556567b433470aa91277830a9e3d0357",
+  "batch_size": 15,
+  "segment_intervals": [
+    [
+      0,
+      15
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      30,
+      45
+    ],
+    [
+      45,
+      60
+    ],
+    [
+      60,
+      66
+    ]
+  ],
+  "segment_count": 5,
+  "target_label": "vehicle",
+  "native_tick_ms": 33,
+  "replay_protocol_sha256": "6006444132b2fa3df273c6534dafd9940886d5d89d4f3c252849722b2fd82a94",
+  "evaluator_sha256": "54616f16fd2c5fc42f56eec908e3f55aa3fbac987e305d3c64a757f7d1f6dfd6",
+  "log_sources": {
+    "results/tf210_cdnet_profile_traffic/protocol.log": "f4aba3b9e5d2f730783e36dc36641b34cba2c3cb97a1ece1ebf60c21a6899f8e",
+    "results/tf210_cdnet_traffic/protocol.log": "64813d6c779da0f870e50034185fb5f373274d5d27b6bcc710976124a97778fe"
+  },
+  "frontier": [
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_40",
+      "total_bytes": 20891,
+      "base_bytes": 20891,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "c539124a10b08a272adc4b07aca9efa61699ef1c32a870019ed2e18d8ae34596",
+      "result_rows": 213,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 160,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        4900,
+        4506,
+        3550,
+        4580,
+        3355
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_38",
+      "total_bytes": 24019,
+      "base_bytes": 24019,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "8abb9164555df3ac0d8ff49e7fbe9f432275382736c81794fcbb7ff23b463a86",
+      "result_rows": 220,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 160,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        5663,
+        5232,
+        4032,
+        5271,
+        3821
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_36",
+      "total_bytes": 28202,
+      "base_bytes": 28202,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "82a3a4ebb989de08619f81dc919ea077e0d0f48234f2e7a4c0df55cecabdd38d",
+      "result_rows": 209,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 160,
+        "skip": 0,
+        "quant": 36
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        6697,
+        6255,
+        4615,
+        6228,
+        4407
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.7_40",
+      "total_bytes": 28527,
+      "base_bytes": 28527,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "2b58fbf589b91c659fb4628e67628d50bd27713381fd5c25954c5974bcf36960",
+      "result_rows": 223,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        7003,
+        6054,
+        5178,
+        6091,
+        4201
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.8_40",
+      "total_bytes": 31122,
+      "base_bytes": 31122,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "1b1047d5d90ffd82a243526d5c73a7ef84f7d44d0708bf85f67ebae6cacf040a",
+      "result_rows": 224,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 256,
+        "skip": 0,
+        "quant": 40
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        7486,
+        6749,
+        5788,
+        6524,
+        4575
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.7_38",
+      "total_bytes": 33230,
+      "base_bytes": 33230,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "133bf2b1799090dc59aa450df832bce3a57748f49d057d3ef833ae2d2f121680",
+      "result_rows": 198,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        8175,
+        7106,
+        5917,
+        7162,
+        4870
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_34",
+      "total_bytes": 33599,
+      "base_bytes": 33599,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "1bffe5ea7df45ca6b05d16b4627caa69bee3edc9d9c6db69d196440bdf501577",
+      "result_rows": 192,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 160,
+        "skip": 0,
+        "quant": 34
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        8085,
+        7364,
+        5471,
+        7420,
+        5259
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.8_38",
+      "total_bytes": 36524,
+      "base_bytes": 36524,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "7334525e01971becf6ec22a1bbe1325d58468e1b482bb178e93eb8a3ce8fb198",
+      "result_rows": 250,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 256,
+        "skip": 0,
+        "quant": 38
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        8827,
+        7919,
+        6742,
+        7682,
+        5354
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.7_36",
+      "total_bytes": 40244,
+      "base_bytes": 40244,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "92f63b92faa69a6b224cbaa5bc596ad360926cfdbaae471c8708af25fd969963",
+      "result_rows": 204,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 36
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        10277,
+        8567,
+        6969,
+        8665,
+        5766
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_32",
+      "total_bytes": 41006,
+      "base_bytes": 41006,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "62559d2b65a020bd5a56fad84eabb351ea486c2a4087b51304f2f0f1e8465940",
+      "result_rows": 217,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 160,
+        "skip": 0,
+        "quant": 32
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        9890,
+        9109,
+        6764,
+        9026,
+        6217
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.8_36",
+      "total_bytes": 44328,
+      "base_bytes": 44328,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "2c1e48b3fe123a897e9964a5b8a4822450af85b02982be8cca628f4306204e56",
+      "result_rows": 193,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 256,
+        "skip": 0,
+        "quant": 36
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        10605,
+        9558,
+        8316,
+        9350,
+        6499
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.7_34",
+      "total_bytes": 48918,
+      "base_bytes": 48918,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "176e338a255637aad45a980da66d2424d45fb40e85fbce6274ec51aad603ba91",
+      "result_rows": 188,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.7,
+      "configuration": {
+        "width": 224,
+        "skip": 0,
+        "quant": 34
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        12325,
+        10367,
+        8766,
+        10572,
+        6888
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.5_30",
+      "total_bytes": 50748,
+      "base_bytes": 50748,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "92b82917d7a2a51ea8d871f1197fe88502c8cdb0c53e6b6c5feaa5a1a8868bb1",
+      "result_rows": 198,
+      "F1_from_author_examine": 0.0,
+      "resolution": 0.5,
+      "configuration": {
+        "width": 160,
+        "skip": 0,
+        "quant": 30
+      },
+      "exact_F1": 0.0,
+      "profile_accuracy": 0.0,
+      "segment_bytes": [
+        12178,
+        11314,
+        8724,
+        11015,
+        7517
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "replacement_traffic_cdnet_traffic_first66_mpeg_0.8_34",
+      "total_bytes": 54722,
+      "base_bytes": 54722,
+      "second_phase_bytes": 0,
+      "frame_count": 66,
+      "first_frame": 0,
+      "last_frame": 65,
+      "output_sha256": "bb507ac9b5dd199254684353d150c7eb14e3502d0f29716f5358e515f6a4c5d5",
+      "result_rows": 191,
+      "F1_from_author_examine": 1.0,
+      "resolution": 0.8,
+      "configuration": {
+        "width": 256,
+        "skip": 0,
+        "quant": 34
+      },
+      "exact_F1": 1.0,
+      "profile_accuracy": 1.0,
+      "segment_bytes": [
+        13291,
+        11651,
+        10445,
+        11462,
+        7873
+      ],
+      "segment_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "all_configuration_count": 24,
+  "csv_sha256": {
+    "profile.csv": "605f47b9bf37dce95fdca32d9823222181b9a7f0302994f44abc4d40ebb71187",
+    "source.csv": "cca7238f7b963e5ab52fc91eb371cf639033191c30bfb5659d90e5cd02dd7523",
+    "stat.csv": "8857ea5bef144ff75c0cb545d6527e03169d08915d2bbb1a20eff7e4f649a9ad"
+  },
+  "empty_accuracy_policy": "Undefined accuracy is retained as null; native unused profile accuracy field uses 0 only for control ordering, not a reported perfect F1."
+}

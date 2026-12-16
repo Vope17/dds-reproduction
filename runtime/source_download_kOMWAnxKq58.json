@@ -1,0 +1,85 @@
+{
+  "started_utc": "2026-11-05T15:53:11.763754+00:00",
+  "status": "download_validated",
+  "source_url": "https://www.youtube.com/watch?v=kOMWAnxKq58",
+  "source_readme_sha256": "db2c28826cac3c39a8327531e872c01c9194ad1944f02510a41bd443d56692e0",
+  "scope": "Original author-listed video, up to first 600 seconds, best available video; no frame sampling or dataset-alias assignment yet",
+  "command": [
+    "timeout",
+    "1800s",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-data/bin/python",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/yt-dlp",
+    "--ignore-config",
+    "--no-cache-dir",
+    "--no-playlist",
+    "--socket-timeout",
+    "20",
+    "--retries",
+    "2",
+    "--extractor-retries",
+    "1",
+    "--js-runtimes",
+    "node",
+    "--abort-on-unavailable-fragments",
+    "--write-info-json",
+    "--match-filters",
+    "!is_live",
+    "--download-sections",
+    "*0-600",
+    "-f",
+    "bestvideo/best",
+    "-o",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/kOMWAnxKq58/%(id)s.%(ext)s",
+    "--print",
+    "after_move:filepath",
+    "https://www.youtube.com/watch?v=kOMWAnxKq58"
+  ],
+  "python": "3.14.9 (main, Nov  2 2026, 12:21:11) [GCC 16.2.1 20260810]",
+  "yt_dlp_version": "2026.10.26",
+  "yt_dlp_sha256": "e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3",
+  "returncode": 0,
+  "output": "downloads/author_videos/kOMWAnxKq58/kOMWAnxKq58.mp4",
+  "bytes": 970097891,
+  "sha256": "a190341c973fb9a62deff0158bb15f844dcd8ba32cbadd2fb2edd43c27b6504b",
+  "ffprobe_command": [
+    "ffprobe",
+    "-v",
+    "error",
+    "-select_streams",
+    "v:0",
+    "-show_entries",
+    "stream=codec_name,width,height,r_frame_rate:format=duration,size",
+    "-of",
+    "json",
+    "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/downloads/author_videos/kOMWAnxKq58/kOMWAnxKq58.mp4"
+  ],
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "av1",
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "format": {
+      "duration": "600.032767",
+      "size": "970097891"
+    }
+  },
+  "expected_clip_duration": 600,
+  "source_metadata_sha256": "8c0df5959f630179ae112a65ca107f8f2bc8bb1e12633d1b842b93dbb9c3a75b",
+  "source_metadata": {
+    "id": "kOMWAnxKq58",
+    "title": "Driving Downtown - Chicago 4K - USA",
+    "duration": 2961,
+    "upload_date": "20160907",
+    "is_live": false,
+    "was_live": false,
+    "live_status": "not_live"
+  },
+  "ffmpeg_version": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ended_utc": "2026-11-05T15:59:01.534383+00:00"
+}

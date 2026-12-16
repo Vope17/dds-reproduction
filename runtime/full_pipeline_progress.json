@@ -1,0 +1,104 @@
+{
+  "status": "measurements_and_supplementary_artifacts_finished",
+  "started_utc": "2026-11-06T07:11:35.278465+00:00",
+  "scope": "Full authorized changed-data collection and measurement; native replay is supplementary, no automatic paper/55% success claim",
+  "supervisor_sha256": "bfc5e9514f07993fa81376fd8b968b3805c15e57443554343f586779d647a722",
+  "waiting_for": [
+    "cdnet_batch_progress.json",
+    "dashcam_acquisition_progress.json"
+  ],
+  "steps": [
+    {
+      "name": "dashcam_gpu",
+      "command": [
+        "bash",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_author.sh",
+        "dashcam-batch-tf210"
+      ],
+      "started_utc": "2026-11-06T07:11:35.279030+00:00",
+      "status": "validated_process_exit",
+      "pid": 2874376,
+      "returncode": 0,
+      "ended_utc": "2026-11-06T16:50:33.585768+00:00",
+      "log_sha256": "f2f26d84578c524bb8dc8df3bd69e59472449732eccc55bd71805d11be380199"
+    },
+    {
+      "name": "traffic_analysis",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-report/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/analyze_dataset_batch.py",
+        "--catalog",
+        "derived_cdnet_manifest.json",
+        "--trial-prefix",
+        "tf210_cdnet",
+        "--prefix",
+        "cdnet_quality",
+        "--expected-count",
+        "5"
+      ],
+      "started_utc": "2026-11-06T16:50:33.591275+00:00",
+      "status": "validated_process_exit",
+      "pid": 929576,
+      "returncode": 0,
+      "ended_utc": "2026-11-06T16:50:42.301476+00:00",
+      "log_sha256": "6683016e9c29231b73f02038a2c86a07be3cfee5647388eaa39f3a7833d7a948"
+    },
+    {
+      "name": "dashcam_analysis",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-report/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/analyze_dataset_batch.py",
+        "--catalog",
+        "derived_dashcam_manifest.json",
+        "--trial-prefix",
+        "tf210_dashcam",
+        "--prefix",
+        "dashcam_quality",
+        "--expected-count",
+        "9"
+      ],
+      "started_utc": "2026-11-06T16:50:42.301885+00:00",
+      "status": "validated_process_exit",
+      "pid": 929896,
+      "returncode": 0,
+      "ended_utc": "2026-11-06T16:51:25.475597+00:00",
+      "log_sha256": "1a662055ca44799b0496c094bb79dc8c3e63e23ece77e3f84850b60b218b58c2"
+    },
+    {
+      "name": "native_dashcam_supplement",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-data/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/run_awstream_batch.py",
+        "--plan",
+        "results/full_pipeline_20261106T071135Z/native_dashcam_plan.json"
+      ],
+      "started_utc": "2026-11-06T16:51:25.476502+00:00",
+      "status": "validated_process_exit",
+      "pid": 931115,
+      "returncode": 0,
+      "ended_utc": "2026-11-06T17:00:05.829886+00:00",
+      "log_sha256": "57332520f7a1a338366f6b523992c09fd1f722f32e3f59040c3930f22af086e3"
+    },
+    {
+      "name": "paired_artifact_audit",
+      "command": [
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/.venv-report/bin/python",
+        "/home/vope/Projects/School/Seminar_115_1/reproduction/\u5947\u7570\u679c_DDS/runtime/finalize_comparison.py",
+        "--export"
+      ],
+      "started_utc": "2026-11-06T17:00:05.830240+00:00",
+      "status": "validated_process_exit",
+      "pid": 943815,
+      "returncode": 0,
+      "ended_utc": "2026-11-06T17:00:29.014177+00:00",
+      "log_sha256": "6f25293b55cea90a2bbda7e90fac6bb05e5dd0023c050b7774dc53ba9af0df4c"
+    }
+  ],
+  "producer_gate_validated_utc": "2026-11-06T07:11:35.278845+00:00",
+  "producer_record_sha256": {
+    "cdnet_batch_progress.json": "74385580d000d0de9ef59d7e494c66a16cbddc4a70b111e308f748ef06984d75",
+    "dashcam_acquisition_progress.json": "8ae5d5aec0559516f67750ad87752c9099d5d56dbc17f130efad4d906e246603"
+  },
+  "dashcam_catalog_sha256": "f86ed3ff213dbf1856f14893d5bab0033661a7760330800c84f4218d2a3fdfcc",
+  "ended_utc": "2026-11-06T17:00:29.014570+00:00"
+}

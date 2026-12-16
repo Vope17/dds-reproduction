@@ -1,0 +1,5 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/author_dashcam_fkps18H3SXY_1fps_first600_gt,1.0,-1,24,-1,15,0.3,0.8,4,0,0,0,0,117292966,0,117292966,600,mpeg
+results/author_dashcam_fkps18H3SXY_1fps_first600_mpeg_0.8_36,0.8,-1,36,-1,15,0.3,0.8,4,3507,43,1144,0.855,23840299,0,23840299,600,mpeg
+results/author_dashcam_fkps18H3SXY_1fps_first600_mpeg_0.8_26,0.8,-1,26,-1,15,0.3,0.8,4,3588,13,1065,0.869,75257219,0,75257219,600,mpeg
+results/author_dashcam_fkps18H3SXY_1fps_first600_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,3630,49,1006,0.873,23840299,3530916,27371215,600,emulation

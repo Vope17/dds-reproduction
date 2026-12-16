@@ -1,0 +1,4 @@
+video-name,low-resolution,high-resolution,low_qp,high_qp,batch-size,low-threshold,high-threshold,tracker-length,TP,FP,FN,F1,low-size,high-size,total-size,frames,mode
+results/trafficcam_1_first306_dds_0.8_0.8_36_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,36,26,15,0.3,0.8,4,2683,39,566,0.899,2370388,1105228,3475616,306,emulation
+results/trafficcam_1_first306_dds_0.8_0.8_38_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,38,26,15,0.3,0.8,4,2661,43,587,0.894,1836499,1150926,2987425,306,emulation
+results/trafficcam_1_first306_dds_0.8_0.8_40_26_0.0_twosides_batch_15_0.5_0.3_0.01,0.8,0.8,40,26,15,0.3,0.8,4,2626,50,623,0.886,1431692,1196925,2628617,306,emulation

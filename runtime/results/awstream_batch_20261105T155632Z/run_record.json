@@ -1,0 +1,328 @@
+{
+  "status": "validated",
+  "started_utc": "2026-11-05T15:56:32.873165+00:00",
+  "plan_sha256": "5450be6cd81c8784e41cc07647bcce3ce65ddf18505972b1398465f1f10006bb",
+  "steps": [
+    {
+      "profile_trial": "tf210_quality_profile306",
+      "status": "validated",
+      "input_manifest_sha256": "c50904feabbf7c8ebbe333397c5395935c28e94a5d1321f489de3b84cacbe35c",
+      "replay_record": "results/awstream_replay_tf210_quality_profile306_20261105T155140Z/run_record.json",
+      "replay_record_sha256": "6f3b57c0269a41bb433bcb7f89e62d25805b844cf1771cf0ae82e0c7a0012348",
+      "measurement": {
+        "frames": 306,
+        "segments": 21,
+        "TP": 2478,
+        "FP": 23,
+        "FN": 680,
+        "F1": 0.875773104788832,
+        "media_bytes": 2370388,
+        "data_wire_bytes": 2371942,
+        "selected_levels": [
+          7
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_quality_profile_trafficcam2_60",
+      "status": "validated",
+      "input_manifest_sha256": "7e5a192f34c283c6c0d13cc37184fc84307022379cef75a7b4355b4e6ef2b41d",
+      "replay_record": "results/awstream_replay_tf210_quality_profile_trafficcam2_60_20261105T155354Z/run_record.json",
+      "replay_record_sha256": "471cf0d2d2d83e022b26daef01c77b4880d87d4898809815882883078d4cd546",
+      "measurement": {
+        "frames": 60,
+        "segments": 4,
+        "TP": 977,
+        "FP": 22,
+        "FN": 468,
+        "F1": 0.7995090016366612,
+        "media_bytes": 119075,
+        "data_wire_bytes": 119371,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_profile_dashcam_7HaJArMDKgI_600",
+      "status": "validated",
+      "input_manifest_sha256": "6e0d9f3daa15746632dee0d1cf268e572a64b9568d9e22cc4c3dbb944ed578e2",
+      "replay_record": "results/awstream_replay_tf210_profile_dashcam_7HaJArMDKgI_600_20261105T155637Z/run_record.json",
+      "replay_record_sha256": "4aee2df0bb4f544110947e001265df0f0d9ad8a5056b9d46ce09345961f5bed0",
+      "measurement": {
+        "frames": 600,
+        "segments": 40,
+        "TP": 3088,
+        "FP": 142,
+        "FN": 1185,
+        "F1": 0.8231374117019858,
+        "media_bytes": 13183689,
+        "data_wire_bytes": 13186649,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000009_03358_v",
+      "status": "validated",
+      "input_manifest_sha256": "ae99f45164740cdd75fdc1b74bc21854865f7ad6cec5386b3fc113ffdedb5d37",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000009_03358_v_20261105T155739Z/run_record.json",
+      "replay_record_sha256": "3cb79d7dbc9dfb6d397ad079a816740c6d6f48d4ebdbe8c4d4d08759de8e1392",
+      "measurement": {
+        "frames": 10,
+        "segments": 1,
+        "TP": 2,
+        "FP": 3,
+        "FN": 38,
+        "F1": 0.08888888888888889,
+        "media_bytes": 38062,
+        "data_wire_bytes": 38136,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000073_00600_v",
+      "status": "validated",
+      "input_manifest_sha256": "2f637634205f0fc0d55eb4544718d97575b2aca7b15f8aff384a7d8ae89fe179",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000073_00600_v_20261105T155840Z/run_record.json",
+      "replay_record_sha256": "16a2794b77ad7952f0ef747e673c217adce6a27ce1d022e9cc17b011a902a7fa",
+      "measurement": {
+        "frames": 14,
+        "segments": 1,
+        "TP": 110,
+        "FP": 2,
+        "FN": 148,
+        "F1": 0.5945945945945946,
+        "media_bytes": 100084,
+        "data_wire_bytes": 100158,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000073_04464_v",
+      "status": "validated",
+      "input_manifest_sha256": "6f17d3ca2568ba6f0229b4a075cec7ffe1a6fbfde51f3c91dc533098708685f8",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000073_04464_v_20261105T155940Z/run_record.json",
+      "replay_record_sha256": "98f0b8ee5913c2955aba8ceee3f7b1d30528f7d7f1e7f8bc4dfc23a28fbbe371",
+      "measurement": {
+        "frames": 13,
+        "segments": 1,
+        "TP": 182,
+        "FP": 7,
+        "FN": 170,
+        "F1": 0.6728280961182994,
+        "media_bytes": 109764,
+        "data_wire_bytes": 109838,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000077_00720_v",
+      "status": "validated",
+      "input_manifest_sha256": "1d8f035a35da8a7f3972b40b5fbf91268a367066067745b868019080c479a632",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000077_00720_v_20261105T160041Z/run_record.json",
+      "replay_record_sha256": "e581f4e272aa02a66034fbdd2793b7a1c970d414a89190b27945bacebed55b77",
+      "measurement": {
+        "frames": 33,
+        "segments": 3,
+        "TP": 3,
+        "FP": 4,
+        "FN": 36,
+        "F1": 0.13043478260869565,
+        "media_bytes": 145068,
+        "data_wire_bytes": 145290,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000088_00290_v",
+      "status": "validated",
+      "input_manifest_sha256": "fa82261a06080b32942decabec6afb5cafb6fd72d4e98a3afcf35af526ca6de3",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000088_00290_v_20261105T160141Z/run_record.json",
+      "replay_record_sha256": "3444c658d0f98679b52a997e96e845160be1a599090eacabc7aeba8a5ffc1ea5",
+      "measurement": {
+        "frames": 13,
+        "segments": 1,
+        "TP": 97,
+        "FP": 6,
+        "FN": 225,
+        "F1": 0.45647058823529413,
+        "media_bytes": 70480,
+        "data_wire_bytes": 70554,
+        "selected_levels": [
+          2
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000119_02301_v",
+      "status": "validated",
+      "input_manifest_sha256": "fa79041e07e4331b23c6ec03a32dee755a05e2f9d743706d2ba9f765d7244465",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000119_02301_v_20261105T160242Z/run_record.json",
+      "replay_record_sha256": "35ec17c53649ed2b6a783d50fb7a16da10b28bc8ace901683fa9e97e0a40dc71",
+      "measurement": {
+        "frames": 8,
+        "segments": 1,
+        "TP": 5,
+        "FP": 2,
+        "FN": 17,
+        "F1": 0.3448275862068966,
+        "media_bytes": 42556,
+        "data_wire_bytes": 42630,
+        "selected_levels": [
+          1
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000120_04775_v",
+      "status": "validated",
+      "input_manifest_sha256": "91a6d969a70b2a2adf641c8db5197f3c31b759176624237b2c5ea2220f92f73a",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000120_04775_v_20261105T160342Z/run_record.json",
+      "replay_record_sha256": "ee6bf1ccc804fb75b9af856ba932b5fa95ed9391c787462a83546f75f7048789",
+      "measurement": {
+        "frames": 42,
+        "segments": 3,
+        "TP": 58,
+        "FP": 30,
+        "FN": 382,
+        "F1": 0.2196969696969697,
+        "media_bytes": 157353,
+        "data_wire_bytes": 157575,
+        "selected_levels": [
+          1
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000161_00000_v",
+      "status": "validated",
+      "input_manifest_sha256": "6e4040dffad29298f0605efd2aa23d2552d655545b9b3ff42dd9dac344854f91",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000161_00000_v_20261105T160443Z/run_record.json",
+      "replay_record_sha256": "91289ba127ca89396070522d5c60a5328f7d50f5b3eb13a4bef09aea1f84964b",
+      "measurement": {
+        "frames": 13,
+        "segments": 1,
+        "TP": 10,
+        "FP": 4,
+        "FN": 86,
+        "F1": 0.18181818181818182,
+        "media_bytes": 34024,
+        "data_wire_bytes": 34098,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000188_00000_v",
+      "status": "validated",
+      "input_manifest_sha256": "de019d80dd9ee7393d78e9968f16da2848d05adbe6416e05dff642f04cd280e7",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000188_00000_v_20261105T160543Z/run_record.json",
+      "replay_record_sha256": "0e9dfea9b16377dd56b18c8f816f14ff0d252236a95ebda0eadde61b2d452318",
+      "measurement": {
+        "frames": 11,
+        "segments": 1,
+        "TP": 0,
+        "FP": 4,
+        "FN": 18,
+        "F1": 0.0,
+        "media_bytes": 21353,
+        "data_wire_bytes": 21427,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000201_00000_v",
+      "status": "validated",
+      "input_manifest_sha256": "c55d505c561639a37e6000cda084027b2b3434dfc86c26b1b284c0440c9e1c7f",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000201_00000_v_20261105T160644Z/run_record.json",
+      "replay_record_sha256": "ddf38c5dbdfc7607886280b1d22459e4f2a77366ecc7e94f4a43554fa75a589c",
+      "measurement": {
+        "frames": 29,
+        "segments": 2,
+        "TP": 0,
+        "FP": 3,
+        "FN": 54,
+        "F1": 0.0,
+        "media_bytes": 154795,
+        "data_wire_bytes": 154943,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000249_00001_v",
+      "status": "validated",
+      "input_manifest_sha256": "b9702a0c2df063b354a5c1decd6a7c03d8d80fffefa5096d6d7f3ce5f0fb19d8",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000249_00001_v_20261105T160744Z/run_record.json",
+      "replay_record_sha256": "d9c0f9203aa49c285a737894ac8840fda84cd9b47a3d74d2dd5e9ea236e08a5d",
+      "measurement": {
+        "frames": 15,
+        "segments": 1,
+        "TP": 4,
+        "FP": 0,
+        "FN": 12,
+        "F1": 0.4,
+        "media_bytes": 304402,
+        "data_wire_bytes": 304476,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000249_02688_v",
+      "status": "validated",
+      "input_manifest_sha256": "6161659e32132dbab8ba4a8a908fdb8527f35fe262e6deedd99d172775527bf2",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000249_02688_v_20261105T160845Z/run_record.json",
+      "replay_record_sha256": "78378c5254a192541f394cc38923e80cbff91b36b0b5ba6749c9aeb658f203c4",
+      "measurement": {
+        "frames": 11,
+        "segments": 1,
+        "TP": 0,
+        "FP": 1,
+        "FN": 17,
+        "F1": 0.0,
+        "media_bytes": 142778,
+        "data_wire_bytes": 142852,
+        "selected_levels": [
+          0
+        ]
+      }
+    },
+    {
+      "profile_trial": "tf210_drone_profile_uav0000297_00000_v",
+      "status": "validated",
+      "input_manifest_sha256": "618d1a28c49298539f0f7678262c4b52e190ee9cdc7ee77f3f03325381af4204",
+      "replay_record": "results/awstream_replay_tf210_drone_profile_uav0000297_00000_v_20261105T160945Z/run_record.json",
+      "replay_record_sha256": "7caf74564e65230ce36b747eaabf73c220c6499390de5f4edab4cd7fb2214037",
+      "measurement": {
+        "frames": 7,
+        "segments": 1,
+        "TP": 53,
+        "FP": 2,
+        "FN": 44,
+        "F1": 0.6973684210526315,
+        "media_bytes": 111868,
+        "data_wire_bytes": 111942,
+        "selected_levels": [
+          0
+        ]
+      }
+    }
+  ],
+  "ended_utc": "2026-11-05T16:10:45.495955+00:00"
+}

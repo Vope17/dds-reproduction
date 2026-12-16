@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-06T17:51:53.043552+00:00",
+  "review_method": "Assistant visual inspection of both final aggregate PNGs and three contact sheets covering all29 individual quality curves; source PNG/PDF/SVG files preserved.",
+  "aggregate_plot_sha256": {
+    "static_comparison.png": "eee9e45fab639553c656615ff3efc397f17c054950639cbaea22a1b41479bd88",
+    "static_comparison.pdf": "ea17f6c33ef37d94c1c6fbf346710350dc2aa5a21cf618485e08c88e7b18120a",
+    "changed_data_comparison.png": "034a1e7ce989fee6caf05ee0ba839bf22e7e9ac4c0290c964cc3a8595282e843",
+    "changed_data_comparison.pdf": "4534058d994f5092cda9ade1e6055af348bc5bc5010f91febfa029d4d1f2ec95"
+  },
+  "contact_sheet_sha256": {
+    "Traffic": "ca54b5a682e7856d5829d421f29ef9590ce4f01079a783669164546bfad686a7",
+    "Dashcam": "e33c057e103fb45112442e9c80f27eda859f09745d8d1d45ba1ff76895d3643d",
+    "Drone": "4d98dfad91e83d1f586fb1106af583ce368afb87c81c2b31978e744f6508ec08"
+  },
+  "individual_curve_png_sha256": {
+    "quality_profile306.png": "cd73174b6ff392036ac70d6e9d438a083d9a720694623c4f637ae338b82b75db",
+    "quality_profile_trafficcam2_60.png": "9c8a3b8a75d748eb87bfb10f6c8ccb460f9f14faf69fbd2ce7dd1774727fe2f2",
+    "cdnet_quality_highway.png": "205f08a7be5c2cf9a68e8430bcc18b6a0f05983d94973e30e04735d5dd1276bc",
+    "cdnet_quality_traffic.png": "c9d38dc01b62d35daa590a61e8bf008d729ac9a9d4717e07faa55d0a9252c2bf",
+    "cdnet_quality_tramCrossroad_1fps.png": "dc13495fa71dd9128d029be7c425e177d21ed877dd8308301fde93549df7124c",
+    "cdnet_quality_tunnelExit_0_35fps.png": "644c0e93d068486673f70fef456554303cdd736c38ec6d5fe80d892244c7fc19",
+    "cdnet_quality_turnpike_0_5fps.png": "7c8f5be6af74f4af87c0e4c304ae4b767d728d18fef97679dbf377f6aa2013bc",
+    "dashcam_quality_7HaJArMDKgI.png": "eb21533603202ff65b10bb2b4253fe504c62a39c7fb309009909fc732aa52605",
+    "dashcam_quality_kOMWAnxKq58.png": "f864792020ce6f49d59b9dfd33d43d48339e3885ebbd9fb5139ea21ba84d59a2",
+    "dashcam_quality_Cw0d-nqSNE8.png": "517951fc2a02fbb139ed7a1dac2bb50ee2528646c1b99ba4ce8ee7aa715c96df",
+    "dashcam_quality_fkps18H3SXY.png": "72ead27e01f4afc3950c253f97b4c11790432d7325c9e496403ea4ee30ea8951",
+    "dashcam_quality_7o5PYCeEo2I.png": "605c5ed62213d4c541b5a2258263d53debb72303806cebf9f781081eba6877e5",
+    "dashcam_quality_6tyFAtgy4JA.png": "d02c829afd9e73ec8a4947a0ede2a8e0b1639b61f80cd27760ffa6e3f146bf24",
+    "dashcam_quality_LF22Ybb_pyQ.png": "9d616fc19c7dd4c84a6d80df163a28ae0bdee4cdfbcc8899e54717aacec76794",
+    "dashcam_quality_y1OCipyZefA.png": "325eecad03eba484ee96805efff968ac70d7ebeb342d365d651e78def81fbbeb",
+    "dashcam_quality_2LXwr2bRNic.png": "7f3534347c38e134268e393dbbef5905700aae1e24e5a628962667c342c78849",
+    "drone_quality_uav0000009_03358_v.png": "3f1d1cfae8f7dd0f6bc79d9aaa2c3e98175c912b8ebf1b037a8ca09caa204014",
+    "drone_quality_uav0000073_00600_v.png": "cb122edfc8fce4bd9192c9d25ee543d4f30eed6257821912267e54fed163292b",
+    "drone_quality_uav0000073_04464_v.png": "4bb616a3a91f4d7373185a79d8b9a7b57d1750a9a8b53eba5bf60e993854d04f",
+    "drone_quality_uav0000077_00720_v.png": "112c8443ca38d4f26a98323d552b7fba02b03b191620e88e67405670399ed469",
+    "drone_quality_uav0000088_00290_v.png": "c2d59026bcb20c25d8b5200c4c976ca497b36b69719ad275d15d4e1c98afab40",
+    "drone_quality_uav0000119_02301_v.png": "3ca324057cf37caaaf63c61fb14fcfdabe76f8398dff95b766e78205c2ed2923",
+    "drone_quality_uav0000120_04775_v.png": "288273ed95fc04ff409f01a6c807ea5dddc90b978b592eda04ee0d49b4ae30a0",
+    "drone_quality_uav0000161_00000_v.png": "659f286454b5366aa68c9a5aa5cf9f41de8acb19c365301f627af4c731dbc34b",
+    "drone_quality_uav0000188_00000_v.png": "86c62bd16b6e0ddf146d84a216f310c3e48f81b41f9eca48bfd3aa368792bc95",
+    "drone_quality_uav0000201_00000_v.png": "3694638b5a2c12966d23980ac49fdc26257e0c0c1c2d2a578341627adde48422",
+    "drone_quality_uav0000249_00001_v.png": "9494f0830f1a2de438695c3dc80995ba46b91616fd2a037d982982b66ad332e7",
+    "drone_quality_uav0000249_02688_v.png": "e32e0824ea3e5dd0cb1761e2eea8e539a8da0ff5db7e55d3908cf369c9f2490f",
+    "drone_quality_uav0000297_00000_v.png": "f82ce8adc7c6c5838303f04cf5c82a77c5392e4dbd572fbd97526210a45b0b8e"
+  },
+  "observations": [
+    "Main plot labels all7/9/13 clips, identical matched cohorts and the eight unmatched Dashcam points; marker padding is adequate.",
+    "Native supplement legends sit below the axes; zero-F1 points are visible and the changed-condition footer is readable.",
+    "All29 per-clip curves show their quality points, DDS marker, legends and evaluation/source notes; no observed clipping of the essential contents.",
+    "The Traffic sequence with one eligible GT and zero DDS F1 remains included.",
+    "No graphical result is labeled as exact original Figure9 or a55% reproduction."
+  ],
+  "scope": "Visual presentation only; numerical acceptance is recorded separately in final_acceptance.json."
+}
