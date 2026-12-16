@@ -1,53 +1,49 @@
 # Reproducing and Improving DDS
 
-Course project for Seminar (I), 115-1, Department of Computer Science and Information
-Engineering, National Yunlin University of Science and Technology.
-Author: Jhih-Dong Syu (許智棟), M11517003.
+Reproduction of K. Du *et al.*, "Server-driven video streaming for deep learning inference,"
+ACM SIGCOMM 2020 ([doi](https://doi.org/10.1145/3387514.3405887)), with the official code
+([KuntaiDu/dds](https://github.com/KuntaiDu/dds) @ `1bf6dae`) on 29 clips: Traffic 7, Dashcam 9,
+Drone 13. Changed conditions: public model weights, TF 2.10 on RTX 3080, CDnet/VisDrone clips
+in place of unavailable originals. Details: [PAPER_VS_REPRODUCTION.md](PAPER_VS_REPRODUCTION.md).
 
-This repository holds a changed-condition reproduction of
+## Reproduction vs. paper
 
-> K. Du, A. Pervaiz, X. Yuan, A. Chowdhery, Q. Zhang, H. Hoffmann, and J. Jiang,
-> "Server-driven video streaming for deep learning inference," in *Proc. ACM SIGCOMM*,
-> 2020, pp. 557–570, doi: [10.1145/3387514.3405887](https://doi.org/10.1145/3387514.3405887).
+**Paper claim (§5.2, Fig. 9):** DDS uses 55% less bandwidth than AWStream with the same or higher F1.
 
-using the official code [KuntaiDu/dds](https://github.com/KuntaiDu/dds) at commit
-`1bf6dae64f65b91606321ae7b60c1ce7abb849a1` (not included here; tracked source unmodified).
+**Sanity check (author README example, `trafficcam_1`):**
 
-## What is here
+| | Author README | Ours |
+|---|---|---|
+| DDS | 3474 KB, F1 0.901 | 3475 KB, F1 0.901 |
+| QP 26 | 8652 KB, F1 0.904 | 8653 KB, F1 0.904 |
 
-| Path | Content |
-|---|---|
-| `final_report/` | Final Report draft (LaTeX + PDF), Progress Check I |
-| `presentation2/` | Presentation II slides and the script that builds them |
-| `PAPER_VS_REPRODUCTION.md` | Paper vs. reproduction: setup, data and result differences (Chinese) |
-| `runtime/REPRODUCTION_REPORT.md` | Main reproduction report (Chinese) |
-| `runtime/README.md` | Environment, how to re-verify and re-run (Chinese) |
-| `runtime/EXPERIMENT_LOG.md` | Index of every run: command, time, versions, hashes, logs |
-| `runtime/LOWQP_IMPROVEMENT.md` | Improvement experiment: per-video first-round QP |
-| `runtime/*.py`, `runtime/*.sh` | Experiment, analysis and verification scripts |
-| `runtime/*.csv`, `runtime/*.json` | Result tables and audit records |
-| `runtime/results/` | Per-run records, logs, configs and summary stats |
-| `notes/`, `evidence/` | Reading notes and venue/ranking evidence |
+**Bandwidth saved by DDS** (mean; positive = DDS cheaper). The paper's AWStream setting
+selection is not released, so four baselines are used:
 
-## Not included
+| Baseline | Dashcam | Traffic | Drone |
+|---|---|---|---|
+| Highest quality (0.8 / QP 26) | **55%**, F1 +0.002 | 50%, F1 −0.071 | 50%, F1 −0.092 |
+| Profiled on first 20% of clip | **30%**, cheaper and F1 ≥ on 9/9 | −28% | too short |
+| AWStream online profiling, same budget | DDS F1 **+0.024**, 9/9 | DDS F1 −0.053 | too short |
+| Offline best of 24 settings (oracle) | 20% (1 clip comparable) | −51% | −57% |
 
-- Datasets (author frames, re-downloaded Dashcam videos, CDnet 2014, VisDrone-VID), model
-  weights, virtual environments and upstream code: obtain them from the original sources
-  listed in `runtime/SOURCE_DATA_AUDIT.md` and the manifests in `runtime/`.
-- Raw per-setting detection outputs (about 1.7 GB); the scripts regenerate them.
-- The paper PDF and figures; see the DOI above.
+- **Dashcam** (the authors' original video list) agrees with the paper: 55% vs. high quality,
+  about 30% vs. a realistic profiling baseline.
+- **Traffic and Drone** (mostly substitute data) do not reproduce the saving.
+- At prediction threshold 0.3 instead of 0.5, Dashcam vs. AWStream online is near break-even (+3%).
+- Not tested: segmentation (42%), face recognition (36%), response delay.
 
-## Environment (summary)
+## Improvement: per-video first-round QP
 
-Python 3.10.21, TensorFlow 2.10.1, CUDA 11.2.2, cuDNN 8.1.0.77 (uv, locked in
-`runtime/requirements-tf210.lock`), NVIDIA RTX 3080 10 GB with TF32 disabled.
-Model: TensorFlow 1 Detection Model Zoo `faster_rcnn_resnet101_coco_2018_01_28`.
+Only one change: DDS's first-round QP is chosen per video from {36, 38, 40} using the first 20%
+of the clip (allowing an F1 drop of at most 0.01), instead of a fixed QP 36. Evaluated on the
+remaining 80%. Details: [runtime/LOWQP_IMPROVEMENT.md](runtime/LOWQP_IMPROVEMENT.md).
 
-Logs and run records still show the absolute paths of the original working copy, where
-this folder lived as `reproduction/奇異果_DDS/` inside a course repository.
+| | Bytes saved vs. fixed QP 36 | F1 change | Saving vs. 20%-profiled baseline |
+|---|---|---|---|
+| **Dashcam (9)** | **17.8% ± 13.4%** | −0.004 | 30% → **42%** |
+| Traffic (6) | 3.8% ± 5.6% | −0.015 | −28% → −25% |
 
-## AI use
+At prediction threshold 0.3 the Dashcam saving is 13.5% (F1 −0.004).
 
-AI assistants (OpenAI Codex and Claude Code) helped explain the paper, set up the
-environment, write and run the scripts, and draft the documents. The log is in
-`AI_USAGE.md`.
+Report draft: [final_report/main.pdf](final_report/main.pdf).
