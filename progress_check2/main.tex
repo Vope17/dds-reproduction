@@ -1,0 +1,279 @@
+% Seminar (I) -- DDS reproduction: Progress Check II (2026/12/23)
+% Standalone progress document; the Final Report is in ../final_report.
+% Compile with pdfLaTeX (Overleaf) or tectonic.
+\documentclass[conference]{IEEEtran}
+
+\usepackage{iftex}
+\ifPDFTeX\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular,
+    BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{boxline}{RGB}{217,119,6}
+\definecolor{boxfill}{RGB}{255,247,237}
+
+\begin{document}
+
+\title{Reproducing and Improving DDS\\
+\large Server-Driven Video Streaming for Deep Learning Inference\\
+Seminar (I) --- Progress Check II}
+
+\author{\IEEEauthorblockN{Jhih-Dong Syu (M11517003)}
+\IEEEauthorblockA{Department of Computer Science and Information Engineering\\
+National Yunlin University of Science and Technology\\
+Advisor: Tsung-Lu Michael Lee\\
+2026/12/23}}
+
+\maketitle
+
+% ===============================================================
+\section{Progress Summary}
+
+\noindent\fcolorbox{boxline}{boxfill}{%
+\begin{minipage}{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}
+\small
+\textbf{Done since Progress Check I:} paper vs.\ ours against four
+baselines (Table~\ref{tab:results}, mean $\pm$ std over clips, number of
+seeds), prediction-threshold sensitivity and gap analysis
+(Sec.~\ref{sec:results}).\\
+\textbf{Blocked by:} nothing new; Traffic and Drone still use
+substitute data.\\
+\textbf{Next:} the improvement for Progress Check III
+(Sec.~\ref{sec:next}).
+\end{minipage}}\par\vspace{0.6em}
+
+\emph{Claim under test.} Sec.~5.2 and Fig.~9 of~\cite{dds}: for object
+detection, DDS \textbf{uses 55\% less bandwidth than
+AWStream~\cite{awstream} with the same or higher F1}, where F1 is measured
+against the same DNN's output on the original-quality video.
+
+\emph{Setup (unchanged since Progress Check I).} Official code~\cite{ddscode}
+at commit \texttt{1bf6dae}, tracked source not modified; Faster R-CNN
+ResNet-101 with public TensorFlow COCO weights~\cite{tfzoo} (the authors'
+link returns HTTP 403); TensorFlow 2.10.1 on an RTX 3080. 29 clips:
+Traffic 7 (2 author clips + 5 CDnet~\cite{cdnet}), Dashcam 9 (the authors'
+nine YouTube videos, first 600\,s at 1\,FPS) and Drone 13
+(VisDrone-VID~\cite{visdrone}); 7{,}232 frames. DDS uses QP~36 / 26 at
+resolution 0.8; bandwidth is encoded bytes normalized by the reference
+video (resolution 1.0, QP~24). Inference is deterministic (two independent
+runs gave bit-identical outputs), so variation is reported across clips.
+
+% ===============================================================
+\section{Reproduction Results}\label{sec:results}
+
+\begin{table*}[t]
+\caption{DDS against four baselines (object detection). Mean $\pm$
+population std across clips; number of clips in parentheses.
+Saving $= 1 - $ DDS bytes / baseline bytes (positive: DDS is cheaper);
+$\Delta$F1 $=$ DDS F1 $-$ baseline F1. Prediction threshold 0.5.
+Seeds: none; inference is deterministic, so each clip is run once (two
+repeat runs gave bit-identical outputs) and $\pm$ is the spread across
+clips.}
+\label{tab:results}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}
+                >{\raggedright\arraybackslash}p{0.08\textwidth}
+                >{\raggedright\arraybackslash}p{0.19\textwidth}
+                >{\raggedright\arraybackslash}p{0.21\textwidth}
+                >{\raggedright\arraybackslash}p{0.19\textwidth}@{}}
+\toprule
+ & Possible online? & Traffic & Dashcam & Drone \\
+\midrule
+Paper~\cite{dds}, vs.\ AWStream & --- &
+  \multicolumn{3}{l}{55\% saving with the same or higher F1 (all genres
+  together; per genre only plotted in Fig.~9)} \\
+\midrule
+DDS F1 & --- & 0.641 $\pm$ 0.284 (7) & 0.860 $\pm$ 0.030 (9) &
+  0.540 $\pm$ 0.229 (13) \\
+DDS normalized bytes & --- & 0.276 $\pm$ 0.094 & 0.287 $\pm$ 0.021 &
+  0.292 $\pm$ 0.049 \\
+\midrule
+(a) Highest quality (0.8 / QP~26) & yes &
+  50.2 $\pm$ 10.9\%; $\Delta$F1 $-0.071 \pm 0.069$ (7) &
+  \textbf{55.1 $\pm$ 3.4\%}; $\Delta$F1 $\mathbf{+0.002 \pm 0.014}$ (9) &
+  50.1 $\pm$ 8.3\%; $\Delta$F1 $-0.092 \pm 0.159$ (13) \\
+(b) Static setting profiled on the first 20\% of the clip, tested on the
+  rest & yes, offline profiling &
+  $-27.7 \pm 65.0$\%; $\Delta$F1 $-0.039 \pm 0.038$; DDS cheaper on 2/6 (6) &
+  \textbf{30.3 $\pm$ 17.6\%}; $\Delta$F1 $+0.013 \pm 0.008$; DDS cheaper
+  and F1 $\ge$ on 9/9 (9) &
+  clips too short \\
+(c) AWStream online profiling~\cite{awstreamcode}, budget $=$ DDS bytes &
+  yes, profiling cost not counted &
+  $\Delta$F1 $-0.053 \pm 0.060$; DDS F1 $\ge$ on 1/4 (4) &
+  $\Delta$F1 $\mathbf{+0.024 \pm 0.005}$; DDS F1 $\ge$ on 9/9 (9) &
+  clips too short \\
+(d) Offline oracle: cheapest of 24 settings with F1 $\ge$ DDS &
+  no &
+  $-50.9 \pm 64.5$\% (7) &
+  20.0\% on the 1 comparable clip; on 8/9 no setting reaches DDS's F1 &
+  $-56.5 \pm 68.7$\% (13) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Sanity Check Against the Authors' Example}
+
+On the first 306 frames of \texttt{trafficcam\_1}, the authors' README
+reports 3{,}474\,KB / F1 0.901 for DDS, 8{,}652\,KB / 0.904 for QP~26 and
+2{,}369\,KB / 0.876 for QP~36. We obtain 3{,}475\,KB / 0.901,
+8{,}653\,KB / 0.904 and 2{,}370\,KB / 0.876: every size is within 1\,KB
+($<0.05$\%) and every F1 is equal to three decimals. The change of model
+weights, framework and GPU therefore does not visibly change DDS itself,
+and the differences below come from data, baseline and scoring.
+
+\subsection{Baselines and Verdict Criterion}
+
+The AWStream settings behind Fig.~9 of~\cite{dds} are not released, so we
+compare DDS with four baselines, ordered from the weakest to the strongest
+(Table~\ref{tab:results}). All of them choose from the same 24 static
+settings (resolution 0.8/0.7/0.5 $\times$ QP 26--40) measured on the same
+frames with the same detector and scoring:
+(a) always the highest quality;
+(b) the cheapest setting whose F1 on the first 20\% of the clip reaches
+DDS's F1 on that part, then used on the remaining 80\% (the comparison is
+on the remaining 80\% only);
+(c) a re-implementation of AWStream's online profiling (\texttt{online.rs}
+in~\cite{awstreamcode}): after every 15-frame segment, the profile is rebuilt
+from the last three segments and the most accurate setting under the budget
+is used for the next segment. AWStream's rule of merging settings whose
+bandwidth differs by less than 0.1\,Mbps left only 1--12 of the 24 settings
+on our low-bandwidth clips, so, after seeing this, we report the variant
+without merging (results with merging are kept in our logs);
+(d) the cheapest setting that reaches DDS's F1 on the whole clip, chosen
+after seeing all results. Baseline (d) needs the reference output of every
+setting and DDS's own score, so no real system can run it; it is a lower
+bound on the bytes a static baseline needs.
+
+We apply the wording of the claim directly: for one genre and one
+baseline, the claim \emph{holds} if DDS is cheaper by about 55\% with a mean
+F1 that is not lower (we allow $\Delta$F1 $\ge -0.01$); it holds \emph{in
+direction} if DDS is cheaper at that F1 but by clearly less; otherwise it is
+\emph{not reproduced}.
+
+\subsection{Results}
+
+\emph{Dashcam} (the authors' own video list) agrees with the paper.
+Against the highest quality, DDS saves 55.1\% with the same F1 (+0.002),
+which matches the claim. Against the more realistic baselines (b) and (c)
+the direction holds but the saving is smaller: DDS is 30\% cheaper than
+baseline~(b) and more accurate on all nine clips; under the same budget as
+DDS, online AWStream is less accurate on all nine clips
+($\Delta$F1 $+0.024$). When AWStream's budget is raised up to four times
+DDS's bytes, it reaches DDS's F1 on only two clips, where DDS saves 29\%
+and 25\%. Even the oracle~(d) reaches DDS's F1 on only one of nine clips.
+
+\emph{Traffic and Drone} do not reproduce the claim. DDS is about 50\%
+cheaper than the highest quality, but its F1 is lower by 0.07 and 0.09.
+Against baselines~(b) and~(c) on Traffic, and against~(d) on both genres,
+DDS needs more bytes for the same F1. The losses are concentrated on the
+substitute data: on the authors' clip \texttt{trafficcam\_1}, DDS saves
+60\% even against the oracle, while all five CDnet clips are worse for DDS
+(CDnet \texttt{traffic} has a single reference box in the whole clip, so
+its F1 of 0 says little). The
+authors' short clip \texttt{trafficcam\_2} (60 frames) is the exception:
+DDS needs 69\% more bytes than the oracle. Drone clips are too short for baselines~(b) and~(c).
+
+\subsection{Sensitivity to the Prediction Threshold}\label{sec:thresh}
+
+The paper only states that reference boxes have confidence above 0.3;
+the 0.5 threshold for predicted boxes comes from the authors'
+\texttt{examine.py}. Because DDS runs the detector twice on the regions it
+re-sends, it has two chances to pass 0.5: on Dashcam its recall is higher
+than that of the highest quality (0.772 vs.\ 0.755) and its precision is
+lower (0.973 vs.\ 0.992). We re-scored Traffic and Dashcam with a prediction
+threshold of 0.3 (bytes do not change). On Dashcam, DDS still saves 55\%
+against the highest quality, but its F1 is now lower on all nine clips
+($\Delta$F1 $-0.028$). Against baseline~(b), DDS becomes 20.7\% more
+expensive (cheaper on 3/9). Online AWStream now reaches DDS's F1 on all nine
+clips, and DDS saves only $3.0 \pm 14.1$\% (from $-21.5$\% to $+31.8$\%),
+which is close to break-even. Traffic stays unfavourable to DDS at both
+thresholds. DDS's advantage over adaptive baselines on Dashcam therefore
+depends strongly on this unreported setting.
+
+\subsection{Gap Analysis}\label{sec:gap}
+
+We see three causes, each checked by changing one factor.
+
+\emph{1) The baseline and its budget.} DDS itself behaves as in the paper:
+the README example matches, and its normalized bytes (0.28--0.29 on all
+genres) are similar to those of DDS in Fig.~9(a)--(c) (about 0.22--0.28,
+read by eye; not verified). What
+changes is the baseline. The 55\% figure appears against the highest
+quality, falls to 30\% against a baseline profiled on the start of the
+clip, and to two clips at 25--29\% against online AWStream (Dashcam,
+Table~\ref{tab:results}). Since~\cite{dds} does not report the bandwidth
+given to AWStream, we suspect (not verified) that a generous budget let it
+pick high-quality settings.
+
+\emph{2) Asymmetric scoring thresholds.} With the authors' 0.5 / 0.3
+thresholds, part of DDS's accuracy gain comes from detecting twice. With
+equal thresholds the Dashcam advantage over online AWStream almost
+disappears (Sec.~\ref{sec:thresh}). This reflects the cost named in~\cite{dds}: DDS
+buys accuracy with extra server-side inference.
+
+\emph{3) Substitute data.} Apart from the 60-frame \texttt{trafficcam\_2},
+every clip where DDS loses to the oracle is from CDnet or VisDrone, while
+the authors' long clips (\texttt{trafficcam\_1} and Dashcam) favour
+DDS. A possible reason (not verified) is that the vehicles
+and people in these clips are small: after the low-quality first round
+they no longer appear among the region proposals, so the server never asks
+for them in high quality. Drone clips also contain only 16--445 reference
+boxes each, so their F1 is noisy, and we draw no conclusion for Drone.
+
+% ===============================================================
+\section{Next Steps}\label{sec:next}
+
+On some videos DDS's fixed first round (QP~36) alone costs about as much
+as the cheapest static setting that reaches DDS's F1. Progress Check~III
+(12/30) will report an experiment, already run with its rule fixed in
+advance, that chooses the first-round QP per video.
+
+% ===============================================================
+\begin{thebibliography}{1}
+
+\bibitem{dds}
+K.~Du, A.~Pervaiz, X.~Yuan, A.~Chowdhery, Q.~Zhang, H.~Hoffmann, and
+J.~Jiang, ``Server-driven video streaming for deep learning inference,'' in
+\emph{Proc. ACM SIGCOMM}, 2020, pp. 557--570, doi:
+10.1145/3387514.3405887.
+
+\bibitem{ddscode}
+K.~Du \emph{et al.}, ``dds,'' GitHub repository, commit 1bf6dae. [Online].
+Available: \url{https://github.com/KuntaiDu/dds}
+
+\bibitem{awstream}
+B.~Zhang, X.~Jin, S.~Ratnasamy, J.~Wawrzynek, and E.~A. Lee, ``AWStream:
+Adaptive wide-area streaming analytics,'' in \emph{Proc. ACM SIGCOMM}, 2018,
+pp. 236--252, doi: 10.1145/3230543.3230554.
+
+\bibitem{awstreamcode}
+AWStream, ``awstream,'' GitHub repository, commit c6be66f. [Online].
+Available: \url{https://github.com/awstream/awstream}
+
+\bibitem{tfzoo}
+TensorFlow, ``faster\_rcnn\_resnet101\_coco (2018-01-28),'' in \emph{TensorFlow 1
+Detection Model Zoo}. [Online]. Available:
+\url{https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf1_detection_zoo.md}
+
+\bibitem{cdnet}
+ChangeDetection.net, ``CDnet 2014 dataset.'' [Online]. Available:
+\url{https://changedetection.vitalab.usherbrooke.ca/dataset2014/}
+
+\bibitem{visdrone}
+VisDrone, ``VisDrone-Dataset,'' GitHub repository. [Online]. Available:
+\url{https://github.com/VisDrone/VisDrone-Dataset}
+
+\end{thebibliography}
+
+\end{document}

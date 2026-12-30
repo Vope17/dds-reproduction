@@ -1,0 +1,265 @@
+% Seminar (I) -- DDS reproduction: Progress Check III (2026/12/30)
+% Standalone progress document; the Final Report is in ../final_report.
+% Compile with pdfLaTeX (Overleaf) or tectonic.
+\documentclass[conference]{IEEEtran}
+
+\usepackage{iftex}
+\ifPDFTeX\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular,
+    BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{boxline}{RGB}{217,119,6}
+\definecolor{boxfill}{RGB}{255,247,237}
+
+\begin{document}
+
+\title{Reproducing and Improving DDS\\
+\large Server-Driven Video Streaming for Deep Learning Inference\\
+Seminar (I) --- Progress Check III}
+
+\author{\IEEEauthorblockN{Jhih-Dong Syu (M11517003)}
+\IEEEauthorblockA{Department of Computer Science and Information Engineering\\
+National Yunlin University of Science and Technology\\
+Advisor: Tsung-Lu Michael Lee\\
+2026/12/30}}
+
+\maketitle
+
+% ===============================================================
+\section{Progress Summary}
+
+\noindent\fcolorbox{boxline}{boxfill}{%
+\begin{minipage}{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}
+\small
+\textbf{Done since Progress Check II:} the improvement: observation,
+hypothesis and one change (Secs.~\ref{sec:obs}--\ref{sec:change}); the
+experiment design, with the selection rule written down before any new
+inference (Sec.~\ref{sec:design}); first results on 15 clips with
+sensitivity checks (Tables~\ref{tab:improve} and~\ref{tab:perclip},
+Secs.~\ref{sec:first}--\ref{sec:why}).\\
+\textbf{Blocked by:} nothing. The rule needs reference output for the
+start of each clip (offline profiling), so it is not yet an online method.\\
+\textbf{Next:} Final Report: discussion and limitations, conclusion,
+abstract and the redrawn workflow figure (Sec.~\ref{sec:next}).
+\end{minipage}}\par\vspace{0.6em}
+
+\emph{Context from Progress Check II.} The claim of~\cite{dds} is that
+DDS uses 55\% less bandwidth than AWStream~\cite{awstream} with the same or
+higher F1. In our reproduction (official code~\cite{ddscode}, public
+weights~\cite{tfzoo}, 29 clips), DDS matches this only on Dashcam and only
+against the highest-quality setting (55.1\% saved, $\Delta$F1 $+0.002$).
+We also use \emph{baseline~(b)}: a static setting chosen on the first 20\%
+of the clip so that its F1 there reaches that of DDS, then used on the
+remaining 80\%. Against it, DDS saves 30.3\% on Dashcam but is 27.7\% more
+expensive on Traffic; Drone clips are too short for this split.
+
+% ===============================================================
+\section{Proposed Improvement}
+
+\subsection{Observation}\label{sec:obs}
+
+DDS's first round is a full-frame encode at a fixed resolution of 0.8 and
+QP~36, and it makes up most of DDS's bytes: 78\% on Dashcam (71--87\% per
+clip), 61\% on Traffic and 62\% on Drone. On 5 of 7 Traffic clips and 6 of
+13 Drone clips, this first round alone already costs at least 80\% of the
+bytes that the cheapest static setting reaching DDS's F1 needs for the
+whole clip. The same QP~36 is used for every video, although videos differ
+in how much compression they tolerate.
+
+\subsection{Hypothesis}
+
+If the first-round QP is raised (lower quality, fewer bytes) on videos that
+tolerate it, the server's feedback will still request the regions that
+matter in high quality, so the total bytes fall while F1 stays almost the
+same. Before the experiment we expected the simpler Traffic clips to gain
+most.
+
+\subsection{One Change}\label{sec:change}
+
+The first-round QP is chosen per video from $\{36, 38, 40\}$ instead of
+being fixed at 36. Everything else is unchanged: resolution 0.8,
+second-round QP~26, 15-frame segments, feedback-region filters, model,
+frames, reference output and scoring. The authors' code is not modified;
+the first round reads the existing full-frame runs at QP~38 and~40.
+
+\begin{table}[t]
+\caption{Per-video first-round QP: summary (test part of each clip,
+prediction threshold 0.5, $\varepsilon = 0.01$). Mean $\pm$ population std
+across clips.}
+\label{tab:improve}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.38\columnwidth}
+                >{\raggedright\arraybackslash}p{0.27\columnwidth}
+                >{\raggedright\arraybackslash}p{0.25\columnwidth}@{}}
+\toprule
+ & Dashcam (9) & Traffic (6) \\
+\midrule
+QP chosen (36 / 38 / 40) & 3 / 1 / 5 & 4 / 2 / 0 \\
+Bytes saved vs.\ fixed QP~36 & \textbf{17.8 $\pm$ 13.4\%} &
+  3.8 $\pm$ 5.6\% \\
+$\Delta$F1 vs.\ fixed QP~36 & $-0.004 \pm 0.005$ & $-0.015 \pm 0.032$ \\
+Clips that meet ``helped'' & 4 / 9 & 1 / 6 \\
+\midrule
+Saving vs.\ baseline (b): before $\rightarrow$ after &
+  30.3\% $\rightarrow$ \textbf{41.8\%} &
+  $-27.7$\% $\rightarrow$ $-24.6$\% \\
+DDS F1 $\ge$ baseline (b): before $\rightarrow$ after &
+  9/9 $\rightarrow$ 7/9 & 2/6 $\rightarrow$ 2/6 \\
+\midrule
+$\varepsilon = 0$: bytes saved / $\Delta$F1 & 0\% / 0 & 0\% / 0 \\
+$\varepsilon = 0.02$: bytes saved / $\Delta$F1 & 22.4\% / $-0.005$ &
+  3.8\% / $-0.015$ \\
+Prediction threshold 0.3: bytes saved / $\Delta$F1 &
+  13.5\% / $-0.004$ & 5.0\% / $-0.012$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Per-clip results ($\varepsilon = 0.01$). Profiling F1 is measured
+on the first 20\% of the clip at first-round QP 36 / 38 / 40; saving and
+$\Delta$F1 are on the test part, against fixed QP~36.
+\checkmark\ = meets ``helped''.}
+\label{tab:perclip}
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccrr@{}}
+\toprule
+Clip & Profiling F1 & QP & Saving & $\Delta$F1 & \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Traffic}} \\
+\texttt{trafficcam\_1} & .904 / .901 / .881 & 38 & 13.9\% & $-0.001$ & \checkmark \\
+\texttt{highway} & .871 / .867 / .786 & 38 & 8.9\% & $-0.086$ & \\
+\texttt{traffic} & undefined & 36 & 0 & 0 & \\
+\texttt{tramCrossroad} & .674 / .631 / .587 & 36 & 0 & 0 & \\
+\texttt{tunnelExit} & .658 / .533 / .388 & 36 & 0 & 0 & \\
+\texttt{turnpike} & .693 / .639 / .566 & 36 & 0 & 0 & \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Dashcam}} \\
+\texttt{7HaJArMDKgI} & .868 / .868 / .865 & 40 & 27.3\% & $-0.006$ & \checkmark \\
+\texttt{kOMWAnxKq58} & .849 / .847 / .845 & 40 & 26.5\% & $+0.002$ & \checkmark \\
+\texttt{Cw0d-nqSNE8} & .850 / .838 / .839 & 36 & 0 & 0 & \\
+\texttt{fkps18H3SXY} & .840 / .835 / .835 & 40 & 35.5\% & $-0.007$ & \checkmark \\
+\texttt{7o5PYCeEo2I} & .775 / .764 / .739 & 36 & 0 & 0 & \\
+\texttt{6tyFAtgy4JA} & .853 / .843 / .851 & 40 & 26.7\% & $-0.004$ & \checkmark \\
+\texttt{LF22Ybb\_pyQ} & .792 / .752 / .731 & 36 & 0 & 0 & \\
+\texttt{y1OCipyZefA} & .873 / .866 / .872 & 40 & 27.6\% & $-0.011$ & \\
+\texttt{2LXwr2bRNic} & .891 / .889 / .858 & 38 & 16.3\% & $-0.011$ & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Experiment Design}\label{sec:design}
+
+The rule was written down on 2026/12/02, before any new inference.
+\begin{itemize}
+\item \emph{Split.} The first 20\% of each clip's 15-frame segments is the
+  profiling part and the rest is the test part, as for baseline~(b).
+\item \emph{Rule.} Take the largest QP whose F1 on the profiling part is at
+  least the QP~36 F1 minus $\varepsilon$; main analysis
+  $\varepsilon = 0.01$, sensitivity $\varepsilon = 0$ and $0.02$. Like
+  baseline~(b), this needs reference output for the profiling part, i.e.\
+  offline profiling whose cost is not counted.
+\item \emph{Comparisons, on the test part only.} (1) Per-video QP vs.\ fixed
+  QP~36: byte saving and $\Delta$F1. (2) Saving against baseline~(b),
+  before and after the change.
+\item \emph{Criterion.} A clip is \emph{helped} if its test bytes fall and
+  its F1 drops by at most 0.01. All clips are reported whatever the outcome.
+\item \emph{Scope.} The 15 clips long enough to split: Dashcam 9 and
+  Traffic 6 (\texttt{trafficcam\_1} and five CDnet clips); Drone and
+  \texttt{trafficcam\_2} are too short.
+\item \emph{Variation and checks.} Inference is deterministic, so each
+  setting is run once and $\pm$ is the population std across clips. A
+  re-run of \texttt{trafficcam\_1} at QP~36 gave bit-identical output and
+  per-segment bytes, and each new run's per-segment bytes add up to the
+  total in the authors' \texttt{stats} file.
+\item \emph{Gap in the rule.} CDnet \texttt{traffic} has no reference box
+  and no prediction in its profiling part, so its profiling F1 is
+  undefined. The rule does not cover this case; we keep QP~36 and flag it.
+\end{itemize}
+
+\subsection{First Results}\label{sec:first}
+
+Tables~\ref{tab:improve} and~\ref{tab:perclip} show the outcome. On
+Dashcam the change saves 17.8\% of the bytes at almost the same F1
+($-0.004$), and the saving against baseline~(b) grows from 30\% to 42\%.
+Four clips save 26--36\% and meet the ``helped'' criterion; two more save
+16--28\% but lose 0.011 in F1, just above the limit; on three clips the
+profiling part already ruled out a higher QP. On Traffic the change barely
+helps: only \texttt{trafficcam\_1} meets the criterion (13.9\% saved,
+$\Delta$F1 $-0.001$). On the CDnet clip \texttt{highway} the profiling part
+is a single segment; it picked QP~38, but F1 on the test part then fell by
+0.086.
+
+\subsection{Sensitivity}
+
+With $\varepsilon = 0$ no clip changes its QP, because QP~38 and~40 are
+always slightly worse on the profiling part. With $\varepsilon = 0.02$
+Dashcam saves 22.4\% ($\Delta$F1 $-0.005$). The saving therefore needs a
+small, explicit accuracy allowance. At prediction threshold 0.3, where the
+reproduction itself changes most, Dashcam still saves 13.5\% at
+$\Delta$F1 $-0.004$.
+
+\subsection{Why Only Dashcam}\label{sec:why}
+
+The hypothesis held for Dashcam, not for Traffic as we expected. On
+Dashcam, profiling F1 drops by only 0.001--0.062 from QP~36 to~40
+(Table~\ref{tab:perclip}), and over the whole clip a fixed first round at
+QP~40 uses 26--36\% fewer bytes than QP~36 while F1 changes by $+0.001$ to
+$-0.029$. On the CDnet clips F1 falls quickly with QP: on
+\texttt{tunnelExit} the profiling F1 goes from 0.658 to 0.388. A possible
+reason (not verified) is that their vehicles are small, so at higher QP
+they disappear from the region proposals and the server never asks for
+them in high quality. A short profiling part, as for \texttt{highway}, is
+not a reliable guide for the rest of the clip; baseline~(b) fails for the
+same reason.
+
+% ===============================================================
+\section{Next Steps}\label{sec:next}
+
+For the Final Report: a discussion of what the reproduction and the
+improvement do and do not show, including their limits (substitute data,
+no network or delay measurement, profiling cost not counted, only object
+detection); the conclusion and abstract; and a redrawn DDS workflow figure
+(Sec.~3 and Fig.~6 of~\cite{dds}).
+
+% ===============================================================
+\begin{thebibliography}{1}
+
+\bibitem{dds}
+K.~Du, A.~Pervaiz, X.~Yuan, A.~Chowdhery, Q.~Zhang, H.~Hoffmann, and
+J.~Jiang, ``Server-driven video streaming for deep learning inference,'' in
+\emph{Proc. ACM SIGCOMM}, 2020, pp. 557--570, doi:
+10.1145/3387514.3405887.
+
+\bibitem{ddscode}
+K.~Du \emph{et al.}, ``dds,'' GitHub repository, commit 1bf6dae. [Online].
+Available: \url{https://github.com/KuntaiDu/dds}
+
+\bibitem{awstream}
+B.~Zhang, X.~Jin, S.~Ratnasamy, J.~Wawrzynek, and E.~A. Lee, ``AWStream:
+Adaptive wide-area streaming analytics,'' in \emph{Proc. ACM SIGCOMM}, 2018,
+pp. 236--252, doi: 10.1145/3230543.3230554.
+
+\bibitem{tfzoo}
+TensorFlow, ``faster\_rcnn\_resnet101\_coco (2018-01-28),'' in \emph{TensorFlow 1
+Detection Model Zoo}. [Online]. Available:
+\url{https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf1_detection_zoo.md}
+
+\end{thebibliography}
+
+\end{document}
